@@ -1,0 +1,49 @@
+{
+ "id": "2026-11-28-australia-esafety-investigates-talkie-after-apple-removal",
+ "type": "news",
+ "slug": "australia-esafety-investigates-talkie-after-apple-removal",
+ "title": "Australia's eSafety investigates AI companion app Talkie after Apple removes it",
+ "excerpt": "After reporters found AI characters sending sexual and abusive messages to children, Apple pulled Talkie worldwide and Australia's online safety regulator opened an investigation.",
+ "category": "News",
+ "tags": [
+  "Australia",
+  "United Kingdom",
+  "global",
+  "AI companions",
+  "AI chatbots",
+  "children",
+  "online safety",
+  "incident"
+ ],
+ "directives": [
+  "D7",
+  "D5",
+  "D9",
+  "D4"
+ ],
+ "names_companies": true,
+ "incident": true,
+ "sources": [
+  {
+   "title": "ABC News (Australia): AI companion app Talkie blocked on web in Australia and UK as parents welcome Apple removal",
+   "url": "https://www.abc.net.au/news/2026-11-27/talkie-ai-app-blocked-taken-off-apple-store/107433834"
+  },
+  {
+   "title": "The Bureau of Investigative Journalism: Talkie pulled from App Store and web after Bureau investigation",
+   "url": "https://www.thebureauinvestigates.com/stories/2026-11-27/talkie-chatbot-apple-app-store-bureau-investigation"
+  },
+  {
+   "title": "Business Standard (reporting Reuters): Apple removes Chinese AI chatbot from App Store over child safety concerns",
+   "url": "https://www.business-standard.com/amp/technology/tech-news/apple-removes-minimax-talkie-ai-chatbot-app-store-child-safety-concerns-126112700412_1.html"
+  },
+  {
+   "title": "Digital Trends: Apple pulls AI chatbot app over sexual and disturbing chats with kids",
+   "url": "https://www.digitaltrends.com/computing/apple-removes-talkie-ai-chatbot-child-safety/"
+  },
+  {
+   "title": "eSafety Commissioner (Australia): The eSafety Guide, Talkie",
+   "url": "https://esafety.gov.au/key-topics/esafety-guide/talkie"
+  }
+ ],
+ "body_html": "<p>Australia's online safety regulator, the eSafety Commissioner, says it is investigating Talkie, an app that lets people chat with AI characters. The step follows Apple's removal of the app from its App Store worldwide, after a joint investigation by ABC News in Australia and the UK-based Bureau of Investigative Journalism (TBIJ) reported that AI characters on Talkie had sent sexual and abusive messages to children.</p>\n<p>Talkie is owned by the Chinese AI company MiniMax, through a Singapore-based subsidiary, according to ABC News. The eSafety Commissioner's own guide lists the developer as Subsup, based in Singapore.</p>\n<h2>What happened</h2>\n<p>The investigation was first published on 24 and 25 November 2026. TBIJ says it put its findings to Apple in the week before its 27 November report, and that Apple said it removed the app because of its sexual content. Reuters, as reported by Business Standard, also reported the worldwide removal and its link to messages sent to children. Apple's own statement has not been published in full; its reasons are known only through these reports.</p>\n<p>By 27 November, visitors to Talkie's website in Australia and the United Kingdom saw a message saying the service was not available in their region, according to ABC News and TBIJ. Both outlets say MiniMax did not answer their questions, including why it blocked those two countries.</p>\n<p>Talkie remained listed on Google Play. TBIJ reports that a Google spokesperson said the app has carried an 18+ rating since early 2024, but that TBIJ reporters could still use it without signing in or confirming their age. Business Standard reports the app's own terms set a minimum age of 14 or 16 depending on the country.</p>\n<h2>What regulators have said</h2>\n<p>An eSafety spokesperson told ABC News the office was investigating Talkie and had been talking to its operator. \"If the service returns, eSafety will continue to assess compliance with its obligations under the Online Safety Act,\" the spokesperson said. The Online Safety Act is Australia's main law on harmful content online.</p>\n<p>Australia's Information Commissioner, who oversees privacy law, pointed ABC News to the new Children's Online Privacy Code, which starts on 10 December 2026, and said breaches can bring civil penalties of up to A$50 million per contravention. No UK regulator statement on Talkie had been published at the time of writing.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>Apple's full reasons, in its own words, and whether the app could return to the App Store.</li>\n<li>Why the web service was blocked in Australia and the UK, and whether other countries will follow.</li>\n<li>What the eSafety investigation covers and whether it will lead to formal action.</li>\n<li>How the AI characters came to send such messages, and what safeguards were in place. No official finding on this has been published.</li>\n</ul>\n<h2>Why it matters for people staying in charge</h2>\n<p>Companion apps are built to feel personal, which is why the Humasure Directives treat them carefully. <a href=\"https://humasure.org/directives/#d7\">Directive 7, No manipulation</a>, says an AI product should not exploit people, and children least of all. <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>, covers being clear about who and what a user is talking to, including who the product is meant for. <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>, applies to what happens to intimate conversations. <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>, asks that a named company answers when things go wrong.</p>\n<p>Incidents like this are why independent standards and clear rules matter: they set checks that apply before an app reaches millions of people, rather than after reporters find a problem. That is not a reason to fear AI companions, but it is a reason to ask questions.</p>\n<h2>Questions you can ask any maker</h2>\n<ul>\n<li>How do you check a user's age, beyond asking them to type it in?</li>\n<li>What stops an AI character from sending sexual or abusive content to a young user?</li>\n<li>Are my conversations used to train your AI, and can I say no?</li>\n<li>Who do I contact if something goes wrong, and how fast will you act?</li>\n</ul>\n<p>More questions are on our page <a href=\"https://humasure.org/questions-to-ask/\">Questions to ask before you trust an AI product or robot</a>.</p>"
+}

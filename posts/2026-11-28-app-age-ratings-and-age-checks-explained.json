@@ -1,0 +1,36 @@
+{
+ "id": "2026-11-28-app-age-ratings-and-age-checks-explained",
+ "type": "explainer",
+ "slug": "app-age-ratings-and-age-checks-explained",
+ "title": "App age ratings and age checks: what they tell you, and what they don't",
+ "excerpt": "An age rating says who an app is meant for. An age check is how it makes sure. Here is how age assurance works, why ticking a box is weak, and what to look for in AI chat apps.",
+ "category": "Explainers",
+ "tags": [
+  "global",
+  "European Union",
+  "United Kingdom",
+  "children",
+  "age assurance",
+  "AI chatbots",
+  "online safety",
+  "consumer guide"
+ ],
+ "directives": [
+  "D5",
+  "D7",
+  "D4"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "European Commission, Better Internet for Kids: What is age assurance?",
+   "url": "https://better-internet-for-kids.europa.eu/en/age-assurance-guide/explainers/what-age-assurance"
+  },
+  {
+   "title": "UK Information Commissioner's Office: Age assurance for the Children's code, 3. Age assurance methods",
+   "url": "https://ico.org.uk/about-the-ico/what-we-do/information-commissioners-opinions/age-assurance-for-the-children-s-code/3-age-assurance-methods"
+  }
+ ],
+ "body_html": "<p>Many apps, including AI chat and companion apps, show an age label such as 12+, 16+ or 18+. It is easy to read that label as a promise that younger children cannot get in. Usually it is not. An age rating says who the app is meant for. Whether anyone actually checks is a separate question, and the answer varies widely.</p>\n<p>This explainer draws on guidance from the European Commission's Better Internet for Kids programme and the UK Information Commissioner's Office (ICO), the UK's data protection regulator.</p>\n<h2>Rating versus checking</h2>\n<p>An age rating, or a minimum age in an app's terms of use, is a statement about suitability. Age assurance is the umbrella term for the ways a service tries to find out how old a user really is. In the words of Better Internet for Kids, age assurance \"checks if someone is old enough to use digital services (such as websites and apps)\".</p>\n<p>A high rating with no real check can leave a gap: the label says adults only, but nothing stops a younger user from signing up.</p>\n<h2>The main ways to check age</h2>\n<p>The ICO describes four main approaches.</p>\n<ul>\n<li><strong>Self-declaration.</strong> The user types in a birth date or ticks a box saying they are old enough, with no evidence. Better Internet for Kids notes this depends on users being honest, so it is not always accurate.</li>\n<li><strong>Age verification.</strong> The service confirms an exact age, or that someone is over 18, using something like a passport, driving licence or electronic ID, or through a third-party provider that checks other records.</li>\n<li><strong>Age estimation.</strong> The service estimates an age range, often with software, for example from a face image, a voice or patterns of behaviour. How accurate it is depends on how it is done.</li>\n<li><strong>Combined (\"waterfall\") approaches.</strong> A service might use estimation first and ask for verification only from people close to the age limit. The ICO says users must be able to challenge a wrong decision.</li>\n</ul>\n<h2>Why ticking a box is weak</h2>\n<p>The ICO notes that under the UK's Online Safety Act, a method that relies only on self-declaration does not count as age verification or estimation. It advises services to avoid self-declaration where there are significant risks to children, because it can easily be got around.</p>\n<p>This matters for AI chat apps in particular. Unlike a film or a game, an AI chatbot's replies are generated on the spot. The same app can behave very differently from one conversation to the next, so a rating set at launch cannot describe every reply.</p>\n<h2>Checks should not cost your privacy</h2>\n<p>Age checks involve personal data, so they bring their own risks. The ICO tells services they \"must consider whether less privacy-intrusive approaches can achieve the same objective\". It notes that many third-party providers can give a simple yes-or-no answer, so the app learns whether you are old enough without keeping a copy of your ID.</p>\n<h2>What you can look for</h2>\n<ul>\n<li>Read the minimum age in the app's terms, not just the store label. They can differ.</li>\n<li>Try signing up. If all it asks is a birth date, assume a determined child could get in.</li>\n<li>Check what happens to the data used for any age check: is it deleted, or kept?</li>\n<li>For AI chat apps, look for controls a parent or user can set, such as content filters, and whether they can be switched off by the child.</li>\n<li>Use the parental controls on the phone or tablet itself, which can limit which apps can be downloaded.</li>\n<li>If an app shows harmful content to a child, report it to the app and, where your country has one, to the online safety or data protection regulator.</li>\n</ul>\n<h2>Why it matters for people staying in charge</h2>\n<p>Staying in charge includes knowing who a product is designed for, and being able to trust that the label means something. <a href=\"https://humasure.org/directives/#d7\">Directive 7, No manipulation</a>, asks that AI products do not exploit people who are more easily influenced, including children. <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>, covers being clear about what a product is and who it is for. <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>, means checks should collect only what they need.</p>\n<p>For more questions to put to any maker, see <a href=\"https://humasure.org/questions-to-ask/\">Questions to ask</a>.</p>"
+}

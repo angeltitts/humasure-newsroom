@@ -1,0 +1,10 @@
+Google to require AI agents to use official connections to Workspace data
+
+From 1 February 2027, AI agents must reach Google Workspace email, files and calendars through official agent connections, with new controls for approvals, audit logs and revoking access.
+
+Why it matters: D2 Bounded autonomy, D6 Secure and supported, D1 Always stoppable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Google Workspace Updates; Google Workspace Blog; Superpower Daily.
+
+#HumanInCharge #AISafety #RobotSafety

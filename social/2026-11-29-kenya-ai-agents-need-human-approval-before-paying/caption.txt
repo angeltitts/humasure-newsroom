@@ -1,0 +1,10 @@
+Kenya's data regulator: AI agents need human approval before paying or sharing data
+
+Kenya's Office of the Data Protection Commissioner has finalised AI guidance saying an AI agent should not move money, suspend an account or share personal data without documented human approval.
+
+Why it matters: D1 Always stoppable, D2 Bounded autonomy, D5 Private by default.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: PPC Land; AI Matter; Office of the Data Protection Commissioner (Kenya).
+
+#HumanInCharge #AISafety #RobotSafety #AIRegulation #Kenya

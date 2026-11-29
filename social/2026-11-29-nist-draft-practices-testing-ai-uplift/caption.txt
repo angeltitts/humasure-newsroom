@@ -1,0 +1,10 @@
+US standards agency drafts ways to test how much advanced AI changes what people can do
+
+NIST has published a draft guide for 'uplift' studies, which measure how an AI system changes what people and organisations can achieve, including possible misuse. Comments close on 22 February 2027.
+
+Why it matters: D9 Accountable, D6 Secure and supported, D2 Bounded autonomy.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: NIST; Cloud Security Alliance; AI.info.
+
+#HumanInCharge #AISafety #RobotSafety #AIResearch #UnitedStates

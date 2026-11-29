@@ -1,0 +1,10 @@
+Before you run a downloaded AI model on your computer: six checks
+
+AI models shared online are software, and software can be tampered with. Six checks, based on government cyber guidance, to stay in charge when you run one yourself.
+
+Why it matters: D6 Secure and supported, D2 Bounded autonomy, D1 Always stoppable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: US NSA AI Security Center with CISA, FBI, ASD's ACSC, Canadian Centre for Cyber Security, NCSC-NZ and NCSC-UK; US CISA; Australian Signals Directorate's ACSC with US, UK and New Zealand agencies.
+
+#HumanInCharge #AISafety #RobotSafety

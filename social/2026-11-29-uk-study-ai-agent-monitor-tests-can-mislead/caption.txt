@@ -1,0 +1,10 @@
+UK study: tests of AI agent monitors can look far safer than they are
+
+The UK AI Security Institute found one monitor missed 0.2% to 23% of harmful actions in tests, depending only on how the simulated attacks were made.
+
+Why it matters: D2 Bounded autonomy, D1 Always stoppable, D9 Accountable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: UK AI Security Institute; The Decoder; UK AI Security Institute.
+
+#HumanInCharge #AISafety #RobotSafety #AIResearch #UnitedKingdom

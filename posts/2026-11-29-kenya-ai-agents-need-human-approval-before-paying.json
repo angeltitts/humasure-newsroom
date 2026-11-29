@@ -1,0 +1,43 @@
+{
+  "id": "2026-11-29-kenya-ai-agents-need-human-approval-before-paying",
+  "type": "news",
+  "slug": "kenya-ai-agents-need-human-approval-before-paying",
+  "title": "Kenya's data regulator: AI agents need human approval before paying or sharing data",
+  "excerpt": "Kenya's Office of the Data Protection Commissioner has finalised AI guidance saying an AI agent should not move money, suspend an account or share personal data without documented human approval.",
+  "category": "Regulation",
+  "tags": [
+    "Kenya",
+    "Africa",
+    "AI agents",
+    "privacy",
+    "human oversight",
+    "data protection"
+  ],
+  "directives": [
+    "D1",
+    "D2",
+    "D5",
+    "D9"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "PPC Land: Kenya's privacy regulator says AI agents need human approval before paying",
+      "url": "https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/"
+    },
+    {
+      "title": "AI Matter: New turn in Kenya AI guidance with human approval for agents",
+      "url": "https://aimatter.in/2026/11/27/new-turn-in-kenya-ai-guidance-with-human-approval/"
+    },
+    {
+      "title": "Office of the Data Protection Commissioner (Kenya): Guidance Note on Artificial Intelligence, July 2026 draft (PDF)",
+      "url": "https://www.odpc.go.ke/wp-content/uploads/2026/07/AI-Guidance-Note.July-2026.pdf"
+    },
+    {
+      "title": "Kahawatungu: Kenya plans AI law in 2027 as MPs raise concerns over misinformation, job losses",
+      "url": "https://kahawatungu.com/kenya-plans-ai-law-in-2027-as-mps-raise-concerns-over-misinformation-job-losses/"
+    }
+  ],
+  "body_html": "<p>Kenya's Office of the Data Protection Commissioner (ODPC), the national regulator that enforces the country's Data Protection Act of 2019, has finalised a Guidance Note on Artificial Intelligence that includes rules for AI agents. Its foreword is dated 11 November 2026, and the text was reported publicly on 27 November 2026.</p>\n<p>An AI agent is software that does not only answer questions but takes actions for a person or a business, such as making a payment, changing an account or sending information to another company. The new note sets out when a person, not the software, has to say yes.</p>\n<h2>What the guidance says about AI agents</h2>\n<p>According to PPC Land, which read the 56-page November text, an AI agent should not make a payment, transfer money, suspend someone's account or pass personal data to a third party without \"documented human approval\". The approval has to be recorded, and the duty sits with the organisation that deploys the agent.</p>\n<p>The same report says the note also expects organisations to:</p>\n<ul>\n<li>define and write down what an agent is allowed to do;</li>\n<li>be able to pause and interrupt an agent, and roll back its actions;</li>\n<li>keep a complete, tamper-evident log of the agent's actions, the tools and data it used, and the approvals given;</li>\n<li>assess the risk of prompt injection, where hidden instructions in a web page, email or file try to steer the agent;</li>\n<li>name a person who is accountable for the agent.</li>\n</ul>\n<p>The note also states that accountability cannot be handed over to the system itself or to the company that supplied it.</p>\n<h2>What else changed since the July draft</h2>\n<p>The ODPC published a 36-page draft in July 2026 and consulted on it from 1 to 17 August 2026. That draft did not mention AI agents. It already explained that people have a right to ask for a human review of an adverse decision made solely by a computer, under section 35 of the Data Protection Act, and described itself as \"a minimum standard\".</p>\n<p>AI Matter reports that the final version widens the types of AI use it covers from four to seven. It keeps a table that makes a data protection impact assessment (a written check of risks to people before a system is used) mandatory for 8 of 12 listed AI uses. Platforms that personalise content or offers are expected to explain the main data and criteria they use, let people object, and offer a non-personalised option where possible. Profiling children for behavioural advertising is ruled out.</p>\n<h2>What is still unclear</h2>\n<p>The November text itself was not available on the ODPC website when this story was written, so the details above come from reports of it. Reports agree it is guidance that explains how the existing law applies, not a new law. They differ on what that means in practice: one describes it as advisory with no penalties of its own, while another notes that the ODPC can already issue enforcement notices and fines under the Data Protection Act. No start date has been reported.</p>\n<p>Separately, Kenya's digital economy ministry told a parliamentary committee in late November that a national AI policy is due to go to Cabinet by December 2026, with work on an AI bill planned from January 2027, according to Kahawatungu.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>The rule on approvals puts a person between an AI agent and the actions that are hardest to undo: money leaving an account, an account being shut, or personal data leaving the organisation. That is the core of <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>. The ability to pause and roll back an agent reflects <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>, and the logging and named-owner duties reflect <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. Limits on sharing personal data connect to <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>.</p>\n<p>Kenya's note spells out, in writing, when an AI agent must stop and ask a person. For anyone using an agent, a simple question follows: which of its actions need your approval, and can you see a record of what it did?</p>"
+}

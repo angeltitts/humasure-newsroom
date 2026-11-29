@@ -1,0 +1,37 @@
+{
+  "id": "2026-11-29-college-board-css-profile-breach-ai-tools",
+  "type": "news",
+  "slug": "college-board-css-profile-breach-ai-tools",
+  "title": "College Board takes CSS Profile offline after a breach it links to AI tools",
+  "excerpt": "The US education non-profit says attackers reached account systems, exposing names and email addresses for a small share of users, and that early findings point to AI attack tools.",
+  "category": "News",
+  "tags": [
+    "United States",
+    "security",
+    "AI agents",
+    "data breach",
+    "education"
+  ],
+  "directives": [
+    "D6",
+    "D9",
+    "D5"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "Fox News: College Board cyberattack exposes user data, disrupts CSS Profile access",
+      "url": "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service"
+    },
+    {
+      "title": "TechQuire: College Board confirms AI-assisted breach that took CSS Profile offline",
+      "url": "https://tech-quire.com/articles/college-board-ai-breach-css-profile-offline/"
+    },
+    {
+      "title": "Resultsense: NCSC warns of rising AI agent-driven cyber attacks in UK",
+      "url": "https://www.resultsense.com/news/2026-11-25-ncsc-agentic-ai-attacks-rise/"
+    }
+  ],
+  "body_html": "<p>The College Board, a US non-profit organisation that runs college admissions tests and the CSS Profile financial aid application, said on 27 November 2026 that it had found unauthorised access to its systems. It has temporarily disabled the CSS Profile and the creation of new accounts while it investigates.</p>\n<h2>What happened</h2>\n<p>In its statement, the College Board said: \"While our investigation is ongoing, we have determined that the activity involved access to the systems.\" According to reports of the statement, the affected information was basic account information, including names and email addresses, for a small subset of its accounts. The organisation started password resets for affected users and said it had found no evidence of improper access to test scores. It has notified federal law enforcement.</p>\n<p>The College Board's preliminary assessment says the activity appeared to involve \"sophisticated AI tools\". A spokesperson told Reuters, as reported by TechQuire, that early findings suggest an open-source AI attack tool called ARTEX. ARTEX is a framework that hands parts of an attack to separate AI agents. On 24 November the UK National Cyber Security Centre named it among several AI attack frameworks it has seen pointed at internet-facing systems, according to Resultsense.</p>\n<p>BleepingComputer, cited by TechQuire, reported that students noticed unexpected password changes on 26 November 2026 and that the way in was reportedly a sign-up page for professional accounts.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>How many accounts were affected. The College Board has said only a small subset of its accounts.</li>\n<li>Whether information entered in CSS Profile forms, which can include family financial details, was reached. Reports say this is still being assessed.</li>\n<li>Whether ARTEX was in fact used. The College Board calls this an early finding, and no group has claimed the attack.</li>\n<li>When CSS Profile will be back. Some financial aid deadlines fall as early as 1 December 2026; the College Board has said it is working on ways to help, but no extension had been announced at the time of writing.</li>\n</ul>\n<h2>Which Directives cover the risk</h2>\n<p>The UK National Cyber Security Centre said on 24 November that attacks using AI agents mostly exploit familiar weaknesses, such as weak sign-up and login pages, default passwords and poorly protected interfaces, only faster. That makes basic security, and fixing flaws quickly, more urgent. It is the focus of <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>. Prompt, clear notice to the people affected and a named organisation answering for the response reflect <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>, and collecting and exposing only the data that is needed connects to <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>.</p>\n<p>Incidents like this one are a reason for clear, independent security standards, not a reason to avoid online services.</p>\n<h2>Questions you can ask</h2>\n<p>If you use an online account that holds personal or financial information, you can ask the provider how it protects sign-up and login pages, how quickly it fixes known flaws, and how and when it will tell you about a breach. Humasure's <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> and <a href=\"https://humasure.org/security/\">security page</a> set out more. If you received a password reset you did not request, change your password and look out for emails that ask you to sign in through a link.</p>"
+}

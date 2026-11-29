@@ -1,0 +1,37 @@
+{
+  "id": "2026-11-29-nist-draft-practices-testing-ai-uplift",
+  "type": "news",
+  "slug": "nist-draft-practices-testing-ai-uplift",
+  "title": "US standards agency drafts ways to test how much advanced AI changes what people can do",
+  "excerpt": "NIST has published a draft guide for 'uplift' studies, which measure how an AI system changes what people and organisations can achieve, including possible misuse. Comments close on 22 February 2027.",
+  "category": "Research",
+  "tags": [
+    "United States",
+    "AI testing",
+    "standards",
+    "evaluation",
+    "frontier AI"
+  ],
+  "directives": [
+    "D9",
+    "D6",
+    "D2"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "NIST: Towards best practices for evaluating SI-driven uplift",
+      "url": "https://www.nist.gov/news-events/news/2026/11/towards-best-practices-evaluating-si-driven-uplift"
+    },
+    {
+      "title": "Cloud Security Alliance: Measuring uplift: what enterprises should demand under NIST SP 2400-801",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-nist-sp-2400-801-uplift-evaluation-2026112/"
+    },
+    {
+      "title": "AI.info: NIST seeks comment on draft practices for measuring SI-driven uplift",
+      "url": "https://ai.info/news/nist-draft-practices-si-driven-uplift-evaluations"
+    }
+  ],
+  "body_html": "<p>The US National Institute of Standards and Technology (NIST), the federal agency that develops measurement methods and technical standards, published a draft guide on 24 November 2026 on how to test what an advanced AI system actually changes for the people who use it. Public comments are open until 22 February 2027.</p>\n<p>The draft, NIST Special Publication 2400-801, \"Practices for Evaluating SI-Driven Uplift\", comes from NIST's Center for Advancing Innovation and Standards for Super Intelligence (CAISSI). NIST uses the term \"super intelligence\", or SI, for advanced AI systems.</p>\n<h2>What \"uplift\" means</h2>\n<p>NIST says an uplift evaluation \"assesses the impacts of deploying an SI system on outcomes for people and organizations.\" In plain terms, it asks: with the AI system, can people do something faster, better or differently than without it? NIST's examples include a team's productivity and a cybersecurity expert's ability to patch software flaws.</p>\n<p>The same method can be used to study risk. According to an analysis by the Cloud Security Alliance, a non-profit security group, the draft covers misuse studies too, where the question is how much an AI system could help someone cause harm. For those, it says testers need to look at worst cases and the spread of results, not just averages.</p>\n<h2>What the draft proposes</h2>\n<p>The draft is organised in three stages:</p>\n<ol>\n<li>define the objective, the uplift being tested and the study's parameters;</li>\n<li>design and run the study;</li>\n<li>document, analyse and report the results.</li>\n</ol>\n<p>The Cloud Security Alliance counts 11 numbered practices across these stages. It highlights several points: a benchmark score on its own is not evidence of uplift, because uplift is about people's outcomes compared with a situation without the AI; people's own reports of being more productive need checking; and the exact set-up tested (model version, safeguards, tools and how much the model may compute) can change the results.</p>\n<h2>What is not settled</h2>\n<p>This is a first public draft. NIST's page says the institute expects to produce further voluntary guidelines for other kinds of evaluation; the Cloud Security Alliance describes this draft as voluntary guidance too. It does not require anyone to run uplift studies.</p>\n<p>The Cloud Security Alliance also points to gaps it sees: limited advice on threat models, no link between uplift results and decisions such as whether to release a system, and no treatment of conflicts of interest when developers test their own products. NIST asks commenters whether practices are missing, which kinds of uplift beyond productivity matter, and when uplift studies are more or less useful. Comments can be sent by email to SP-2400-801@nist.gov; NIST says it does not plan to publish them.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>Claims about what AI can do, good or bad, are only as reliable as the tests behind them. Shared methods for measuring real effects on people make results easier to compare and check, which supports <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. Studies of misuse, such as whether a system helps attackers, connect to <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>, and knowing what a system really adds to someone's abilities helps decide how much freedom it should have, the heart of <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>.</p>\n<p>For anyone reading a product's claims, a useful question is: was this tested with real people against a fair comparison, and who did the testing?</p>"
+}

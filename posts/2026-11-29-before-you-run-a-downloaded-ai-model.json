@@ -1,0 +1,39 @@
+{
+ "id": "2026-11-29-before-you-run-a-downloaded-ai-model",
+ "type": "guide",
+ "slug": "before-you-run-a-downloaded-ai-model",
+ "title": "Before you run a downloaded AI model on your computer: six checks",
+ "excerpt": "AI models shared online are software, and software can be tampered with. Six checks, based on government cyber guidance, to stay in charge when you run one yourself.",
+ "category": "Explainers",
+ "tags": [
+  "global",
+  "security",
+  "AI models",
+  "AI agents",
+  "supply chain",
+  "consumer guide"
+ ],
+ "directives": [
+  "D6",
+  "D2",
+  "D1",
+  "D5"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "US NSA AI Security Center with CISA, FBI, ASD's ACSC, Canadian Centre for Cyber Security, NCSC-NZ and NCSC-UK: Deploying AI Systems Securely (April 2024)",
+   "url": "https://www.ic3.gov/CSA/2024/240415.pdf"
+  },
+  {
+   "title": "US CISA: Joint Guidance on Deploying AI Systems Securely (15 April 2024)",
+   "url": "https://cisa.gov/news-events/alerts/2024/04/15/joint-guidance-deploying-ai-systems-securely"
+  },
+  {
+   "title": "Australian Signals Directorate's ACSC with US, UK and New Zealand agencies: AI data security (23 May 2025)",
+   "url": "https://www.cyber.gov.au/business-government/secure-design/artificial-intelligence/ai-data-security"
+  }
+ ],
+ "body_html": "<p>More and more people run AI models on their own computers instead of in the cloud. Students, small businesses, researchers and hobbyists download models from public sharing sites and use them for chat, coding or as the brain of an AI agent. That can be good for privacy, because your words stay on your machine. But it also means you are installing software from the internet.</p>\n<p>Cyber security agencies from the United States, Australia, Canada, New Zealand and the United Kingdom put it plainly in their joint guidance on deploying AI systems: \"Models are software, and, like all other software, may have vulnerabilities, other weaknesses, or malicious code or properties.\" Their guidance is written for organisations, but the ideas apply to anyone. Here are six checks based on it.</p>\n<h2>1. Know who made the file</h2>\n<p>A popular model is often re-uploaded many times by different people, sometimes renamed or modified. Prefer the original publisher's own release, or a copy from someone with a long, visible track record. Be careful with copies from new or unknown accounts, especially ones that promise to remove a model's safety features. The joint guidance asks organisations to review the source of AI models and the security of their supply chain before anything else.</p>\n<h2>2. Check the file has not been changed</h2>\n<p>Many publishers list a checksum (also called a hash) for each file: a short code that changes completely if even one byte of the file changes. Your computer can calculate the same code for the file you downloaded. If the two do not match, delete the file. The Australian Cyber Security Centre and the other agencies behind its AI data security guidance advise doing a hash check at the time of download. Where publishers sign their files digitally, checking the signature goes a step further and confirms who released it.</p>\n<h2>3. Remember the model is more than its weights</h2>\n<p>A model download can include extra parts besides the trained numbers: settings, instructions for how conversations are formatted, and sometimes code that runs when the model loads. These parts can be altered without changing how the model seems to behave. Read what a download contains, and be wary of any model that asks you to run extra code or scripts to make it work.</p>\n<h2>4. Try it somewhere isolated first</h2>\n<p>The joint guidance says not to run models right away in your main environment. It recommends inspecting imported models first, and running models inside hardened containers or virtual machines. At home, the simple version is a separate user account, a virtual machine, or a spare computer with no saved passwords or important files, at least until you trust the model.</p>\n<h2>5. Do not give a new model the keys</h2>\n<p>A model on its own produces text. It becomes powerful when it is connected to tools, for example as an agent that can run commands, read your files or browse for you. The joint guidance calls for least privilege: give a system only the access it needs. Keep an agent's permissions narrow, require your confirmation before it runs commands or deletes anything, and never copy and run a command a model suggests unless you understand what it does. This is <a href=\"https://humasure.org/directives/#d2\">bounded autonomy</a> in practice, and it keeps you able to <a href=\"https://humasure.org/directives/#d1\">stop</a> what you started.</p>\n<h2>6. Keep watch and keep things updated</h2>\n<p>The guidance recommends logging what an AI system does and watching for unexpected changes. For a home user, that means noticing if your computer slows down, makes unfamiliar network connections, or creates programs you did not install. Keep the app you use to run models up to date, since its makers fix security flaws over time. If something looks wrong, disconnect from the network, remove the model, and change passwords from a different, clean device.</p>\n<h2>Why this matters</h2>\n<p>Open models give people more choice and more control over their own data, in line with <a href=\"https://humasure.org/directives/#d5\">Private by default</a>. Keeping that control means treating models with the same care as any other software, which is the idea behind <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>. As Humasure puts it on its <a href=\"https://humasure.org/security/\">security page</a>, a hacked robot is one nobody is in charge of, and the same goes for a hacked computer. A few checks before you press run keep you in charge.</p>\n<p><em>This guide gives general safety information, not professional security advice for a specific system.</em></p>"
+}

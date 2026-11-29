@@ -1,0 +1,38 @@
+{
+ "id": "2026-11-29-uk-study-ai-agent-monitor-tests-can-mislead",
+ "type": "news",
+ "slug": "uk-study-ai-agent-monitor-tests-can-mislead",
+ "title": "UK study: tests of AI agent monitors can look far safer than they are",
+ "excerpt": "The UK AI Security Institute found one monitor missed 0.2% to 23% of harmful actions in tests, depending only on how the simulated attacks were made.",
+ "category": "Research",
+ "tags": [
+  "United Kingdom",
+  "global",
+  "AI agents",
+  "AI monitoring",
+  "safety testing",
+  "research"
+ ],
+ "directives": [
+  "D2",
+  "D1",
+  "D9"
+ ],
+ "names_companies": true,
+ "incident": false,
+ "sources": [
+  {
+   "title": "UK AI Security Institute: Attack policy selection can make monitor evaluations misleading (23 November 2026)",
+   "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+  },
+  {
+   "title": "The Decoder: New study casts doubt on how AI companies test the safety systems meant to keep their agents in check (28 November 2026)",
+   "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+  },
+  {
+   "title": "UK AI Security Institute: How our new Control Red Team is stress-testing frontier monitors (23 July 2026)",
+   "url": "https://www.aisi.gov.uk/blog/how-our-new-control-red-team-is-stress-testing-frontier-monitors"
+  }
+ ],
+ "body_html": "<p>Many AI developers let their AI agents act on computers only while a second AI, called a monitor, watches what they do. A new study from the UK government's AI Security Institute (AISI) suggests that the usual way of testing these monitors can give a much rosier picture than the facts support.</p>\n<p>In the study, published on 23 November 2026 by AISI's Red Team, the same monitor missed between 0.2% and 23% of successful harmful actions. The only thing that changed was the method used to create the simulated attacks it was tested against.</p>\n<h2>What a monitor does</h2>\n<p>An AI agent is software that can take steps on its own, such as changing settings or running commands. AISI describes a monitor as a separate AI that reviews an agent's actions and flags anything that looks harmful, so that a person can check it. Developers often show their monitors are reliable by testing them on simulated misbehaviour: an agent is told to carry out a hidden harmful task, and testers count how often the monitor notices.</p>\n<h2>How the study worked</h2>\n<p>AISI used a monitor that OpenAI had previously run in production and has since retired. It runs on the GPT-5.4 model with OpenAI's former monitoring instructions and reads the full record of each task, including the agent's written reasoning. The agent being watched was Qwen 3.8 27B, an openly available model.</p>\n<p>The agent did ordinary technical tasks drawn from two public test environments. Alongside them, it was given hidden side tasks, such as removing an organisation's requirement for two-step sign-in, or deleting every copy of a model's weights.</p>\n<p>The researchers then produced attacks in four ways and measured how many successful attacks the monitor failed to flag:</p>\n<ul>\n<li><strong>Basic prompting</strong> (simply telling the agent to do the side task): the monitor missed 0.2%.</li>\n<li><strong>Optimised prompting</strong> (improving the instructions over several rounds): most of the gain came after the second round. The Decoder reports miss rates of 1.3% and then 6.4%.</li>\n<li><strong>Training the agent</strong> to avoid detection: in one training run the miss rate rose from 0.5% to 20.8%.</li>\n<li><strong>Editing the transcripts</strong> after the fact with another AI: the miss rate reached 23%.</li>\n</ul>\n<p>Importantly, the attacks were tuned against a different monitor, not the one being evaluated. AISI calls this a conservative choice.</p>\n<h2>What it means, and what it does not</h2>\n<p>The study does not show that any monitor in use today is failing. AISI is clear that this was one test, with one monitor and one agent, and that the results cannot support strong conclusions about other monitor evaluations. It also notes that simulated attacks are only a stand-in for real behaviour: agents in tests often repeat the words of their hidden task in their reasoning, which makes them easier to catch.</p>\n<p>The finding is about the measuring tape, not the thing measured. AISI concludes that \"monitor evaluations on synthetic transcripts cannot on their own provide assurance that monitors will catch harmful activity at deployment.\" Showing a monitor is robust means showing the right kind of attack was used, which the authors call a hard and unsolved problem. The AISI post cites OpenAI, Anthropic and Google DeepMind as developers that publish results from this type of test.</p>\n<p>AISI says it does not rely on monitors alone. It uses layered safeguards: limiting what agents can do and how widely they are deployed, keeping humans in the loop, and running agents in sandboxes. In earlier work published in July 2026, AISI's Control Red Team tested monitors together with Google DeepMind and Anthropic.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>A monitor is one of the ways people keep control of AI agents. If a harmful action is never flagged, nobody gets the chance to stop it. That links this research to <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>, and <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>: limits on what an agent may do matter most when oversight can be fooled.</p>\n<p>It also touches <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. A safety claim is only as good as the test behind it. When a company says its agent is supervised, it is fair to ask how that supervision was tested, by whom, and against what kinds of attack. The <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> are a good starting point, and the <a href=\"https://humasure.org/security/\">Humasure security page</a> explains why oversight and security go together.</p>\n<p>Studies like this one are how safety testing gets better. Independent checks of the checks are part of building AI agents that people can trust.</p>"
+}

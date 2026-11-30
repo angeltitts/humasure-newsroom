@@ -1,0 +1,51 @@
+{
+  "id": "2026-11-30-france-guide-ai-in-care-keeps-clinicians-in-charge",
+  "type": "news",
+  "slug": "france-guide-ai-in-care-keeps-clinicians-in-charge",
+  "title": "France's health and privacy regulators publish a guide to using AI safely in care",
+  "excerpt": "France's health quality authority and its data protection regulator have published an 11-part guide for hospitals and doctors using AI, built around human supervision and clear patient information.",
+  "category": "Regulation",
+  "tags": [
+    "France",
+    "European Union",
+    "health care",
+    "human oversight",
+    "privacy",
+    "AI at work"
+  ],
+  "directives": [
+    "D2",
+    "D5",
+    "D9",
+    "D10"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "CNIL: IA en contexte de soins – accompagner le bon usage avec le guide CNIL et HAS (27 November 2026)",
+      "url": "https://cnil.fr/fr/ia-en-soins-guide-has-cnil"
+    },
+    {
+      "title": "Haute Autorité de santé: IA en santé – la HAS et la CNIL posent les repères d'un usage sûr et responsable (27 November 2026)",
+      "url": "https://www.has-sante.fr/jcms/p_4619911/en/ia-en-sante-la-has-et-la-cnil-posent-les-reperes-d-un-usage-sur-et-responsable"
+    },
+    {
+      "title": "CNIL: IA et santé – la HAS et la CNIL lancent une consultation publique sur un projet de guide (March 2026)",
+      "url": "https://www.cnil.fr/fr/ia-et-sante-la-has-et-la-cnil-lancent-une-consultation-publique-sur-un-projet-de-guide"
+    },
+    {
+      "title": "Next: IA dans les soins – la CNIL et la HAS joignent leurs forces dans un guide",
+      "url": "https://next.ink/270779/ia-dans-les-soins-la-cnil-et-la-has-joignent-leurs-forces-dans-un-guide/"
+    },
+    {
+      "title": "Clubic: La HAS et la CNIL listent les obligations des cabinets médicaux équipés d'IA",
+      "url": "https://www.clubic.com/actualite-641584-ia-en-soins-la-has-et-la-cnil-publient-un-guide-essentiel-pour-encadrer-les-pratiques-medicales.html"
+    },
+    {
+      "title": "PPC Land: French hospitals need no specific patient consent to use AI, CNIL and HAS say",
+      "url": "https://ppc.land/french-hospitals-need-no-specific-patient-consent-to-use-ai-cnil-and-has-say/"
+    }
+  ],
+  "body_html": "<p>Two French public bodies have set out how hospitals, clinics and doctors should use artificial intelligence in patient care. On 27 November 2026 the <a href=\"https://www.has-sante.fr/jcms/p_4619911/en/ia-en-sante-la-has-et-la-cnil-posent-les-reperes-d-un-usage-sur-et-responsable\">Haute Autorité de santé (HAS)</a>, France's independent authority for health care quality, and the <a href=\"https://cnil.fr/fr/ia-en-soins-guide-has-cnil\">CNIL</a>, France's data protection regulator, published a joint guide called \"AI in a care setting: supporting good use\".</p>\n<h2>What the guide covers</h2>\n<p>The guide is organised in 11 sheets that follow an AI system through its whole life in a care setting: internal organisation and governance, buying and contracts, training and access rights, informing patients, consent and patient rights, organising care, use day to day, human supervision, keeping records of use and results, quality management and safety monitoring, and the end of the system's life.</p>\n<p>According to the CNIL, each sheet sets out recommended principles, and some are marked as priorities. Reports by <a href=\"https://next.ink/270779/ia-dans-les-soins-la-cnil-et-la-has-joignent-leurs-forces-dans-un-guide/\">Next</a> and <a href=\"https://ppc.land/french-hospitals-need-no-specific-patient-consent-to-use-ai-cnil-and-has-say/\">PPC Land</a> count 72 principles, 25 of them priorities. Next reports that the principles are recommendations, while the legal obligations each sheet lists come from existing law.</p>\n<p>The guide is written for organisations and professionals that use AI tools, which European law calls \"deployers\": hospitals, clinics, laboratories, imaging centres and doctors in private practice. It does not cover how developers build the tools. A draft was open for <a href=\"https://www.cnil.fr/fr/ia-et-sante-la-has-et-la-cnil-lancent-une-consultation-publique-sur-un-projet-de-guide\">public consultation</a> from 5 March to 16 April 2026.</p>\n<h2>The professional stays responsible</h2>\n<p>The HAS announcement is clear about who is in charge. In its words, the arrival of AI in care \"in no way calls into question the essential role of the health professional\" (our translation). The professional remains responsible for their decisions, keeps their independence and freedom to decide, and needs to understand the limits of the tool. A whole sheet of the guide is given to human supervision.</p>\n<h2>What patients are told</h2>\n<p>The HAS says the guide stresses clear information for patients and extra care when patients' personal and health data is reused. According to <a href=\"https://www.clubic.com/actualite-641584-ia-en-soins-la-has-et-la-cnil-publient-un-guide-essentiel-pour-encadrer-les-pratiques-medicales.html\">Clubic</a> and PPC Land, the guide does not ask for a separate consent just because AI is used in routine care. It does call for patients' agreement before their voice, video or photos are recorded, for example by an assistant that drafts consultation notes. Clubic reports that raw audio should be deleted once the written transcript has been checked.</p>\n<p>PPC Land reports that if a supplier wants to reuse care data to train its own AI, that is treated as a separate use of the data, which in principle needs the prior written agreement of the hospital or practice responsible for the data.</p>\n<h2>What is still unknown</h2>\n<p>The guide's principles are not binding on their own, so how widely they are followed will depend on each organisation. Clubic and PPC Land report that the HAS plans to include AI criteria in its 2027 certification of health care establishments, which would give hospitals a reason to apply them. Timelines for the stricter EU AI Act rules on medical AI also matter here, and reports differ on how final the latest changes to those dates are.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>This guide puts into practice several ideas behind the <a href=\"https://humasure.org/directives/\">Humasure Directives</a>. A named human keeps the final say over decisions (<a href=\"https://humasure.org/directives/#d2\">D2 Bounded autonomy</a>). Recordings and data are handled with care and not reused without agreement (<a href=\"https://humasure.org/directives/#d5\">D5 Private by default</a>). Someone clearly answers for how the tool is used (<a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>). And the guide follows the system to its retirement, not just its launch (<a href=\"https://humasure.org/directives/#d10\">D10 Safe for its whole life</a>).</p>\n<p>For patients anywhere, the guide suggests sensible questions: is AI being used in my care, who checks its output, and is my voice or image being recorded? Humasure's list of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> can help with conversations about any AI product.</p>"
+}

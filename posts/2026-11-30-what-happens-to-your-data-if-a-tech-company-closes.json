@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-30-what-happens-to-your-data-if-a-tech-company-closes",
+  "type": "guide",
+  "slug": "what-happens-to-your-data-if-a-tech-company-closes",
+  "title": "What happens to your chats and data if an AI or device company closes or is sold",
+  "excerpt": "AI apps, chatbots and smart devices can hold very personal data. Here is what can happen to it when a company fails or changes owner, and the steps you can take while the service still runs.",
+  "category": "Explainers",
+  "tags": [
+    "global",
+    "United States",
+    "United Kingdom",
+    "privacy",
+    "AI chatbots",
+    "connected devices"
+  ],
+  "directives": [
+    "D5",
+    "D10",
+    "D9"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Legal Information Institute (Cornell Law School): 11 U.S. Code § 332 – Consumer privacy ombudsman",
+      "url": "https://www.law.cornell.edu/uscode/text/11/332"
+    },
+    {
+      "title": "UK Information Commissioner's Office: Your right to get your data deleted",
+      "url": "https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted"
+    },
+    {
+      "title": "UK Information Commissioner's Office: Your data protection rights",
+      "url": "https://ico.org.uk/for-organisations/advice-for-small-organisations/getting-started-with-gdpr/your-data-protection-rights/"
+    }
+  ],
+  "body_html": "<p>AI chatbots, companion apps, voice assistants, home robots and other connected devices can collect some of the most personal information people share: conversations, voice recordings, photos, health details, routines at home. Most of the time that data sits with the company that runs the service. But companies close, run out of money, merge or are sold. This guide explains, in general terms, what can happen to your data when that happens, and what you can do now.</p>\n<p>It is general information, not legal advice. Rules differ from country to country.</p>\n<h2>Data can be treated as a business asset</h2>\n<p>When a company is sold or goes through an insolvency process (in the United States, bankruptcy; elsewhere often called administration or liquidation), its customer data may be counted among the things it owns. A buyer may want it. Many privacy policies include a section on \"business transfers\" or \"mergers and acquisitions\" that says data may pass to a new owner.</p>\n<p>Some legal systems add checks. In the United States, the Bankruptcy Code provides for a <a href=\"https://www.law.cornell.edu/uscode/text/11/332\">consumer privacy ombudsman</a>: in certain sales of personal information that need a court hearing, the court orders that an independent person be appointed. That person can tell the court about the company's privacy policy, what consumers could lose or gain if the sale goes ahead, and alternatives that would reduce the privacy losses. These checks help, but they do not guarantee that data stays where you expect.</p>\n<h2>Your rights may still apply</h2>\n<p>In the UK and the European Union, data protection law gives people rights over their personal data, including the right to see it, correct it, move it and, in some cases, have it deleted. The UK Information Commissioner's Office lists these rights and explains that you can ask for deletion \"verbally or in writing\". The <a href=\"https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted\">ICO's guidance</a> says an organisation normally has one calendar month to respond, that a request is usually free, and that you can complain to the ICO if you are not satisfied. The right to erasure applies only in certain situations, for example when the data is no longer needed or you withdraw your consent, and it can also apply when the data was collected from you as a child for an online service.</p>\n<p>Other countries have their own rules, and some places have few. Check your national data protection authority for what applies to you.</p>\n<h2>Six things you can do while the service still runs</h2>\n<ol>\n<li><strong>Read the \"business transfer\" part of the privacy policy.</strong> Look for what it says about data if the company is sold, merges or closes, and whether a new owner must keep the same promises.</li>\n<li><strong>Download what you want to keep.</strong> Many services offer an export of your chats, recordings or settings. Do it before you need it.</li>\n<li><strong>Delete what you no longer need.</strong> Old conversations and recordings that are deleted cannot be sold later. Check whether deletion is immediate or takes time.</li>\n<li><strong>Turn off training on your data if you can.</strong> Some AI services let you opt out of your conversations being used to train models.</li>\n<li><strong>Use your rights.</strong> Where the law gives you a right to access or delete data, use it. Keep a copy of your request and the reply.</li>\n<li><strong>Watch for notices.</strong> If a service announces a sale, shutdown or change of owner, read the email or notice. It may give a deadline to delete your data or close your account.</li>\n</ol>\n<h2>For devices and robots, think about the hardware too</h2>\n<p>When a device maker closes, its app and cloud service may stop. A robot or camera that depends on that service may lose features or stop getting security updates. Before you buy, check how long the maker promises support; before you dispose of a device, reset it. Humasure's guides on <a href=\"https://humasure.org/security/\">security</a> and staying in charge cover both.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Being in charge of a product includes being in charge of what it knows about you, for as long as that data exists. <a href=\"https://humasure.org/directives/#d5\">D5 Private by default</a> asks that personal data is protected and not reused without permission. <a href=\"https://humasure.org/directives/#d10\">D10 Safe for its whole life</a> asks makers to plan for the end of a product, including a company closing. <a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a> asks that someone answers for those promises. For more, see Humasure's <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> any maker.</p>"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "2026-11-30-us-states-object-to-sale-of-character-ai-user-chats",
+  "type": "news",
+  "slug": "us-states-object-to-sale-of-character-ai-user-chats",
+  "title": "US states object to plan to sell Character.AI users' chats in bankruptcy",
+  "excerpt": "A coalition of 42 US state attorneys general has asked a bankruptcy court to stop or limit the sale of Character.AI users' chat histories, including those of children, ahead of an auction set for 1 December.",
+  "category": "News",
+  "tags": [
+    "United States",
+    "AI companions",
+    "AI chatbots",
+    "privacy",
+    "children",
+    "bankruptcy"
+  ],
+  "directives": [
+    "D5",
+    "D10",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "TechCrunch: Character.AI's plan to auction off users' private chats challenged by state AGs (25 November 2026)",
+      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+    },
+    {
+      "title": "Engadget: State AGs are trying to stop Character.AI from auctioning off users' chat histories (25 November 2026)",
+      "url": "https://www.engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories/"
+    },
+    {
+      "title": "New York State Attorney General: Attorney General James urges court to protect children and consumers in Character.AI bankruptcy (14 October 2026)",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-urges-court-protect-children-and-consumers-characterai"
+    },
+    {
+      "title": "California Attorney General: Attorney General Bonta seeks consumer protections in Character.AI bankruptcy (15 October 2026)",
+      "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-seeks-consumer-protections-characterai-bankruptcy"
+    },
+    {
+      "title": "PPC Land: 39 states and DC ask court to deny Disney's $20m Character.AI deal (19 November 2026)",
+      "url": "https://ppc.land/39-states-and-dc-ask-court-to-deny-disneys-20m-character-ai-deal/"
+    }
+  ],
+  "body_html": "<p>State law enforcement officials across the United States are asking a court to protect the private conversations of people who used Character.AI, an app for chatting with AI characters, as the company that makes it sells its assets in bankruptcy.</p>\n<h2>What happened</h2>\n<p>Character Technologies, the maker of Character.AI, filed for Chapter 11 bankruptcy protection in the US Bankruptcy Court for the District of Delaware on 12 October 2026, according to <a href=\"https://ppc.land/39-states-and-dc-ask-court-to-deny-disneys-20m-character-ai-deal/\">PPC Land</a>, which reviewed the court docket. Chapter 11 lets a company reorganise or sell its assets under court supervision. An auction of the app and its user data is scheduled for 1 December 2026, according to <a href=\"https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/\">TechCrunch</a>, <a href=\"https://www.engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories/\">Engadget</a> and PPC Land.</p>\n<p>TechCrunch reports that the opening bid was made by Smirks and Pangs Acquisition LLC, a Delaware company formed on 13 November 2026 and named as the base bidder the next day. Engadget reports that how the bidder is funded has not been disclosed.</p>\n<p>In late November, a coalition of 42 state attorneys general (each state's top legal officer) filed an objection. According to the reports, they say the chat histories of more than 21 million US accounts are at stake, including more than 2.1 million belonging to minors, along with IP addresses and other personal data. Engadget reports that they asked the court to block the sale to the current bidder and to keep children's conversations and other sensitive data out of any sale. Engadget quotes the filing: \"Nothing in the agreement restricts what the buyer may do with the data after closing, including selling it.\"</p>\n<p>This builds on an earlier step. In October, 40 attorneys general filed a notice in the case. The <a href=\"https://ag.ny.gov/press-release/2026/attorney-general-james-urges-court-protect-children-and-consumers-characterai\">New York Attorney General's office</a> said they wanted, among other things, effective age checks, limits on training AI with users' data without valid consent, and a chance for users to see and delete their data before any sale. The office warned that people's conversations \"could be sold off to the highest bidder.\" The <a href=\"https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-seeks-consumer-protections-characterai-bankruptcy\">California Attorney General's office</a> said the company's voluntary limits for minors were not compulsory and could be reversed by a new owner.</p>\n<h2>The company's position</h2>\n<p>TechCrunch reports that the company has said in a blog post that users' data remains protected under its privacy policy. The articles we read did not report a response from the company to the November objection.</p>\n<h2>What is still unknown</h2>\n<p>It is not known whether the auction will go ahead on 1 December as planned, who will end up buying the assets, or what conditions the court will set on any transfer of user data. The court has not yet ruled on the objections, as far as the published reports show. Coalition counts also differ between filings and reports.</p>\n<h2>Which Directives cover the risk</h2>\n<p>Conversations with companion chatbots can hold some of the most personal things people say. <a href=\"https://humasure.org/directives/#d5\">D5 Private by default</a> asks that personal data be protected and not reused without permission. <a href=\"https://humasure.org/directives/#d10\">D10 Safe for its whole life</a> asks makers to plan for the end of a product, including what happens to data if a company closes or changes hands. <a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a> asks that someone clearly answers for those promises, whoever owns the product.</p>\n<p>Cases like this are one reason independent standards exist: a promise in a privacy policy is only as strong as the plan for keeping it when a business changes.</p>\n<h2>Questions you can ask any maker</h2>\n<ul>\n<li>What happens to my conversations and recordings if your company is sold or closes?</li>\n<li>Can I download and delete my data at any time, and how long does deletion take?</li>\n<li>Will a new owner be bound by the privacy promises you made to me?</li>\n<li>Do you use my conversations to train AI, and can I say no?</li>\n</ul>\n<p>More questions are on Humasure's <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> page.</p>"
+}

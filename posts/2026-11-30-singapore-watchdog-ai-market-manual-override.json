@@ -1,0 +1,35 @@
+{
+  "id": "2026-11-30-singapore-watchdog-ai-market-manual-override",
+  "type": "news",
+  "slug": "singapore-watchdog-ai-market-manual-override",
+  "title": "Singapore watchdog sets eight AI principles and urges manual overrides in AI products",
+  "excerpt": "Singapore's competition and consumer regulator flags AI fake reviews, personalised dark patterns and unsafe AI behaviour in physical products, and asks businesses for override mechanisms AI cannot bypass.",
+  "category": "Regulation",
+  "tags": [
+    "Singapore",
+    "Asia-Pacific",
+    "consumer protection",
+    "AI agents",
+    "product safety",
+    "dark patterns"
+  ],
+  "directives": [
+    "D1",
+    "D3",
+    "D7",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Competition and Consumer Commission of Singapore: CCS releases findings on Singapore's artificial intelligence market and sets out guiding principles to safeguard competition and consumers",
+      "url": "https://www.ccs.gov.sg/media-and-events/newsroom/announcements-and-media-releases/ccs-releases-findings-on-singapore-s-artificial-intelligence-market-and-sets-out-guiding-principles-to-safeguard-competition-and-consumers/"
+    },
+    {
+      "title": "Capital FM (Xinhua): Singapore watchdog flags AI risks to competition, consumers",
+      "url": "https://capitalfm.africa/singapore-watchdog-flags-ai-risks-to-competition-consumers/"
+    }
+  ],
+  "body_html": "<p>Singapore's Competition and Consumer Commission (CCS), the government body that enforces the country's competition and consumer protection laws, published the findings of its first market study on artificial intelligence on 27 November 2026. Alongside the findings it set out eight voluntary principles for businesses that build or use AI.</p>\n<p>The study looked at three areas: how much power a few firms hold in AI markets, whether AI can be used to weaken competition, and the risks AI creates for consumers. It is the first in a series on digital markets, with studies on cloud services and online advertising technology to follow.</p>\n<h2>Consumer risks the regulator found</h2>\n<ul>\n<li><strong>Fake reviews:</strong> CCS says some businesses have used AI to produce fake reviews at greater scale and with more polish. In 2026 it acted against a provider that used generative AI to write fake reviews for about 100 businesses.</li>\n<li><strong>Personalised dark patterns:</strong> AI can tailor misleading tactics, such as false \"only a few left\" messages, to each shopper and make them easier to build into websites. CCS notes that their hidden nature makes them hard to detect.</li>\n<li><strong>Physical products:</strong> as AI is built into smart home appliances and autonomous vehicles, it could cause unsafe behaviour. CCS encourages businesses to include robust manual override mechanisms and components that the AI cannot override.</li>\n</ul>\n<p>On competition, CCS says AI pricing tools may learn to coordinate prices with competitors without being told to, and could help rivals share sensitive information. On AI agents, software that acts for a user, it expects the market to develop competitively, but says concerns would arise if a dominant provider stopped rival agents from working on its systems.</p>\n<h2>The eight principles</h2>\n<p>The principles are voluntary. CCS calls them pro-market principles:</p>\n<ol>\n<li><strong>Pro-competitive algorithms:</strong> design and monitor AI so it does not coordinate with competitors or share sensitive information.</li>\n<li><strong>Accessibility:</strong> fair access to key AI resources on reasonable terms.</li>\n<li><strong>Flexibility:</strong> let AI systems work together and make it easy to switch providers.</li>\n<li><strong>Fairness:</strong> use fair, objective criteria for AI-driven decisions and recommendations.</li>\n<li><strong>Transparency:</strong> explain clearly what AI can and cannot do, without misleading claims.</li>\n<li><strong>Diversity:</strong> encourage a range of offerings, including open- and closed-source models.</li>\n<li><strong>Accountability:</strong> document AI decision-making, assign clear responsibility and give people a way to raise concerns or seek remedies.</li>\n<li><strong>Accuracy:</strong> test and review models regularly for accurate, reliable outputs.</li>\n</ol>\n<p>CCS chief executive Alvin Koh said AI brings benefits, but \"these must not come at the expense of fair competition and consumer interests.\" The release does not announce new rules, a consultation or a deadline. It points to the full report on the CCS website.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>The call for manual overrides that AI cannot bypass is the same idea as Humasure's first Directive: a person must always be able to stop the machine (<a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a>), especially when AI controls something physical (<a href=\"https://humasure.org/directives/#d3\">D3 Physical safety</a>). The warnings on fake reviews and personalised dark patterns concern <a href=\"https://humasure.org/directives/#d7\">D7 No manipulation</a>, and the accountability principle matches <a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>.</p>\n<p>Consumers anywhere can ask a maker of an AI-enabled product how to override or stop it, and whether the AI can block that override. More questions are on our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> page.</p>"
+}

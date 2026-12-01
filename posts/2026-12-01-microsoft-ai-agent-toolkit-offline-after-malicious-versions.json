@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-01-microsoft-ai-agent-toolkit-offline-after-malicious-versions",
+ "type": "news",
+ "slug": "microsoft-ai-agent-toolkit-offline-after-malicious-versions",
+ "title": "Microsoft keeps AI agent toolkit offline after malicious versions were published",
+ "excerpt": "Two versions of a Python package for building AI agents stole passwords and tokens for about an hour on 17 November. How the attacker got in is still disputed.",
+ "category": "News",
+ "tags": [
+  "global",
+  "United States",
+  "security",
+  "AI agents",
+  "software supply chain"
+ ],
+ "directives": [
+  "D6",
+  "D10",
+  "D9",
+  "D2"
+ ],
+ "names_companies": true,
+ "incident": true,
+ "sources": [
+  {
+   "title": "GitHub Advisory Database: Malicious code in agent-framework (PyPI), GHSA-764m-3ppc-5m73",
+   "url": "https://github.com/advisories/GHSA-764m-3ppc-5m73"
+  },
+  {
+   "title": "The Register: Microsoft keeps Agent Framework offline after malware mess",
+   "url": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365"
+  },
+  {
+   "title": "Wiz: Microsoft agent-framework compromised: credential stealer targets Azure and CI pipelines",
+   "url": "https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi"
+  },
+  {
+   "title": "JFrog Security Research: Microsoft's agent-framework hijacked on PyPI via silent .pth startup hook",
+   "url": "https://research.jfrog.com/post/agent-framework-hijack/"
+  }
+ ],
+ "body_html": "<p>Microsoft is keeping the code repository for its Agent Framework, a toolkit developers use to build AI agents, offline after two versions of one of its Python packages were published with code that steals passwords, keys and access tokens. The malicious versions were live for roughly an hour on 17 November 2026. In an update on 25 November, Microsoft said the repository would stay offline until it could establish that it was safe, according to <a href=\"https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365\">The Register</a>.</p><h2>What happened</h2><p>Python developers usually install software from PyPI, the main public index of Python packages. On 17 November, versions 1.26.1 and 1.26.2 of the package named agent-framework appeared there. The <a href=\"https://github.com/advisories/GHSA-764m-3ppc-5m73\">GitHub security advisory</a> published the next day lists both as malicious and says version 1.26.0 and earlier are not affected.</p><p>According to the advisory, the added code ran every time Python started on an affected machine, even if the toolkit was never used. It collected environment variables, credential files and cloud access tokens, including tokens used by automated build systems, and sent them to an outside web address. Version 1.26.2 also tried to take tokens from GitHub Actions, a common build service.</p><p>Security researchers at <a href=\"https://research.jfrog.com/post/agent-framework-hijack/\">JFrog</a> say PyPI quarantined the first version at 21:06 UTC and that both were gone by 21:16 UTC. <a href=\"https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi\">Wiz</a> puts the removal at about 21:30 UTC.</p><h2>What Microsoft has said</h2><p>Microsoft told The Register that the code was distributed through two unauthorised PyPI releases, not through the project's source repository. Its 25 November update, as reported by The Register, said the framework \"has not been discontinued\", that only the agent-framework Python package was affected, and that its other Python packages, its .NET packages and its Semantic Kernel toolkit were not. No date has been given for bringing the repository back.</p><h2>What is still unknown</h2><ul><li><strong>How the attacker got publishing access.</strong> Wiz says the attacker appears to have used a stolen signing certificate and key from Microsoft's release system. JFrog says the package was repackaged on an outside computer rather than in Microsoft's build pipeline. Microsoft has not published its own finding.</li><li><strong>How many people were affected.</strong> The package was downloaded tens of thousands of times a week before the incident. In the data Wiz could see, it found three cases where victims' secrets were successfully sent out. The full number is not known.</li><li><strong>Who did it.</strong> The GitHub advisory says the attack is not attributed to a known campaign.</li></ul><h2>What users are told to do</h2><p>The advisory tells anyone who installed 1.26.1 or 1.26.2 to treat that machine or build environment as compromised, change every password, key and token it could reach, and pin the package to 1.26.0 or earlier. Microsoft's guidance, as reported, adds rebuilding from a clean image rather than downgrading in place, clearing cached copies and checking cloud and build logs.</p><h2>Why it matters for staying in charge</h2><p>AI agents are often given wide access to accounts, files and cloud systems. When the tools used to build them are tampered with, that access can pass to someone nobody chose. This is the risk covered by <a href=\"https://humasure.org/directives/#d6\">Directive D6, Secure and supported</a>: the software around an AI system needs protecting, and its maker needs a clear way to warn and fix. <a href=\"https://humasure.org/directives/#d10\">Directive D10, Safe for its whole life</a>, applies to updates too, because each new version is a new chance for something to go wrong. And <a href=\"https://humasure.org/directives/#d9\">Directive D9, Accountable</a>, asks that someone answers publicly when it does.</p><p>A hacked tool is one nobody is in charge of. Incidents like this are why independent security standards exist, not a reason to avoid AI agents. If you use AI agents or connected products, you can ask any maker how its updates are signed and checked, and how it tells customers when something goes wrong. Humasure keeps a list of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> and a page on <a href=\"https://humasure.org/security/\">security and staying in charge</a>.</p>"
+}

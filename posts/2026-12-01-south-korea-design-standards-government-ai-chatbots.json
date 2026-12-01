@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-01-south-korea-design-standards-government-ai-chatbots",
+ "type": "news",
+ "slug": "south-korea-design-standards-government-ai-chatbots",
+ "title": "South Korea sets design standards for government AI chatbots",
+ "excerpt": "Public-sector AI in South Korea must say it is an AI, use plain language, let people choose what data to share and keep a human channel open.",
+ "category": "Regulation",
+ "tags": [
+  "South Korea",
+  "Asia-Pacific",
+  "public services",
+  "AI chatbots",
+  "design standards"
+ ],
+ "directives": [
+  "D4",
+  "D5",
+  "D8",
+  "D1"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "Nocut News: \"Public AI must guide in plain language\": government presents AI service standards",
+   "url": "https://en.nocutnews.co.kr/news/6611585"
+  },
+  {
+   "title": "New Era Korea: Korea sets design rules for public AI chatbots",
+   "url": "https://newerakorea.com/en/news/2026/11/mois-2485e4af63f6fa9a"
+  }
+ ],
+ "body_html": "<p>South Korea's Ministry of the Interior and Safety, which runs the country's digital government services, has issued design standards for AI chatbots used by public bodies. The first rule is simple: a government AI must say it is an AI. The ministry announced the standards on 24 November 2026 and sent them to central government agencies, local governments and public institutions on 25 November, according to <a href=\"https://en.nocutnews.co.kr/news/6611585\">Nocut News</a> and <a href=\"https://newerakorea.com/en/news/2026/11/mois-2485e4af63f6fa9a\">New Era Korea</a>.</p><h2>What the standards contain</h2><p>Both reports describe 29 design standards with 99 detailed requirements, of which 80 are mandatory and 19 recommended, plus 148 checklist items, sample prompts and screen examples. Six standards set out a \"public AI persona\": the role, attitude and tone a government AI should take. The other 23 cover five stages of using a service: starting and getting guidance, entering information, the AI's processing, reviewing and understanding results, and correcting or improving them.</p><p>The standards apply first to conversational services, where people get advice or help with applications by talking to an AI. They extend guidelines the ministry already uses for government websites and apps.</p><h2>What people can expect</h2><ul><li><strong>An honest introduction.</strong> The AI must identify itself as an AI and explain what it can help with and where its information comes from. Nocut gives a sample opening along the lines of \"I am the civil complaint counselling AI of\" the organisation.</li><li><strong>Plain language.</strong> Difficult administrative terms must be explained in plain words.</li><li><strong>A choice about personal data.</strong> The reports describe an example in which the AI explains why it needs a person's home district before comparing housing programmes, and the person decides whether to give it.</li><li><strong>Another way in.</strong> If the AI makes a mistake, or a person does not want to use AI, the service must stay available through other channels, including a human counsellor.</li><li><strong>Room to correct.</strong> People should be able to change their details and check the results again.</li></ul><h2>What comes next, and what is unknown</h2><p>The ministry plans to add accessibility standards, such as button descriptions and keyboard use, by February 2027. It also plans to widen the standards later to agentic AI, meaning AI that takes actions on its own, with no date given.</p><p>Neither report says the standards are legally binding or what happens if a public body does not follow them. We could not open the ministry's own press release, so the figures here come from the two news reports, which agree with each other. Nocut's English article is an AI translation, and New Era marks its article as AI-written.</p><h2>Why it matters for staying in charge</h2><p>Government services are often the one place people cannot shop elsewhere, so how a public AI behaves matters. Requiring it to say what it is matches <a href=\"https://humasure.org/directives/#d4\">Directive D4, Honest identity</a>. Letting people decide what data to share reflects <a href=\"https://humasure.org/directives/#d5\">Directive D5, Private by default</a>. Keeping a human channel open, so nobody is forced to use AI to reach a public service, supports <a href=\"https://humasure.org/directives/#d8\">Directive D8, Fair treatment</a> and the wider principle that a person can always step out of an automated process, as in <a href=\"https://humasure.org/directives/#d1\">Directive D1, Always stoppable</a>.</p><p>Public bodies setting clear, checkable rules for their own AI is a useful step. A checklist with mandatory items gives citizens and auditors something specific to hold services to.</p>"
+}

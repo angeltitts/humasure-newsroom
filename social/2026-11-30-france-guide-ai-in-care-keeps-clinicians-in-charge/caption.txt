@@ -1,0 +1,10 @@
+France's health and privacy regulators publish a guide to using AI safely in care
+
+France's health quality authority and its data protection regulator have published an 11-part guide for hospitals and doctors using AI, built around human supervision and clear patient information.
+
+Why it matters: D2 Bounded autonomy, D5 Private by default, D9 Accountable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: CNIL; Haute Autorité de santé; CNIL.
+
+#HumanInCharge #AISafety #RobotSafety #AIRegulation #France

@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-01-canada-federal-networks-ai-enabled-intrusion",
+  "type": "news",
+  "slug": "canada-federal-networks-ai-enabled-intrusion",
+  "title": "Canada says attackers using AI tools got into federal networks; some sites may go offline",
+  "excerpt": "Canada's government says attackers who appear to be using AI-enabled tools were active in its networks for several weeks. Some public websites may go offline while patches are applied.",
+  "category": "News",
+  "tags": [
+    "Canada",
+    "security",
+    "cyberattacks",
+    "AI-enabled attacks",
+    "government",
+    "incident"
+  ],
+  "directives": [
+    "D6",
+    "D9"
+  ],
+  "names_companies": false,
+  "incident": true,
+  "sources": [
+    {
+      "title": "BNN Bloomberg (Reuters): Canada detects AI-enabled cyber intrusion, may take public websites offline",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/01/canada-detects-ai-enabled-cyber-intrusion-may-take-public-websites-offline/"
+    },
+    {
+      "title": "Yahoo News (Associated Press): Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline",
+      "url": "https://www.yahoo.com/news/world/articles/canadian-government-detects-suspected-ai-024915287.html"
+    },
+    {
+      "title": "CP24 (Reuters): Canada detects unauthorized AI cyber intrusion across government networks",
+      "url": "https://www.cp24.com/news/canada/2026/12/01/canada-detects-ai-enabled-cyber-intrusion-may-take-public-websites-offline/"
+    }
+  ],
+  "body_html": "<p>The Government of Canada says it has found unauthorised activity in its digital networks that appears to involve attackers using AI-enabled tools. The Office of the Chief Information Officer, part of the Treasury Board of Canada Secretariat, announced it in a statement on Monday 30 November 2026, as reported by <a href=\"https://www.bnnbloomberg.ca/business/politics/2026/12/01/canada-detects-ai-enabled-cyber-intrusion-may-take-public-websites-offline/\">Reuters</a> and the <a href=\"https://www.yahoo.com/news/world/articles/canadian-government-detects-suspected-ai-024915287.html\">Associated Press</a>.</p>\n<h2>What happened</h2>\n<p>According to the statement as reported, the activity was detected over the past several weeks. As a precaution, some public-facing government websites and services may go offline for a time while security patches are applied. The government said that if any person's or organisation's information was affected, the responsible department would notify them as quickly as possible. The investigation is continuing.</p>\n<p>The Canadian Centre for Cyber Security, the country's technical authority on cyber security, also issued a statement. Reuters quotes it as saying attackers are increasingly using automated and AI-enabled tools that can link and repeat the stages of an attack across many targets, speeding up the use of known weaknesses. \"AI helps threat actors find and use them more quickly, giving organizations less time to respond,\" the Centre said, as quoted by Reuters.</p>\n<h2>What is still unknown</h2>\n<p>The statement, as reported, does not say who the attackers are, which departments or systems were affected, or whether any information was taken. It does not say exactly how AI tools were used in this case. The Associated Press notes that the statement did not link the activity to recent AI-assisted attacks reported by the European Commission and the United Kingdom. Humasure could not open the government's statement directly and will update this story if officials publish more detail.</p>\n<h2>Which Humasure Directives cover this risk</h2>\n<p>The Cyber Centre's warning describes attackers who use automation to move faster than defenders can patch. That makes <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>, central: systems need security updates that arrive quickly and keep arriving. It also connects to <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>, because people need a named body that tells them when their information is affected. The same pressure applies to robots and connected devices at home and at work. As Humasure puts it, a hacked robot is one nobody is in charge of.</p>\n<h2>Questions you can ask</h2>\n<p>For any connected product or AI service you rely on, it is reasonable to ask the maker or provider: how quickly do you fix known security weaknesses, how long will you keep providing updates, and how will you tell me if my data is involved in a breach? Humasure's list of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> and its <a href=\"https://humasure.org/security/\">security page</a> have more.</p>\n<p>Incidents like this one are a reason for clear, independent security standards, not a reason to fear the technology.</p>"
+}

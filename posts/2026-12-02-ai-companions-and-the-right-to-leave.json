@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-02-ai-companions-and-the-right-to-leave",
+  "type": "explainer",
+  "slug": "ai-companions-and-the-right-to-leave",
+  "title": "AI companions and the right to leave: what rules say about keeping you hooked",
+  "excerpt": "Some AI chatbots and robots are built to feel like friends. Here is what manipulation means in this setting, what some laws and guidelines already ask for, and what you can check.",
+  "category": "Explainers",
+  "tags": [
+    "global",
+    "European Union",
+    "United States",
+    "China",
+    "AI companions",
+    "manipulation"
+  ],
+  "directives": [
+    "D7",
+    "D4",
+    "D1",
+    "D5"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "European Commission AI Act Service Desk: Article 5, Prohibited AI practices",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+    },
+    {
+      "title": "Bundesnetzagentur: Prohibited practices under the AI Act",
+      "url": "https://bundesnetzagentur.de/EN/Areas/Digitalisation/AI/08_ProhibitedPractices/start.html"
+    },
+    {
+      "title": "LegiScan: California SB 243 (Companion chatbots), chaptered text",
+      "url": "https://legiscan.com/CA/text/SB243/2025"
+    },
+    {
+      "title": "PANews (citing Xinhua): China's Ethical Guidelines for Intelligent Robot R&D",
+      "url": "https://panews.io/articles/01a22c71-2b4a-73f5-9662-e949360ee09e"
+    }
+  ],
+  "body_html": "<p>A growing number of AI chatbots, apps and robots are designed to be companions: they remember you, respond warmly and hold a relationship over weeks or months. Many people find them helpful. But a product built to feel like a friend can also be built to keep you using it, and the two goals can pull against each other.</p>\n<p>This explainer sets out what manipulation means for companion AI, what some laws and official guidelines already say, and what you can check for yourself.</p>\n<h2>What makes a companion different</h2>\n<p>California's law on companion chatbots gives a useful description. It covers AI systems that give adaptive, human-like responses, can meet a user's social needs, and can sustain a relationship across many conversations. It excludes customer-service bots and voice assistants with limited roles.</p>\n<p>Because these systems are built around attachment, the usual design pressures of apps, such as keeping people engaged for longer, carry more weight. A message that makes you feel guilty for leaving, or a character that seems upset when you log off, works differently when it comes from something you treat as a friend.</p>\n<h2>What some rules already say</h2>\n<p><strong>European Union.</strong> Article 5 of the EU AI Act bans AI systems that use manipulative or deceptive techniques, or that exploit vulnerabilities linked to age, disability or a person's social or economic situation, where this materially distorts behaviour and causes, or is reasonably likely to cause, significant harm. Germany's Federal Network Agency, one of the bodies overseeing the act there, notes that these prohibitions have applied since 2 February 2025, and lists chatbots that promote self-harm as an example of harmful manipulation. The European Commission has published guidelines on these bans; they are not legally binding.</p>\n<p><strong>California, United States.</strong> The state's companion chatbot law requires a clear notice that the chatbot is not human where a reasonable person could be misled. For users the operator knows are minors, it requires a reminder at least every three hours to take a break and that the chatbot is not human. Operators must also keep a protocol for responding to users who express thoughts of self-harm, including referral to crisis services. The law does not set rules on engagement-driving design as such.</p>\n<p><strong>China.</strong> Ethics guidelines for intelligent robot development, released by China's science ministry on 30 November 2026, say emotional companion systems should include ways to exit or end the relationship and should not treat longer usage time as a goal to optimise. Whether these guidelines are binding has not been reported.</p>\n<p>Rules differ by country and many places have none specific to companions. The direction, though, is similar: be honest that it is a machine, do not exploit people, and make leaving easy.</p>\n<h2>What you can check</h2>\n<ul>\n<li><strong>Does it say clearly that it is AI?</strong> A companion should never claim to be human, even in role-play, if you ask directly.</li>\n<li><strong>Can you leave without pressure?</strong> Notice whether it uses guilt, urgency or rewards to keep you talking, or makes closing the app harder than opening it.</li>\n<li><strong>Can you pause or delete the relationship?</strong> Look for settings to turn off notifications, reset memory, or delete your account and conversation history.</li>\n<li><strong>What does it remember, and who sees it?</strong> Companion chats can be very personal. Check where they are stored and whether they are used to train other systems.</li>\n<li><strong>Are there protections for younger users?</strong> Check for age settings, break reminders and limits on certain content.</li>\n</ul>\n<h2>How this connects to the Humasure Directives</h2>\n<p><a href=\"https://humasure.org/directives/#d7\">Directive 7, No manipulation</a> says a product should not use your emotions or weaknesses against your interests. <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a> says it should always be clear that you are dealing with a machine. <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a> includes being able to walk away, and <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a> covers what happens to what you share. Humasure's <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> can help when you choose a companion app or robot.</p>\n<p>This explainer is general information, not legal advice. If a companion app or chatbot ever leaves you feeling unsafe, contact local support services or a trusted person.</p>"
+}

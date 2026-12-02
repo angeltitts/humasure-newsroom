@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-02-china-robot-ethics-guidelines-human-control",
+  "type": "news",
+  "slug": "china-robot-ethics-guidelines-human-control",
+  "title": "China's robot ethics guidelines: robots must say they are robots and let people stop them",
+  "excerpt": "China's science ministry has issued ethics guidelines for building intelligent robots. They call for clear robot identity, a way for people to step in and stop, and exit options in companion robots.",
+  "category": "Regulation",
+  "tags": [
+    "China",
+    "Asia-Pacific",
+    "robot safety",
+    "ethics guidelines",
+    "companion robots",
+    "human oversight"
+  ],
+  "directives": [
+    "D1",
+    "D4",
+    "D7",
+    "D2",
+    "D5",
+    "D9"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Tech Times: China robot ethics guidelines tell makers to label robots, add human override, drop engagement goals",
+      "url": "https://www.techtimes.com/articles/331991/20261202/china-robot-ethics-guidelines-tell-makers-label-robots-add-human-override-drop-engagement-goals.htm"
+    },
+    {
+      "title": "PANews (citing Xinhua): Ministry of Science and Technology issues Ethical Guidelines for Intelligent Robot R&D",
+      "url": "https://panews.io/articles/01a22c71-2b4a-73f5-9662-e949360ee09e"
+    }
+  ],
+  "body_html": "<p>China's Ministry of Science and Technology released ethics guidelines for the research and development of intelligent robots on 30 November 2026, according to the state news agency Xinhua as reported by PANews and Tech Times. The guidelines were drafted by the artificial intelligence ethics subcommittee of China's National Science and Technology Ethics Committee, a government advisory body.</p>\n<p>The text sets out what robot developers should build in from the start. Several of its points match ideas that independent safety standards for robots, including the Humasure Directives, treat as basic.</p>\n<h2>What the guidelines ask for</h2>\n<p>Reports of the document list five principles: putting people and their well-being first; safety and controllability under human oversight; privacy and collecting only the data that is needed; fairness and inclusion; and responsibility that can be traced to someone.</p>\n<p>The specific expectations reported so far include:</p>\n<ul>\n<li><strong>Honest identity.</strong> Robots should clearly identify themselves, should not hide that they are not human, and should not imitate a human identity in a way that could lead people to mistake them for a person.</li>\n<li><strong>A way for people to step in.</strong> Developers should build mechanisms for human intervention and for handing control back to a person, so that a robot's operation can be paused, adjusted or ended when needed.</li>\n<li><strong>Extra care for people who may be more exposed.</strong> Robots designed for children, older people or people with disabilities should go through dedicated risk assessments, with protection against excessive dependence and emotional manipulation.</li>\n<li><strong>Exit options in companion robots.</strong> Systems built for emotional companionship should include ways to leave or end the relationship. According to the reports, they must not treat prolonging usage time \"as an optimization goal\".</li>\n<li><strong>Oversight when robots keep learning.</strong> Tech Times reports that robots which learn or adapt over time should have defined limits on their own decisions, points where a human confirms, and a fresh risk review after major updates or a change in use.</li>\n<li><strong>Data care.</strong> Tech Times also reports expectations of informed consent, minimal data collection and security for data throughout its life.</li>\n</ul>\n<h2>What is not yet known</h2>\n<p>None of the reports we read says whether the guidelines are binding, when they take effect, or what happens to developers who do not follow them. We were not able to open the full official text or Xinhua's own articles, so the list above relies on reports of them; details may be refined once the full text is widely available.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>China is a major maker of robots, so guidance aimed at its developers may influence products sold elsewhere. Three of the points line up closely with the Humasure Directives. A clear way to pause or stop a robot is the heart of <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>. Robots that never pretend to be people reflect <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>. And companion systems that do not try to maximise how long you stay reflect <a href=\"https://humasure.org/directives/#d7\">Directive 7, No manipulation</a>.</p>\n<p>The provisions on limits for learning robots relate to <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>, the data points to <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>, and traceable responsibility to <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>.</p>\n<p>Guidelines like these describe good intentions. What gives people confidence is evidence that a particular product actually does these things, checked by someone independent. Humasure's <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> include how to stop a device and how it tells you it is a machine.</p>"
+}

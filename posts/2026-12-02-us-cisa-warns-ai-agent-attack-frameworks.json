@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-02-us-cisa-warns-ai-agent-attack-frameworks",
+  "type": "news",
+  "slug": "us-cisa-warns-ai-agent-attack-frameworks",
+  "title": "US cyber agency warns attackers are using AI agent toolkits against government networks",
+  "excerpt": "The US Cybersecurity and Infrastructure Security Agency says it has responded to numerous intrusions in which attackers used AI agent frameworks. It names five toolkits and sets out defensive steps.",
+  "category": "News",
+  "tags": [
+    "United States",
+    "security",
+    "AI agents",
+    "cyberattacks",
+    "critical infrastructure",
+    "incident"
+  ],
+  "directives": [
+    "D6",
+    "D2",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "HackRead: CISA warns AI agents are speeding up attacks on US agencies",
+      "url": "https://hackread.com/cisa-urges-agencies-patch-ai-agents-speed-up-attacks/"
+    },
+    {
+      "title": "Cyber Daily: US cyber agency warns of the dangers of agentic offensive frameworks",
+      "url": "https://www.cyberdaily.au/security/14521-us-cyber-agency-warns-of-the-dangers-of-agentic-offensive-frameworks"
+    },
+    {
+      "title": "AI Weekly (republished from The Register): CISA warns of 'numerous' AI attacks on US agencies, critical infrastructure",
+      "url": "https://aiweekly.co/alerts/cisa-warns-of-numerous-ai-attacks-on-us-agencies-critical-infra"
+    }
+  ],
+  "body_html": "<p>The US Cybersecurity and Infrastructure Security Agency (CISA), the federal body that helps protect government networks and essential services such as energy and water, has warned that attackers are using AI agent toolkits to break into systems. In an alert dated 30 November 2026 (some reports give 1 December), CISA said it had observed and responded to numerous incidents involving what it calls \"agentic offensive frameworks\".</p>\n<p>These are software tools that let an AI agent carry out many steps of an attack with little human direction, such as scanning for weak points, trying stolen passwords and moving through a network.</p>\n<h2>What CISA has said</h2>\n<p>According to reports of the alert by HackRead, Cyber Daily and The Register, CISA said the incidents affected US federal civilian agencies; state, local, tribal and territorial governments; and critical infrastructure organisations. The alert names five frameworks: ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI.</p>\n<p>CISA's assessment, as reported, is that these tools do not change the methods attackers use or the weaknesses they exploit. What they change is pace and reach: CISA says they are used \"to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns\".</p>\n<h2>What is still unknown</h2>\n<p>The alert does not name any affected agency or company, does not give a count of incidents, and does not say which tool was used in which case. Some outlets have linked particular breaches to these tools, but those links come from other reporting, not from the alert itself. Reports also differ on the exact date of the alert. We were not able to open CISA's page directly, so this summary relies on several independent reports of it.</p>\n<h2>What organisations are told to do</h2>\n<p>CISA's advice, as reported, falls into three groups:</p>\n<ul>\n<li><strong>Reduce exposure:</strong> keep as few systems as possible reachable from the internet, fix the highest-risk vulnerabilities first, use sign-in methods that resist phishing, retire old sign-in methods, give accounts only the access they need, and separate networks into segments.</li>\n<li><strong>Improve detection:</strong> keep logs in a protected central place and watch for sudden bursts of automated activity, security tools being switched off, and unusual outbound traffic.</li>\n<li><strong>Prepare to respond:</strong> rehearse incident plans, decide in advance who can authorise cutting off affected systems, and preserve evidence.</li>\n</ul>\n<p>Cyber Daily reports that CISA describes defence in depth, meaning several layers of protection rather than one, as even more important now that attackers can reach more targets faster.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>This is the same pressure that applies to every connected product, including robots and smart devices in homes and workplaces. When attacks speed up, the time between a weakness becoming known and being used shrinks. That is why <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a> asks makers to fix security problems quickly and to keep products updated. <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a> matters too: an AI agent that only has the access it needs can do less harm if it is misused or taken over. And <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a> asks that someone answers when things go wrong. As Humasure puts it, a hacked robot is one nobody is in charge of.</p>\n<h2>Questions you can ask</h2>\n<p>For any AI service or connected device you rely on, you can ask the provider how quickly it fixes known weaknesses, how long it will keep sending updates, what an AI agent acting for you is allowed to access, and how you will be told if something goes wrong. Humasure's <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> and its <a href=\"https://humasure.org/security/\">security page</a> have more.</p>\n<p>Warnings like this one are a reason for clear, independent security standards, not a reason to fear the technology.</p>"
+}

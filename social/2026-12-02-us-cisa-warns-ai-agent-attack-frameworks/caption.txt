@@ -1,0 +1,10 @@
+US cyber agency warns attackers are using AI agent toolkits against government networks
+
+The US Cybersecurity and Infrastructure Security Agency says it has responded to numerous intrusions in which attackers used AI agent frameworks. It names five toolkits and sets out defensive steps.
+
+Why it matters: D6 Secure and supported, D2 Bounded autonomy, D9 Accountable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: HackRead; Cyber Daily; AI Weekly (republished from The Register).
+
+#HumanInCharge #AISafety #RobotSafety #UnitedStates

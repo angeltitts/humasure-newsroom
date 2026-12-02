@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-02-what-to-do-when-a-service-you-use-is-hacked",
+  "type": "guide",
+  "slug": "what-to-do-when-a-service-you-use-is-hacked",
+  "title": "What to do when a service you use is hit by a cyber attack",
+  "excerpt": "Six practical steps for when a bank, shop, device maker or public service you use is attacked: where to check, how to spot follow-up scams, and what to expect from the organisation.",
+  "category": "Explainers",
+  "tags": [
+    "global",
+    "security",
+    "cyberattacks",
+    "data breaches",
+    "scams",
+    "consumer advice"
+  ],
+  "directives": [
+    "D6",
+    "D9",
+    "D1"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "UK National Cyber Security Centre: Data breach guidance for individuals and families",
+      "url": "https://www.ncsc.gov.uk/guidance/data-breaches"
+    }
+  ],
+  "body_html": "<p>Banks, shops, health services, device makers and government agencies all hold information about us. Sometimes one of them is hit by a cyber attack: a service goes offline, or the organisation says data may have been taken. Attacks are getting faster, partly because some attackers now use AI tools, so it helps to know what to do before it happens. This guide is general information, not legal or financial advice.</p>\n<p>It draws on advice from the UK's National Cyber Security Centre (NCSC), in its <a href=\"https://www.ncsc.gov.uk/guidance/data-breaches\">data breach guidance for individuals and families</a>. Similar advice is published by cyber agencies in many countries.</p>\n<h2>1. Get your information from the organisation itself</h2>\n<p>Go to the organisation's official website, app or verified social media account to find out whether you are affected and what it advises. The NCSC puts it simply: \"Don't use the links or contact details in any messages you have been sent.\" Type the address yourself or use an app you already have.</p>\n<h2>2. Expect scam messages, and slow down</h2>\n<p>News of an attack is often followed by scam emails, texts and calls that mention it. Criminals know people are worried and expecting contact. According to the NCSC, warning signs include messages about resetting passwords, receiving compensation, scanning your devices or missed deliveries, especially if they push you to act immediately. Remember that your bank, or any other official organisation, will not ask you to send personal information or passwords in reply to a message.</p>\n<h2>3. Change reused passwords</h2>\n<p>If a password you use may have been exposed, change it, and change it on any other account where you used the same one. Where a service offers passkeys or two-step verification, turning them on means a stolen password alone is not enough to get in.</p>\n<h2>4. Check your accounts for anything unusual</h2>\n<p>Look for signs that someone else has been in your accounts: you cannot log in, security settings have changed, there are messages or payments you do not recognise, or logins from unfamiliar places or times. If you see any of these, follow the service's account recovery steps and contact it through official channels.</p>\n<h2>5. Report what you see</h2>\n<p>Report suspicious messages using your country's official channels. In the UK, the NCSC asks people to forward suspicious emails to its Suspicious Email Reporting Service and suspicious texts to 7726. If you have lost money, contact your bank straight away and report it to the police or national fraud reporting service where you live.</p>\n<h2>6. If a service you rely on goes offline</h2>\n<ul>\n<li>Use the organisation's official phone lines or offices, and keep a note of when you tried to get in touch.</li>\n<li>Ask whether deadlines or requirements are being relaxed during the outage, and keep any confirmation you receive.</li>\n<li>Keep copies of important letters, statements and reference numbers somewhere other than the affected service.</li>\n</ul>\n<h2>What to expect from the organisation</h2>\n<p>When an organisation is attacked, switching systems off quickly is often the responsible choice. It stops the damage spreading and lets people check what happened before services return. Being able to stop a system is the first part of staying in charge of it (<a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>).</p>\n<p>You can also reasonably expect clear, honest updates: what was affected, whether your data was involved, what you should do and who to contact. That is part of being <a href=\"https://humasure.org/directives/#d9\">accountable (Directive 9)</a>. Behind it sits <a href=\"https://humasure.org/directives/#d6\">Directive 6 (Secure and supported)</a>: products and services should be built to resist attack and kept up to date for as long as people depend on them.</p>\n<p>For more on why security is part of staying in charge, see <a href=\"https://humasure.org/security/\">Humasure's security page</a>. Before you sign up for a connected service or buy an AI product, our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> can help you find out how it is protected and who answers when something goes wrong.</p>"
+}

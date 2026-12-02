@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-02-uk-universal-credit-back-online-after-ai-assisted-attack",
+  "type": "news",
+  "slug": "uk-universal-credit-back-online-after-ai-assisted-attack",
+  "title": "UK benefits portal back online after attack the Prime Minister says likely used AI",
+  "excerpt": "The UK's Universal Credit online service is working again after a late-November cyber attack on the benefits department. Some services remain offline, and reports differ on whether data was taken.",
+  "category": "News",
+  "tags": [
+    "United Kingdom",
+    "security",
+    "cyberattacks",
+    "AI-enabled attacks",
+    "public services",
+    "incident"
+  ],
+  "directives": [
+    "D6",
+    "D9",
+    "D1"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "Shango Media (reprint of BBC News): Universal Credit back online six days after cyber attack hit DWP",
+      "url": "https://www.shango.media/bbc-universal-credit-back-online-six-days-after-cyber-attack-hit-dwp-12108449"
+    },
+    {
+      "title": "Yahoo News (The Independent): Universal credit back online after cyber attack, DWP confirms",
+      "url": "https://www.yahoo.com/news/us/articles/universal-credit-back-online-cyber-114935831.html"
+    },
+    {
+      "title": "The Brief: Universal Credit online platform back after DWP cyber-attack",
+      "url": "https://www.thebrief.news/en/standard/article/49433/universal-credit-online-platform-back-after-dwp-cyber-attack"
+    }
+  ],
+  "body_html": "<p>The online Universal Credit service in the United Kingdom is working again after a cyber attack on the Department for Work and Pensions (DWP), the government department that runs benefits and state pensions. Universal Credit is the UK's main benefit for people on low incomes or out of work, and millions of people use its online account to report changes and talk to their work coach. The DWP confirmed on Wednesday 2 December 2026 that the platform was back, about six days after the attack, according to the <a href=\"https://www.shango.media/bbc-universal-credit-back-online-six-days-after-cyber-attack-hit-dwp-12108449\">BBC</a> and <a href=\"https://www.yahoo.com/news/us/articles/universal-credit-back-online-cyber-114935831.html\">The Independent</a>.</p>\n<h2>What happened</h2>\n<p>According to these reports, the attack took place in late November 2026. When it was identified, the government took several pension and benefit systems offline as a precaution. It first described the event as a \"cyber incident\". The government has said the attack was deliberate and aimed at gaining unauthorised access to DWP systems, as reported by The Independent.</p>\n<p>The DWP describes the return of services as a \"careful and phased recovery\". Restored access may be intermittent at first. As of 2 December, some services remained offline, including online state pension and Personal Independence Payment (PIP, a disability benefit) services, according to The Independent and <a href=\"https://www.thebrief.news/en/standard/article/49433/universal-credit-online-platform-back-after-dwp-cyber-attack\">The Brief</a>. The BBC reports that the DWP still cannot check identity documents for new online claims, so these are being handled by phone or in job centres. No date has been given for full service.</p>\n<p>Prime Minister Andy Burnham told a committee of MPs on Monday 30 November that the attack was likely carried out using AI tools, citing the speed and nature of the activity, according to the BBC. He also said more AI-assisted attacks had been reported to the National Cyber Security Centre (NCSC) this month than in the previous six months combined.</p>\n<h2>Payments and claimants</h2>\n<p>The DWP says regular benefit and pension payments have continued. Work and Pensions Secretary Pat McFadden told the House of Commons that the government believes any missed payments in recent days were unrelated to the attack, the BBC reports. The DWP says no one will be sanctioned (have their benefit reduced) for missing requirements they could not meet because of the outage. About 1,400 to 1,500 extra staff were moved to phone lines, according to the reports.</p>\n<p>The DWP has warned people to \"remain vigilant against scammers\" and says it does not ask for bank details by email or text. AI minister Kanishka Narayan urged people to update software promptly and use two-factor authentication.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li><strong>Personal data.</strong> Reports differ. The BBC says the DWP previously stated there was no evidence of customer data loss, and The Brief reports ministers saying there was \"no evidence of theft so far\". The Independent quotes the government as saying customer data loss has occurred. We could not find an official DWP statement that settles this.</li>\n<li><strong>Who was responsible.</strong> Experts from the NCSC and the Government Cyber Co-ordination Centre are investigating the attack and who may be behind it. No one has been named. The Brief reports that the government is examining whether a state actor was involved.</li>\n<li><strong>How AI was used.</strong> Officials have not published details of how AI tools were involved, beyond the Prime Minister's assessment.</li>\n<li><strong>The exact date</strong> of the attack and when it was first detected.</li>\n</ul>\n<h2>Why it matters for people staying in charge</h2>\n<p>Public services now depend on connected systems, and the people who rely on them have no other option when those systems go offline. The government's choice to switch systems off as a precaution, and to bring them back in stages, is what staying in charge looks like during an attack: someone was able to stop the system and decide when it was safe again. <a href=\"https://humasure.org/directives/#d6\">Directive 6 (Secure and supported)</a> asks that systems are built to resist attack and kept up to date, and <a href=\"https://humasure.org/directives/#d9\">Directive 9 (Accountable)</a> asks that someone answers clearly for what happened. As AI makes some attacks faster, clear public information about what was affected matters as much as the technical response. <a href=\"https://humasure.org/security/\">A hacked system is one nobody is in charge of.</a></p>\n<p>Incidents like this are why independent security standards exist. People can use our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> about any connected service or product, including how it is protected, how quickly it is fixed and who to contact when something goes wrong.</p>"
+}

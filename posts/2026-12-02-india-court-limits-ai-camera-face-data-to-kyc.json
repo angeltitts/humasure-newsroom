@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-02-india-court-limits-ai-camera-face-data-to-kyc",
+  "type": "news",
+  "slug": "india-court-limits-ai-camera-face-data-to-kyc",
+  "title": "Indian court limits finance firms' AI camera face data to identity checks",
+  "excerpt": "The Delhi High Court has temporarily barred three Bajaj group lenders from using or sharing face data from AI-enabled cameras for anything beyond customer identity checks.",
+  "category": "Regulation",
+  "tags": [
+    "India",
+    "Asia-Pacific",
+    "privacy",
+    "facial recognition",
+    "biometrics",
+    "court case"
+  ],
+  "directives": [
+    "D5",
+    "D4",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "MediaNama: Delhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC",
+      "url": "https://www.medianama.com/2026/11/223-delhi-hc-bajaj-finance-aadhaar-facial-recognition-kyc/"
+    },
+    {
+      "title": "LawChakra: Facial recognition data beyond KYC barred as Delhi High Court restrains Bajaj Finance",
+      "url": "https://lawchakra.in/high-court/delhi-high-court/bajaj-facial-recognition/"
+    },
+    {
+      "title": "MediaNama: Delhi HC bars Bajaj Finance firms from sharing facial data",
+      "url": "https://www.medianama.com/2026/12/223-faces-aadhaar-data-privacy-delhi-high-court/"
+    }
+  ],
+  "body_html": "<p>The Delhi High Court in India has temporarily stopped three Bajaj group finance companies from using face data collected by AI-enabled cameras for anything other than KYC, the identity checks lenders must carry out on customers. The interim order was made on 27 November 2026 by Justice Jasmeet Singh, according to <a href=\"https://www.medianama.com/2026/11/223-delhi-hc-bajaj-finance-aadhaar-facial-recognition-kyc/\">MediaNama</a> and <a href=\"https://lawchakra.in/high-court/delhi-high-court/bajaj-facial-recognition/\">LawChakra</a>.</p>\n<h2>What the court ordered</h2>\n<p>The case, W.P.(C) 17468/2026, was brought by a customer against the Reserve Bank of India (RBI, the country's central bank and financial regulator) and the three companies: Bajaj Finance, Bajaj Finance Securities and Bajaj Housing Finance. Until the case is heard further, the companies are barred from collecting and using information from these facial recognition cameras for any purpose other than KYC, and from sharing it with any other entity, including other group companies. Using the cameras for KYC is still allowed.</p>\n<p>The judge found that the petitioner had a prima facie case, meaning a case strong enough to justify temporary protection. MediaNama reports the court said that \"profiling customers through facial recognition matched with Aadhaar-sourced data raises a serious question of privacy\". Aadhaar is India's national biometric identity number. The court declined to extend the order to all customers, so the restraint is tied to this petition.</p>\n<h2>What the petition says</h2>\n<p>According to the reports, the petition says cameras at the companies' stores capture the faces of visitors, including people who are not customers, match them with Aadhaar-sourced data and use the results to profile people for targeted offers. It argues that walking into a store or downloading an app is not consent, and that the companies' privacy policy bundles consent for facial recognition with Aadhaar checks and marketing. It asks for the data collected so far to be deleted. These are the petitioner's allegations; the court has not made final findings on them.</p>\n<p>The <a href=\"https://www.medianama.com/2026/12/223-faces-aadhaar-data-privacy-delhi-high-court/\">order does not record any appearance or submission</a> on behalf of the three companies, according to MediaNama, so their side of the case is not yet known. The RBI told the court that the petitioner's complaint to it was under consideration.</p>\n<h2>What happens next and what is unknown</h2>\n<ul>\n<li>The case is listed before a Division Bench (a two-judge bench) of the Delhi High Court on 4 December 2026, which is due to consider the privacy policy and the request for RBI directions.</li>\n<li>It is not known how many people's faces were captured, whether any data has been shared so far, or whether the companies used the national identity authority's own face authentication service.</li>\n<li>India's Digital Personal Data Protection Act 2023 will bring in fuller consent and purpose rules, but its main duties apply only from 13 May 2027, MediaNama reports. Until then, older rules that treat biometric data as sensitive apply.</li>\n</ul>\n<h2>Why it matters for people staying in charge</h2>\n<p>Face recognition can make identity checks quicker and harder to fake. The question in this case is what happens to that data next. A face captured for one narrow purpose, such as confirming who is opening an account, can be reused for profiling or marketing without the person knowing. The court's order draws exactly that line: the check can go ahead, the reuse cannot, for now.</p>\n<p><a href=\"https://humasure.org/directives/#d5\">Directive 5 (Private by default)</a> asks that AI products collect only what they need and use it only for the purpose people agreed to. <a href=\"https://humasure.org/directives/#d4\">Directive 4 (Honest identity)</a> and <a href=\"https://humasure.org/directives/#d9\">Directive 9 (Accountable)</a> also apply: people should know when an AI camera is looking at them, and someone should answer for how the data is used.</p>\n<p>Anyone asked to scan their face for a service can ask what the image is used for, how long it is kept, who it is shared with and how to have it deleted. Our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> cover these points for any AI product.</p>"
+}

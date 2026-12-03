@@ -1,0 +1,10 @@
+Why one software fault can matter for a whole fleet of robots or self-driving cars
+
+Robots and self-driving vehicles often share identical software. Here is why a single incident can point to a fleet-wide fault, and what good reporting and fixing look like.
+
+Why it matters: D10 Safe for its whole life, D9 Accountable, D6 Secure and supported.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Japan Ministry of Land, Infrastructure, Transport and Tourism (MLIT); MLIT press release.
+
+#HumanInCharge #AISafety #RobotSafety

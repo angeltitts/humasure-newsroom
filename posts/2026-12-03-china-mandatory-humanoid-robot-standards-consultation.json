@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-03-china-mandatory-humanoid-robot-standards-consultation",
+ "type": "news",
+ "slug": "china-mandatory-humanoid-robot-standards-consultation",
+ "title": "China consults on nine mandatory humanoid robot standards, including ethical design",
+ "excerpt": "China's industry ministry has opened a week of public comment on plans for nine mandatory national standards for humanoid robots, covering ethics, electrical and mechanical safety.",
+ "category": "Regulation",
+ "tags": [
+  "China",
+  "Asia-Pacific",
+  "humanoid robots",
+  "standards",
+  "robot safety",
+  "privacy"
+ ],
+ "directives": [
+  "D4",
+  "D7",
+  "D5",
+  "D3",
+  "D9",
+  "D10"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "Xinhua: 我国拟制定标准规范人形机器人伦理设计要求 (China plans standard on ethical design of humanoid robots), 2 December 2026",
+   "url": "https://www.news.cn/20261202/7f09109049264d8aaa8a5003807d8d86/c.html"
+  },
+  {
+   "title": "Sina Tech (citing CCTV News): 我国拟制定标准规范人形机器人伦理设计要求, 2 December 2026",
+   "url": "https://finance.sina.com.cn/tech/digi/2026-12-02/doc-inkauhku6757212.shtml"
+  }
+ ],
+ "body_html": "<p>China's Ministry of Industry and Information Technology (MIIT), the government department that oversees manufacturing and technology, published a notice on 2 December 2026 proposing nine new <strong>mandatory</strong> national standards for humanoid robots. Public comments are open from 3 to 9 December 2026, according to the state news agency Xinhua and a report citing state broadcaster CCTV.</p>\n<p>In China, mandatory national standards (known as \"GB\" standards) must be met by products sold in the country, unlike recommended standards, which companies may choose to follow. What is out for comment now is the plan to draft these standards, not the finished texts.</p>\n<h2>What the nine standards cover</h2>\n<p>Only three of the nine titles have been reported so far: ethical design requirements, electrical safety requirements and mechanical safety requirements for humanoid robots. The other six titles were not listed in the reports we read, and we could not open the ministry's notice itself.</p>\n<p>Xinhua says the ethical design standard would fill a gap in China's mandatory standards. It is meant to cover a humanoid robot's whole life, from research and production to operation, supervision and recycling, and to address data privacy, algorithms, human-robot interaction, social fairness, and accountability and traceability.</p>\n<h2>What the ethical design standard would ask for</h2>\n<p>According to the two reports, the proposed requirements include:</p>\n<ul>\n<li><strong>Saying it is a robot.</strong> The robot's identity as a robot should be shown or announced continuously once it is switched on.</li>\n<li><strong>Limits on emotional companionship.</strong> Excessive emotional companionship would be limited, inducing emotional dependence would be banned, and users would get a one-button switch to turn off an \"emotion mode\".</li>\n<li><strong>Consent for close physical contact.</strong> Intimate physical interaction would need the user's active confirmation.</li>\n<li><strong>Privacy protections.</strong> Informed permission for data use, automatic protection in private settings, encrypted storage of biometric data such as faces or voices, deletion of data within set time limits, and permanent destruction of data when a robot is scrapped.</li>\n<li><strong>Traceability.</strong> Each robot would be tied to a unique code that cannot be tampered with.</li>\n</ul>\n<h2>What is still unknown</h2>\n<p>The reports do not say how comments can be submitted, when the final standards would be published, or when they would start to apply. Neither report mentions requirements for an emergency stop or for handing control back to a person, though these may be part of the mechanical or electrical safety standards. Child care and elderly care are named as settings where humanoid robots are used, but specific rules for those groups were not described.</p>\n<p>The plan follows China's ministry of science publishing robot ethics guidelines at the end of November, and industry standards published in November on humanoid robot intelligence levels, parts and training data. The new plan would add compulsory rules on top.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Several of the proposed rules match principles people can use to judge any robot. A robot that keeps telling you it is a robot reflects <a href=\"https://humasure.org/directives/#d4\">Directive 4, honest identity</a>. A ban on building emotional dependence reflects <a href=\"https://humasure.org/directives/#d7\">Directive 7, no manipulation</a>. Encrypted biometric data and deletion on scrapping touch <a href=\"https://humasure.org/directives/#d5\">Directive 5, private by default</a>, and <a href=\"https://humasure.org/directives/#d10\">Directive 10, safe for its whole life</a>. A tamper-proof identity code supports <a href=\"https://humasure.org/directives/#d9\">Directive 9, accountability</a>, because it helps show which machine did what. Electrical and mechanical safety are the basis of <a href=\"https://humasure.org/directives/#d3\">Directive 3, physical safety</a>.</p>\n<p>Mandatory standards set a floor that every maker in a market must meet. As humanoid robots move into homes and care settings, clear and testable rules like these help people stay in charge of the machines around them.</p>"
+}

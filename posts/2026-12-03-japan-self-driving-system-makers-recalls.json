@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-03-japan-self-driving-system-makers-recalls",
+  "type": "news",
+  "slug": "japan-self-driving-system-makers-recalls",
+  "title": "Japan moves to make self-driving system makers answer for recalls, not only carmakers",
+  "excerpt": "Japan's transport ministry is drafting rules so that makers of self-driving systems share recall duties, operators report incidents, and serious cases go to an independent investigator.",
+  "category": "Regulation",
+  "tags": [
+    "Japan",
+    "Asia-Pacific",
+    "autonomous vehicles",
+    "robotaxis",
+    "recalls",
+    "incident reporting",
+    "accountability"
+  ],
+  "directives": [
+    "D9",
+    "D10",
+    "D6",
+    "D3"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Japan Ministry of Land, Infrastructure, Transport and Tourism (MLIT): Latest situation of automated driving and draft policy direction for spreading safe automated vehicles (Vehicle Safety Measures Study Group, Material 4, 4 November 2026)",
+      "url": "https://www.mlit.go.jp/jidosha/content/002044688.pdf"
+    },
+    {
+      "title": "MLIT: Agenda of the 2nd FY2026 Vehicle Safety Measures Study Group meeting (4 November 2026)",
+      "url": "https://www.mlit.go.jp/jidosha/content/002044680.pdf"
+    },
+    {
+      "title": "MLIT press release: 3rd FY2026 Vehicle Safety Measures Study Group meeting on 3 December 2026",
+      "url": "https://www.mlit.go.jp/report/press/jidosha10_hh_000360.html"
+    },
+    {
+      "title": "KSB / ANN (TV Asahi network): Recalls for automated driving system faults to cover system developers too (3 December 2026)",
+      "url": "https://news.ksb.co.jp/ann/article/17104046"
+    },
+    {
+      "title": "TRANS CAR: Level 4 recalls after a single incident, and why vehicles with no accident may be fixed (16 November 2026)",
+      "url": "https://transcarweb.com/2611-level4-recall-safety/"
+    },
+    {
+      "title": "Dataconomy: Japan plans to hold AI developers liable for self-driving car recalls (1 December 2026)",
+      "url": "https://dataconomy.com/2026/12/01/japan-plans-to-hold-ai-developers-liable-for-self-driving/"
+    }
+  ],
+  "body_html": "<p>Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT), which regulates vehicle safety, is preparing rule changes so that the company that builds a self-driving system can be held responsible for recalls, not only the company that built the car. The ministry's expert group on vehicle safety discussed the plan on 4 November 2026 and met again on the same topic on 3 December 2026.</p>\n<p>According to a report on 3 December by the ANN news network of TV Asahi, the ministry has now set out the direction of these measures and will work towards the necessary legal changes. The detailed proposals below come from the ministry's draft paper of 4 November, which is marked as a draft. The materials from the 3 December meeting were not yet published when we checked.</p>\n<h2>What the draft proposes</h2>\n<p>The proposals cover \"Level 4\" vehicles, which drive themselves without a human driver within set conditions, such as a defined route or area. In Japan, most of these are existing vehicles that have been fitted with a self-driving system afterwards. The ministry expects that to remain the main approach for now.</p>\n<ul>\n<li><strong>Recalls can include the system maker.</strong> Today, recall duties under Japan's vehicle safety law fall on the vehicle manufacturer. The draft would add the maker of the automated driving system, which may be a different company from the one that built the base vehicle.</li>\n<li><strong>One incident can be enough to start action.</strong> The current recall system usually acts after several similar cases. The draft says a single accident or incident could start the ministry's process of recommendations, publication, orders and penalties, because one event may reveal a fault shared by every vehicle using the same system. Specialist media report that this is a starting point for investigation, not an automatic recall.</li>\n<li><strong>Operators must report incidents.</strong> Companies running Level 4 vehicles, such as taxi operators, would report events to the ministry. Examples in the draft include collisions with people, vehicles or structures, rollovers, fires, sudden stops and abnormal sudden acceleration.</li>\n<li><strong>Independent investigation for serious cases.</strong> Reports that need specialist investigation would go to the Japan Transport Safety Board, the country's independent body for investigating transport accidents.</li>\n<li><strong>Inspection after conversion.</strong> A vehicle converted to Level 4 would need a mandatory modification inspection, combining checks at an inspection site with test drives on its planned route.</li>\n</ul>\n<h2>Timing and what is still open</h2>\n<p>The draft links the timing to a new United Nations standard for automated driving, expected to take effect around late January 2027, and to plans for Level 4 services. The ANN report says Tokyo aims to run around 100 self-driving taxis, in stages, in 2027.</p>\n<p>Much is still undecided. The draft leaves open the exact list of events that must be reported, the criteria for sending cases to the safety board, how a system maker is defined for recall purposes, and the details of the inspection. One English-language report says amendments could go to Japan's parliament in its January 2027 session; we could not confirm this in the ministry documents we read.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>When a car drives itself, the \"driver\" is software, and the same software may run in a whole fleet. A rule that points to whoever wrote and maintains that software is a practical form of <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>: someone answers for it. Treating one incident as a possible sign of a fleet-wide fault, and requiring fixes through the vehicle's life, reflects <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a> and <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>. Independent investigation of accidents supports <a href=\"https://humasure.org/directives/#d3\">Directive 3, Physical safety</a>, because lessons are shared rather than kept private.</p>\n<p>For anyone thinking about riding in, buying or operating a self-driving vehicle, Humasure's <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> include who is responsible for fixes and how problems are reported.</p>"
+}

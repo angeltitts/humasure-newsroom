@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-03-why-one-software-fault-can-affect-a-whole-fleet",
+  "type": "explainer",
+  "slug": "why-one-software-fault-can-affect-a-whole-fleet",
+  "title": "Why one software fault can matter for a whole fleet of robots or self-driving cars",
+  "excerpt": "Robots and self-driving vehicles often share identical software. Here is why a single incident can point to a fleet-wide fault, and what good reporting and fixing look like.",
+  "category": "Explainers",
+  "tags": [
+    "global",
+    "Japan",
+    "robots",
+    "autonomous vehicles",
+    "software updates",
+    "incident reporting",
+    "recalls"
+  ],
+  "directives": [
+    "D10",
+    "D9",
+    "D6",
+    "D1"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Japan Ministry of Land, Infrastructure, Transport and Tourism (MLIT): Latest situation of automated driving and draft policy direction for spreading safe automated vehicles (4 November 2026)",
+      "url": "https://www.mlit.go.jp/jidosha/content/002044688.pdf"
+    },
+    {
+      "title": "MLIT press release: 3rd FY2026 Vehicle Safety Measures Study Group meeting (3 December 2026)",
+      "url": "https://www.mlit.go.jp/report/press/jidosha10_hh_000360.html"
+    }
+  ],
+  "body_html": "<p>When a traditional machine fails, the cause is often in that one unit: a worn part, a loose wire, a missed service. Robots, home devices and self-driving vehicles are different in one important way. Many identical units run the same software, so a fault in that software is present in every unit that runs it, whether or not it has caused a problem yet.</p>\n<p>This explainer looks at what that means for safety, and at how regulators are starting to respond.</p>\n<h2>Same code, same weakness</h2>\n<p>Software is copied, not built one at a time. If a self-driving system misreads a certain kind of road sign, or a delivery robot mishandles a certain kind of kerb, every unit with that software version is likely to behave the same way in the same situation. The first incident is often the first time the conditions happened to line up, not proof that the problem is rare.</p>\n<p>That is why one incident can be a useful early warning. It can show a gap before the same situation arises elsewhere.</p>\n<h2>How regulators are adapting</h2>\n<p>Traditional recall systems often wait until several similar reports appear before acting. Japan's transport ministry has said that this approach needs rethinking for self-driving vehicles. Its draft policy of 4 November 2026 proposes that a single accident or incident can start official action, because one event may reveal a defect shared by other vehicles with the same system. The draft also proposes that operators report incidents to the ministry, that serious cases go to an independent accident investigator, and that the maker of the self-driving system, not only the carmaker, can carry recall duties. These are proposals, and the details are still being decided.</p>\n<p>A single incident should start a careful look, not panic. Investigation can show that the cause was unique to one unit, or that it affects many.</p>\n<h2>What good practice looks like</h2>\n<ul>\n<li><strong>Reporting that reaches the right people.</strong> Operators and owners need a clear route to report problems, and makers need to collect and review those reports, including near misses.</li>\n<li><strong>Knowing which units are affected.</strong> Makers should be able to tell exactly which software version each unit runs, so a fix reaches every affected unit.</li>\n<li><strong>Safe, tested updates.</strong> Many products can now be updated over the internet. That allows fast fixes, but an update is itself a change that needs testing, and owners should be told what it changes.</li>\n<li><strong>A safe fallback while a fix is prepared.</strong> If a fault is serious, it may be safer to limit where or how machines operate until a fix is ready, for example by restricting certain routes or features.</li>\n<li><strong>Independent investigation.</strong> Serious incidents are best examined by people who did not build the product, so that lessons are shared openly.</li>\n</ul>\n<h2>Questions you can ask</h2>\n<p>If you use or are thinking of buying a robot, smart device or self-driving service, you can ask:</p>\n<ul>\n<li>How do I report a problem, and what happens after I do?</li>\n<li>How will I know if an update fixes a safety issue, and can I see what changed?</li>\n<li>For how many years will the software receive safety and security updates?</li>\n<li>Who is responsible if the software is at fault: the maker of the device, or the maker of the software?</li>\n</ul>\n<h2>Why it matters for staying in charge</h2>\n<p>Shared software means shared responsibility. <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a> covers fixes that keep reaching every unit for as long as it is in use. <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a> means someone clearly answers for the software. <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a> covers updates that are tested and delivered safely, and <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a> means a machine can be brought to a safe state when a fault is found. You can find more in Humasure's <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a>.</p>"
+}

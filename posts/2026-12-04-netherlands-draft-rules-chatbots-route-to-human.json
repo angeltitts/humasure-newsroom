@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-04-netherlands-draft-rules-chatbots-route-to-human",
+ "type": "news",
+ "slug": "netherlands-draft-rules-chatbots-route-to-human",
+ "title": "Dutch draft guide: customer chatbots must say they are bots and offer a human",
+ "excerpt": "The Netherlands' consumer and data protection regulators set out five principles for chatbots in customer contact. Comments are open until 11 January 2027.",
+ "category": "Regulation",
+ "tags": [
+  "Netherlands",
+  "European Union",
+  "AI chatbots",
+  "customer service",
+  "accessibility",
+  "consultation"
+ ],
+ "directives": [
+  "D4",
+  "D1",
+  "D8",
+  "D9",
+  "D5"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "ACM: Chatbot moet klanten en burgers helpen, niet van het kastje naar de muur sturen (30 November 2026)",
+   "url": "https://www.acm.nl/nl/publicaties/chatbot-moet-klanten-en-burgers-helpen-niet-van-het-kastje-naar-de-muur-sturen"
+  },
+  {
+   "title": "ACM: Leidraad chatbots voor burger- en klantcontact (consultation page)",
+   "url": "https://www.acm.nl/nl/publicaties/leidraad-chatbots-voor-burger-en-klantcontact"
+  },
+  {
+   "title": "ACM and AP: Leidraad chatbots voor burger- en klantcontact, consultation version 30 November 2026 (PDF)",
+   "url": "https://www.acm.nl/system/files/documents/acm-ap-leidraad-chatbots-voor-burger-klantcontact.pdf"
+  },
+  {
+   "title": "Twinkle: ACM en AP komen met leidraad voor chatbots bij klantenservice",
+   "url": "https://twinklemagazine.nl/2026/11/acm-en-ap-komen-met-leidraad-voor-chatbots-bij-klantenservice/"
+  }
+ ],
+ "body_html": "<p>Two regulators in the Netherlands have published a draft guide on how businesses and government bodies should use chatbots to talk with the public. The Authority for Consumers and Markets (ACM), which enforces consumer law, and the Dutch Data Protection Authority (Autoriteit Persoonsgegevens, or AP), which is also set to supervise the EU AI Act in the Netherlands, released it on 30 November 2026. Anyone can comment until 11 January 2027.</p>\n<p>The message is simple. In the regulators' words, as published by the ACM: \"A chatbot must be a gateway to good service, not a digital doorman that keeps the door to a human shut.\"</p>\n<h2>Five principles</h2>\n<p>The draft, a 33-page consultation version, groups its advice into five principles:</p>\n<ol>\n<li><strong>Say it is a chatbot.</strong> People should know from the first moment that they are not talking to a person. The draft advises against human names, avatars, \"typing\" animations and overly human wording, and says the notice should stay visible rather than be hidden in terms and conditions. Hybrid live chats should show when a bot is answering.</li>\n<li><strong>Make it usable for everyone.</strong> That includes people with disabilities, low digital skills or reading difficulties. The draft points to the international web accessibility guidelines (WCAG) as a baseline and recommends testing with real users, not only technical checks.</li>\n<li><strong>Give correct information.</strong> Businesses must not mislead customers, and government bodies must give accurate information. Organisations should use a chatbot only for questions it can answer from its sources, test its guardrails, make its limits clear and fix errors quickly.</li>\n<li><strong>Offer a real person.</strong> People should be able to reach a human without endless loops or needless friction. The handover should pass on the conversation so people do not have to repeat themselves, and there should be enough staff to take it.</li>\n<li><strong>Manage risks for the whole life of the chatbot.</strong> Test regularly for accuracy and bias, protect against data leaks and attacks that try to trick the bot, collect as little personal data as needed, and give people a visible way to report harmful answers.</li>\n</ol>\n<p>The regulators also say organisations should decide in advance which questions a chatbot should not handle, such as sensitive matters like illness, debt, bereavement or divorce.</p>\n<h2>What it covers, and what it does not</h2>\n<p>The guide applies to text and voice chatbots that deal directly with consumers and citizens, including mixed systems where staff and bots share a chat. It does not cover internal workplace tools, general-purpose AI assistants, or systems that make decisions with serious effects such as benefits, loans, insurance or housing, which face stricter rules.</p>\n<p>The guide itself is not a new law. It describes itself as a tool to help organisations meet rules that already apply, including the EU AI Act's transparency duty for chatbots (Article 50), the Digital Services Act, Dutch consumer law, accessibility law and the General Data Protection Regulation (GDPR). Organisations remain responsible for checking their own compliance, and sector rules, for example in finance or health care, can add more.</p>\n<h2>What happens next</h2>\n<p>Businesses, government bodies, developers, consumer groups and researchers can send comments by email to the AP until 11 January 2027. The regulators say they will use the responses to write the final version. A publication date for the final guide has not been announced.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>Customer service is where many people meet AI every day. The draft maps closely onto several Humasure Directives. Telling people they are talking to a machine is <a href=\"https://humasure.org/directives/#d4\">D4, Honest identity</a>. A reliable route to a human is a form of <a href=\"https://humasure.org/directives/#d1\">D1, Always stoppable</a>: you can step out of the automated path. Accessibility and avoiding dead ends are part of <a href=\"https://humasure.org/directives/#d8\">D8, Fair treatment</a>, and clear ownership of errors is <a href=\"https://humasure.org/directives/#d9\">D9, Accountable</a>.</p>\n<p>If a chatbot is not helping you, it is reasonable to ask the organisation how to reach a person, what the bot is allowed to answer, and who fixes it when it gets things wrong. Our list of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> can help.</p>"
+}

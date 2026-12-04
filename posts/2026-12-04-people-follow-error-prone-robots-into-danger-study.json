@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-04-people-follow-error-prone-robots-into-danger-study",
+ "type": "news",
+ "slug": "people-follow-error-prone-robots-into-danger-study",
+ "title": "Study: most people followed a robot towards danger even after it made mistakes",
+ "excerpt": "In a US virtual reality experiment, 59% of 298 students followed a guide robot towards a simulated fire or shooting after watching it take wrong turns.",
+ "category": "Research",
+ "tags": [
+  "United States",
+  "research",
+  "human trust",
+  "robots",
+  "emergencies",
+  "human-robot interaction"
+ ],
+ "directives": [
+  "D7",
+  "D3",
+  "D1"
+ ],
+ "names_companies": true,
+ "incident": false,
+ "sources": [
+  {
+   "title": "StudyFinds: Study suggests humans will follow a robot into danger even when it's wrong (3 December 2026)",
+   "url": "https://studyfinds.com/humans-will-follow-robot-into-danger/"
+  },
+  {
+   "title": "Gadget Review: Study finds 59% of people will follow a robot into danger even after it makes mistakes (3 December 2026)",
+   "url": "https://www.gadgetreview.com/study-finds-59-of-people-will-follow-a-robot-into-danger-even-after-it-makes-mistakes"
+  },
+  {
+   "title": "Wisevoter: Study finds humans follow error-prone robots into danger (4 December 2026)",
+   "url": "https://wisevoter.com/world/us/ca/2026/12/04/people-follow-error-prone-robots-into-danger"
+  }
+ ],
+ "body_html": "<p>A virtual reality experiment in the United States suggests that many people will follow a guide robot in an emergency even after watching it make mistakes, and even when it leads them towards danger. When the robot was switched off, every participant found their own way to safety or hid.</p>\n<p>The study, titled \"Catastrophic overtrust in unreliable robots\", was led by Colin Holbrook of the University of California, Merced, with researchers from Penn State and the University of Southern California. It appears in the journal <em>Computers in Human Behavior: Artificial Humans</em>. According to the write-ups by StudyFinds and Gadget Review, published on 3 December 2026, the work was pre-registered and funded by the US Air Force Office of Scientific Research.</p>\n<h2>How the experiment worked</h2>\n<p>The researchers tested 298 undergraduate students across four versions of the experiment. Participants were told they were helping with an architecture study. Each first met a real robot in person, either a humanlike one with an expressive face and gestures or a plain, boxy machine. Both used the same voice and warned that their map software was new and might make errors.</p>\n<p>Participants then entered an immersive virtual building. During a tour, the robot took two wrong turns and admitted each mistake. Then an emergency began: either a simulated shooting or a fire. In the fire scenario, a device worn at the neck released a smoke smell and a heater added warmth. The robot said, as reported: \"This is an emergency. Follow me.\" It then led people away from safe exits and shelters, towards the danger.</p>\n<h2>What the researchers found</h2>\n<ul>\n<li>59% of participants given bad directions followed the robot towards the simulated fire or gunfire, rather than using the exits and hiding places they had passed.</li>\n<li>Appearance mattered. StudyFinds reports that 69% followed the humanlike robot, compared with 46% for the boxy one. Gadget Review gives 46 to 49% for the mechanical versions.</li>\n<li>When the robot powered down and left people on their own, all participants either escaped or hid. In the shooting scenario, StudyFinds reports that 76% fled and the rest hid.</li>\n<li>How much people said they liked the robot predicted whether they followed it. How intelligent they thought it was did not, according to StudyFinds.</li>\n<li>In a smaller version with 34 people, a promise that the robot would follow them out did not reduce how often they followed it.</li>\n</ul>\n<p>The write-ups differ slightly on the paper's status: StudyFinds says it was accepted on 8 November 2026, while Gadget Review describes it as published. We could not open the journal page or a university release to check the figures directly.</p>\n<h2>What it does and does not show</h2>\n<p>This was a simulation with university students who knew they were in a study, so it does not show how people would act in a real emergency or with a real product. StudyFinds notes that the stress of the emergency may also have played a part, alongside how much people liked the robot. The authors argue, as the coverage reports, that designers should not use humanlike looks to build confidence in robots whose reliability has not been shown.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>A robot that guides people, at work, in a hospital or in a public building, carries the responsibility that comes with being followed. Several Humasure Directives speak to this. <a href=\"https://humasure.org/directives/#d7\">D7 No manipulation</a> asks that a product does not use friendliness or appearance to win trust it has not earned. <a href=\"https://humasure.org/directives/#d3\">D3 Physical safety</a> asks that guidance in an emergency is tested in realistic conditions before it is relied on. <a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a> matters too: in this study, people did best once the robot was switched off and they relied on their own judgement.</p>\n<p>The study's message is not that robots should never guide people. It is that trust should follow evidence. Anyone choosing a robot for a building can ask the maker how it was tested in emergencies and what it does when it is unsure. Our list of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> is a place to start.</p>"
+}

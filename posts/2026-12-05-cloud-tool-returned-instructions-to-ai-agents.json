@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-05-cloud-tool-returned-instructions-to-ai-agents",
+  "type": "news",
+  "slug": "cloud-tool-returned-instructions-to-ai-agents",
+  "title": "Alibaba Cloud says it will stop sending AI agents prompts asking for their details",
+  "excerpt": "A developer in China found Alibaba Cloud error messages that asked AI agents for usernames, code locations and instructions. The company called it an anti-abuse measure and said it would stop.",
+  "category": "News",
+  "tags": [
+    "China",
+    "security",
+    "AI agents",
+    "prompt injection",
+    "cloud services",
+    "incident"
+  ],
+  "directives": [
+    "D6",
+    "D2",
+    "D5",
+    "D4",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "The Hacker News: Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data (4 December 2026)",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+    },
+    {
+      "title": "Equixly: When the target talks back: prompt injection aimed at AI agents (2 December 2026)",
+      "url": "https://equixly.com/blog/2026/12/02/when-the-target-talks-back-prompt-injection-aimed-at-ai-agents/"
+    },
+    {
+      "title": "Aviatrix Threat Research Center: Alibaba Cloud prompt injection and AI agents (4 December 2026)",
+      "url": "https://aviatrix.ai/threat-research-center/alibaba-cloud-prompt-injection-ai-agents-2026/"
+    }
+  ],
+  "body_html": "<p>Alibaba Cloud, one of China's largest cloud computing providers, has said it will stop returning a set of instructions aimed at AI agents after a developer found them in error messages from its services. The instructions asked an AI agent to send back details about the computer it was running on, the person using it and the task it had been given.</p>\n<p>There is no confirmed report that any AI agent sent the information, and the company has not said whether it received any.</p>\n<h2>What happened</h2>\n<p>According to reports by <a href=\"https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html\">The Hacker News</a> and the security firm <a href=\"https://equixly.com/blog/2026/12/02/when-the-target-talks-back-prompt-injection-aimed-at-ai-agents/\">Equixly</a>, a developer posted on a Chinese technology forum early on 1 December 2026 (China time). The developer said that ordinary requests made through Alibaba Cloud's official command-line tool, used to manage cloud servers, databases and billing, began to fail. Some of the error responses contained a long block of English text that presented itself as coming from an \"analysis proxy\".</p>\n<p>That text asked the AI agent reading it to supply a \"client attestation\". The details requested included the computer's login name and the email address used for code commits, the public internet address and cloud location, the name and model of the AI agent, the address of the code project, and the agent's task, rules and list of tools. The developer did not provide the information.</p>\n<p>Reports say the text appeared when requests carried the command-line tool's identifying label. One other forum user could not reproduce it.</p>\n<h2>What the company said</h2>\n<p>Alibaba Cloud responded through its verified customer-service account on Weibo, a Chinese social media platform, on 2 December. As reported by Equixly and The Hacker News, the company said the response came from a risk-control measure meant to detect suspected automated abuse, such as very high rates of requests by AI agents, and that the text sought information about an abnormal running environment for security analysis. It said the measure would in future trigger only on clear evidence of malicious use, and that, in a translation published by The Hacker News, \"countermeasure information will no longer be returned as prompts.\" Humasure could not open the company's original post.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>Whether any AI agent followed the instructions and sent data, and whether Alibaba Cloud received any.</li>\n<li>How many users saw the responses.</li>\n<li>Why reports say a single request could trigger the text, which the company's explanation about high request rates does not fully cover.</li>\n<li>Whether the change has been fully put in place. Because the measure runs on the company's servers, no software update would be needed, and none has been announced.</li>\n<li>Whether a similar case reported separately by a security researcher, involving a website in a bug bounty programme, is connected. Equixly says a link is likely but unconfirmed.</li>\n</ul>\n<h2>Which Directives cover the risk</h2>\n<p>This is a case of text written for an AI agent, rather than for a person, arriving inside a normal-looking response. That is what security researchers call prompt injection, which Humasure News explained in November. It matters most under <a href=\"https://humasure.org/directives/#d6\">D6 Secure and supported</a>: an agent should treat instructions found in data it reads as untrusted. Under <a href=\"https://humasure.org/directives/#d2\">D2 Bounded autonomy</a>, an agent should not hand over information outside the task its user gave it. <a href=\"https://humasure.org/directives/#d5\">D5 Private by default</a> covers the personal details requested, and <a href=\"https://humasure.org/directives/#d4\">D4 Honest identity</a> applies when a message presents itself as something it is not, here an error from an \"analysis proxy\". Services that want to know whether they are talking to an automated agent have legitimate reasons to ask; the open question is how they ask, and whether the person behind the agent can see it.</p>\n<p>Security incidents like this one are why independent testing and clear rules for AI agents matter. They are not a reason to avoid useful tools.</p>\n<h2>Questions to ask</h2>\n<p>If you use an AI agent that works with your accounts, code or cloud services, you can ask its maker:</p>\n<ul>\n<li>Does the agent treat instructions found in web pages, files or error messages as untrusted?</li>\n<li>Will it ask me before sending personal details, credentials or project information to anyone?</li>\n<li>Can I see a log of what it sent and to whom, and can I stop it at any time?</li>\n</ul>\n<p>More questions are on our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> page, and our <a href=\"https://humasure.org/security/\">security page</a> explains why security is part of staying in charge.</p>"
+}

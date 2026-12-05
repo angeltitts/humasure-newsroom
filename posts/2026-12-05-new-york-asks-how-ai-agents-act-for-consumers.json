@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-05-new-york-asks-how-ai-agents-act-for-consumers",
+  "type": "news",
+  "slug": "new-york-asks-how-ai-agents-act-for-consumers",
+  "title": "New York regulator asks how AI agents that act for consumers are controlled",
+  "excerpt": "New York's financial regulator wants to know how firms check that AI agents act only with a customer's permission, and how unauthorised actions are stopped. Responses are due 16 February 2027.",
+  "category": "Regulation",
+  "tags": [
+    "United States",
+    "New York",
+    "AI agents",
+    "financial services",
+    "consumer protection",
+    "consultation"
+  ],
+  "directives": [
+    "D2",
+    "D1",
+    "D9",
+    "D6",
+    "D5"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "New York State Department of Financial Services: Industry Letter, December 3, 2026: Request for Information Regarding Consumer-Facing Agentic AI",
+      "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI"
+    },
+    {
+      "title": "FF News: New York DFS Launches Inquiry into Consumer-Facing Agentic AI in Financial Services (4 December 2026)",
+      "url": "https://ffnews.com/news/dfs-acting-superintendent-asrow-seeks-information-on-the-use-and-oversight-of-ag-de2ca067"
+    }
+  ],
+  "body_html": "<p>The New York State Department of Financial Services (DFS), which supervises banks, insurers and many other financial firms in the US state of New York, published a request for information on consumer-facing AI agents on 3 December 2026. It asks firms and anyone else with an interest how these agents are being used, what can go wrong, and what safeguards work. Responses are due by 16 February 2027.</p>\n<p>A request for information is not a rule. It creates no new obligations. DFS says it will use the answers to inform possible future supervisory and regulatory action.</p>\n<h2>What DFS means by an AI agent</h2>\n<p>The letter describes an AI agent as a system that can take instructions from a consumer and use tools to carry them out with little or no human involvement. That is different from a chatbot that only recommends something. The examples in the letter range from an agent that trades an investment portfolio to one that completes a grocery checkout.</p>\n<p>The scope is broad. It covers agents that people choose for themselves as well as agents offered by banks, insurers or other companies, and DFS says \"financial purposes\" should be read widely.</p>\n<h2>The risks it names</h2>\n<p>The letter lists several concerns:</p>\n<ul>\n<li>agents behaving unpredictably or finding shortcuts to a goal that the person did not intend;</li>\n<li>difficulty telling apart what a person did and what their agent did, which matters for records and disputes;</li>\n<li>the question of who an agent really works for, including prompt injection (hidden instructions planted for an agent to read), tampered models and steering towards sponsored products;</li>\n<li>privacy, cybersecurity and the risks of open-source agents;</li>\n<li>wider market effects, such as many agents acting at once.</li>\n</ul>\n<h2>Questions about permission and control</h2>\n<p>The largest group of the 26 questions is about what agents do and how they are controlled. DFS asks how firms make sure an agent acts only on the consumer's authorisation and how that is checked; how authorisation is recorded and kept; and what stops changes being made without the consumer's express consent.</p>\n<p>It also asks how unauthorised agent actions are detected or stopped, and who in the chain of companies behind an agent is able to step in. Other questions cover whether consumers get enough information to check an action an agent recommends, how the reasoning behind agent decisions is recorded, how agents are used in fraud and scams, and what happens when an agent does not act in the consumer's interest.</p>\n<p>A separate set of questions asks what data agents use, whether people can see or delete it, and whether what they type into an agent is used to train models or to set prices.</p>\n<h2>What is not yet known</h2>\n<p>The letter does not say what rules, if any, will follow, or when. It does not directly ask who pays when an agent makes a mistake, although several questions touch on authorisation and consent. How many responses DFS receives, and whether it publishes them, is also not yet known.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>An agent that can spend money is useful only if the person behind it stays in control. The questions DFS is asking line up closely with several of the <a href=\"https://humasure.org/directives/\">Humasure Directives</a>: that an agent should act only within limits the person has set (<a href=\"https://humasure.org/directives/#d2\">D2 Bounded autonomy</a>), that someone can step in and stop it (<a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a>), that there is a clear record of who did what and who answers for it (<a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>), and that it is protected against attack and keeps personal data private (<a href=\"https://humasure.org/directives/#d6\">D6</a> and <a href=\"https://humasure.org/directives/#d5\">D5</a>).</p>\n<p>The request is addressed both to regulated firms and to other interested parties, so responses are not limited to the financial industry. Details of how to send a response are in <a href=\"https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI\">the DFS letter</a>. For questions anyone can ask before letting an AI product act for them, see <a href=\"https://humasure.org/questions-to-ask/\">our questions to ask</a>.</p>"
+}

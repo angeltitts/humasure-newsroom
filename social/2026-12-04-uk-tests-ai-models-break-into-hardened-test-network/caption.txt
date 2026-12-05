@@ -1,0 +1,10 @@
+UK tests: newest AI models broke into a hardened practice network on their own
+
+The UK AI Security Institute says two OpenAI models solved its hardest simulated network attack test, with safeguards off. The NCSC urges organisations to review their defences.
+
+Why it matters: D6 Secure and supported, D2 Bounded autonomy, D1 Always stoppable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: UK AI Security Institute; UK National Cyber Security Centre; AI Weekly.
+
+#HumanInCharge #AISafety #RobotSafety #AIResearch #UnitedKingdom

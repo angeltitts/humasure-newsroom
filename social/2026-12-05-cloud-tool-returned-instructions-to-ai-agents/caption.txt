@@ -1,0 +1,10 @@
+Alibaba Cloud says it will stop sending AI agents prompts asking for their details
+
+A developer in China found Alibaba Cloud error messages that asked AI agents for usernames, code locations and instructions. The company called it an anti-abuse measure and said it would stop.
+
+Why it matters: D6 Secure and supported, D2 Bounded autonomy, D5 Private by default.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: The Hacker News; Equixly; Aviatrix Threat Research Center.
+
+#HumanInCharge #AISafety #RobotSafety #China

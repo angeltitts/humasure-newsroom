@@ -1,0 +1,10 @@
+New York regulator asks how AI agents that act for consumers are controlled
+
+New York's financial regulator wants to know how firms check that AI agents act only with a customer's permission, and how unauthorised actions are stopped. Responses are due 16 February 2027.
+
+Why it matters: D2 Bounded autonomy, D1 Always stoppable, D9 Accountable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: New York State Department of Financial Services; FF News.
+
+#HumanInCharge #AISafety #RobotSafety #AIRegulation #UnitedStates

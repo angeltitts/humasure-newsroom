@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-05-eu-consults-on-guidance-for-ai-abuse-image-bans",
+  "type": "news",
+  "slug": "eu-consults-on-guidance-for-ai-abuse-image-bans",
+  "title": "EU asks for views on how its ban on AI-made intimate abuse images should work",
+  "excerpt": "The European Commission has published draft guidance on two new AI Act bans covering AI systems that create non-consensual intimate images or child sexual abuse material. Comments close 8 January 2027.",
+  "category": "Regulation",
+  "tags": [
+    "European Union",
+    "EU AI Act",
+    "prohibited practices",
+    "image generation",
+    "consultation",
+    "child safety"
+  ],
+  "directives": [
+    "D5",
+    "D9",
+    "D2"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "European Commission: Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material (2 December 2026)",
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+    },
+    {
+      "title": "AI.info: EU seeks input on guidance banning AI systems that generate non-consensual intimate and child sexual abuse material (3 December 2026)",
+      "url": "https://ai.info/news/eu-consultation-ai-abuse-material-guidance"
+    },
+    {
+      "title": "DISA: EU asks for views on how its new ban on AI intimate image generators should work (4 December 2026)",
+      "url": "https://disa.org/eu-consults-on-guidelines-for-ai-intimate-image-ban/"
+    }
+  ],
+  "body_html": "<p>The European Commission, the executive body of the European Union, opened a public consultation on 2 December 2026 on draft guidance explaining two new bans in the EU AI Act. The bans cover AI systems that generate or manipulate non-consensual intimate or sexually explicit material of identifiable people, and AI systems that generate child sexual abuse material. Both bans began to apply on the same day, 2 December 2026.</p><p>The consultation closes on 8 January 2027 at 22:00 Central European Time.</p><h2>What the draft guidance is</h2><p>The AI Act is the EU's law on artificial intelligence. Its Article 5 lists AI practices that are banned outright. The two new bans were added by a later amendment package, known as the AI Omnibus, and appear on the Commission's page as Article 5(1)(ba) and Article 5(bb). The second refers to material as defined in the EU's 2011 directive on combating child sexual abuse (Directive 2011/93/EU).</p><p>The draft is an addendum to the Commission's existing guidelines on prohibited AI practices, not a replacement. According to the Commission, it sets out:</p><ul><li>the key concepts used in the two bans;</li><li>the responsibilities of providers (those who build or sell AI systems) and deployers (those who use them);</li><li>which systems fall inside or outside the scope of the bans;</li><li>how far safety measures built into a system are relevant.</li></ul><h2>Who can respond</h2><p>The Commission invites views from AI providers and deployers, developers of general-purpose AI models, technical experts, civil society groups, organisations that protect children and victims of technology-facilitated sexual violence, researchers, public authorities and the general public. Responses are submitted through an online survey linked from the consultation page, where the draft text can also be read.</p><h2>What is still open</h2><p>The guidance is a draft, and the final text may change after the consultation. One question that observers have highlighted is how the rules will apply to general-purpose image tools that are not designed for abuse but could be misused. The Commission has not said when the final guidance will be published.</p><h2>Why it matters for people staying in charge</h2><p>Non-consensual intimate images take away a person's control over their own body and likeness. <a href=\"https://humasure.org/directives/#d5\">Directive D5, Private by default</a>, holds that people's personal data, including their image, should not be used against them without consent. <a href=\"https://humasure.org/directives/#d2\">D2, Bounded autonomy</a>, asks that AI systems have clear limits on what they will do, and <a href=\"https://humasure.org/directives/#d9\">D9, Accountable</a>, asks that someone answers for what a system produces.</p><p>The question of how much safeguards count is central for everyone who builds image tools. Clear guidance on where responsibility lies, for makers and for users, helps both sides know what is expected before harm happens, rather than after.</p><p>People who want to share their experience or expertise can respond to the consultation until 8 January 2027.</p>"
+}

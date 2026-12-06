@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-06-doordash-says-attackers-used-ai-tools-to-reach-user-data",
+ "type": "news",
+ "slug": "doordash-says-attackers-used-ai-tools-to-reach-user-data",
+ "title": "DoorDash says attackers used automated AI tools to reach user contact data",
+ "excerpt": "The US delivery company says attackers used automated AI tools to exploit a flaw and access names, emails, phone numbers and addresses. It says passwords and payment cards were not accessed.",
+ "category": "News",
+ "tags": [
+  "United States",
+  "global",
+  "security",
+  "cyberattacks",
+  "data breaches",
+  "AI-enabled attacks",
+  "incident"
+ ],
+ "directives": [
+  "D6",
+  "D5",
+  "D9",
+  "D10"
+ ],
+ "names_companies": true,
+ "incident": true,
+ "sources": [
+  {
+   "title": "BleepingComputer: DoorDash discloses data breach caused by AI-powered cyberattack (3 December 2026)",
+   "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"
+  },
+  {
+   "title": "PYMNTS: DoorDash Says AI-Powered Hackers Accessed User Contact Information (4 December 2026)",
+   "url": "https://pymnts.com/cybersecurity/2026/doordash-says-ai-powered-hackers-accessed-user-contact-information"
+  },
+  {
+   "title": "CBS Austin / The National News Desk: DoorDash says hackers used AI tools to access customer data in security breach (4 December 2026)",
+   "url": "https://cbsaustin.com/news/nation-world/doordash-says-hackers-used-ai-artificial-intelligence-tools-to-access-customer-data-in-security-breach-names-email-delivery-addresses-phone-numbers-investigation-cybersecurity-national-security-agency-nsa"
+  },
+  {
+   "title": "The Next Web: DoorDash says AI tools were used in attack that exposed user data (4 December 2026)",
+   "url": "https://thenextweb.com/news/doordash-ai-attack-user-data-breach"
+  }
+ ],
+ "body_html": "<p>DoorDash, the US-based food and goods delivery company, disclosed on 3 December 2026 that unauthorised people had accessed some user information, and said they used automated AI tools to do it. DoorDash said it discovered the activity in November 2026, shut off the access, patched the affected systems, contacted law enforcement and brought in an independent cybersecurity firm, according to <a href=\"https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack\">BleepingComputer</a> and <a href=\"https://cbsaustin.com/news/nation-world/doordash-says-hackers-used-ai-artificial-intelligence-tools-to-access-customer-data-in-security-breach-names-email-delivery-addresses-phone-numbers-investigation-cybersecurity-national-security-agency-nsa\">The National News Desk</a>.</p>\n<h2>What happened, according to the company</h2>\n<p>DoorDash's <a href=\"https://help.doordash.com/en-us/consumers/article/november-2026-security-incident\">help-centre notice</a>, as quoted by <a href=\"https://pymnts.com/cybersecurity/2026/doordash-says-ai-powered-hackers-accessed-user-contact-information\">PYMNTS</a>, says the information accessed was contact information: names, email addresses, phone numbers, delivery addresses and drop-off locations. BleepingComputer reports that, for a small group of delivery drivers, details such as the number of deliveries, the date of their first delivery and some referral bonus amounts were also accessed.</p>\n<p>The company says passwords, full bank account information and payment card information were not accessed. For drivers, BleepingComputer reports that government ID numbers and driving licence details were not accessed.</p>\n<p>BleepingComputer reports that the investigation found the attackers probed DoorDash's systems for weaknesses between 22 October and 25 November 2026, and that they used automated AI tools to exploit a vulnerability. In its notice, DoorDash said: \"AI is changing how attacks happen and how companies defend against them.\"</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>How many people were affected. DoorDash has notified affected users but has not given a number.</li>\n<li>Which countries those users are in. The reports we read do not say.</li>\n<li>Who the attackers were, and their motive.</li>\n<li>Technical details of the vulnerability, when access began and how long it lasted.</li>\n<li>Exactly what role the AI tools played, beyond the company's description of them as automated.</li>\n</ul>\n<p>DoorDash says it has no evidence that the data has been used to cause harm.</p>\n<h2>What people can do</h2>\n<p>The company advises people to stay alert to phishing: be careful with unexpected emails, texts and calls, especially ones that ask you to click a link or share a password or sign-in code. Contact details and addresses are exactly what scammers use to make a message look genuine. Humasure News has a guide on what to do when a service you use is hacked.</p>\n<h2>Which Directive covers this risk</h2>\n<p>This incident sits under <a href=\"https://humasure.org/directives/#d6\">D6 Secure and supported</a>: a product or service people rely on should be built to resist attack and fixed quickly when a flaw is found. <a href=\"https://humasure.org/directives/#d5\">D5 Private by default</a> is also relevant, since collecting and keeping only the data a service needs limits what any break-in can reach.</p>\n<p>If attackers can use automated tools to search for weaknesses faster, fast patching, careful monitoring and honest disclosure matter more for every connected service, including the apps that control home robots and smart devices. A hacked service is one nobody is fully in charge of.</p>\n<h2>Questions you can ask any company</h2>\n<p>Whatever app or device you use, you can ask: what data do you keep about me, and for how long? How quickly do you fix security flaws? How will you tell me if my data is affected? Who can I contact? See <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> and our page on <a href=\"https://humasure.org/security/\">security and staying in charge</a>.</p>\n<p>Incidents like this are a reason for clear, independent security standards, not a reason to avoid technology that is useful.</p>"
+}

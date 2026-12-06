@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-06-india-rbi-ai-model-rules-human-oversight-kill-switch",
+ "type": "news",
+ "slug": "india-rbi-ai-model-rules-human-oversight-kill-switch",
+ "title": "India's central bank sets AI model rules for lenders, with human oversight",
+ "excerpt": "The Reserve Bank of India has finalised guidance on model risk that, per its draft and reports, asks lenders to keep humans in command of AI, with override and kill-switch arrangements.",
+ "category": "Regulation",
+ "tags": [
+  "India",
+  "Asia-Pacific",
+  "financial services",
+  "AI agents",
+  "generative AI",
+  "human oversight",
+  "regulation"
+ ],
+ "directives": [
+  "D1",
+  "D2",
+  "D4",
+  "D9",
+  "D8"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "Reserve Bank of India: Guidance on Regulatory Principles for Model Risk Management, 2026 (draft text)",
+   "url": "https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5089"
+  },
+  {
+   "title": "Reserve Bank of India: Press release, RBI issues draft Guidance on Regulatory Principles for Model Risk Management (24 June 2026)",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63006"
+  },
+  {
+   "title": "Swarajya: RBI allows foreign banks to use global risk management frameworks, introduces stricter rules for generative and agentic AI (4 December 2026)",
+   "url": "https://swarajyamag.com/business/rbi-allows-foreign-banks-to-use-global-risk-management-frameworks-introduces-stricter-rules-for-generative-and-agentic-ai"
+  },
+  {
+   "title": "Let's Data Science: RBI issues final model risk guidance making lenders accountable for AI outcomes (3 December 2026)",
+   "url": "https://letsdatascience.com/news/rbi-issues-final-model-risk-guidance-making-lenders-accounta-8bef8c2c"
+  }
+ ],
+ "body_html": "<p>The Reserve Bank of India (RBI), the country's central bank and banking regulator, issued its final <em>Guidance on Regulatory Principles for Model Risk Management, 2026</em> on 3 December 2026, according to <a href=\"https://swarajyamag.com/business/rbi-allows-foreign-banks-to-use-global-risk-management-frameworks-introduces-stricter-rules-for-generative-and-agentic-ai\">two</a> <a href=\"https://letsdatascience.com/news/rbi-issues-final-model-risk-guidance-making-lenders-accounta-8bef8c2c\">news reports</a>. A \"model\" here means any system whose outputs materially shape decisions, from credit scoring to customer chatbots. The guidance makes clear that AI and machine learning models are included.</p>\n<p>The RBI page we were able to open still shows the June 2026 draft, and we have not yet read the final text. This story describes the draft and notes where reports say the final version differs.</p>\n<h2>Who it covers</h2>\n<p>The <a href=\"https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63006\">draft press release of 24 June 2026</a> lists 11 kinds of regulated entity, including commercial banks (foreign banks too), small finance and payments banks, co-operative and rural banks, non-bank finance companies, all-India financial institutions, asset reconstruction companies and credit information companies. It applies whether a model is built in-house or bought from an outside provider.</p>\n<h2>Humans stay in command</h2>\n<p>The <a href=\"https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5089\">draft text</a> says a lender \"is accountable for the outcomes of all models used by it.\" For AI models, including automated decision-making, it asks for robust human oversight. The listed safeguards include human-in-command arrangements, such as a person in the loop or on the loop; mechanisms to override, suspend or deactivate a model, including kill-switch arrangements; and periodic human review of outputs to catch anomalies.</p>\n<p>The draft also asks firms to watch for automation bias and over-reliance on model outputs, and to give overseers the expertise and authority to challenge, override or escalate.</p>\n<h2>Customers are told, and can reach a person</h2>\n<p>For AI that talks with customers, such as generative AI assistants, the draft asks for disclosures that the customer is dealing with an AI system and what its limits are, and an option to switch to human help when asked. It also calls for controls against prompt injection (hidden instructions planted to hijack an AI system), red-teaming or equivalent testing, checks for biased or discriminatory outputs, and complaint handling that covers harm from customer-facing models.</p>\n<h2>What reports say changed in the final version</h2>\n<p>Both reports say the final guidance adds guardrails for agentic AI, meaning systems that can use tools, call functions or carry out actions on their own. One report says that high-risk AI deployments need explicit senior management sign-off before going live and that kill switches must be maintained. It also reports that foreign banks may rely on group-wide policies if those are at least as strict as the RBI's.</p>\n<p>The reports also say the final version leaves out simple rule-based tools and drops a fixed implementation timeline. The other reports that the RBI said further AI-specific requirements may follow, without a timetable. We found no effective date, and we will update this story once the final RBI text can be checked.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>The guidance links several of the <a href=\"https://humasure.org/directives/\">10 Humasure Directives</a>: a way to stop or switch off an AI system (<a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a>), clear limits on how much a model may decide alone (<a href=\"https://humasure.org/directives/#d2\">D2 Bounded autonomy</a>), telling people when they are dealing with AI (<a href=\"https://humasure.org/directives/#d4\">D4 Honest identity</a>), checks for unfair outcomes (<a href=\"https://humasure.org/directives/#d8\">D8 Fair treatment</a>) and a named organisation that answers for results, even when the model came from a vendor (<a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>).</p>\n<p>Millions of people in India deal with banks and lenders that are adopting AI. Rules like these turn \"a human is in charge\" from a slogan into something a supervisor can check.</p>"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-06-us-agencies-say-ai-advances-mean-encryption-upgrades-now",
+ "type": "news",
+ "slug": "us-agencies-say-ai-advances-mean-encryption-upgrades-now",
+ "title": "US agencies say AI maths advances mean encryption upgrades should speed up",
+ "excerpt": "Three US agencies say advanced AI has found results affecting some encryption in use, but see no immediate and widespread threat. They urge faster upgrades to digital systems.",
+ "category": "Regulation",
+ "tags": [
+  "United States",
+  "global",
+  "security",
+  "encryption",
+  "post-quantum cryptography",
+  "connected devices"
+ ],
+ "directives": [
+  "D6",
+  "D10",
+  "D5"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "Office of the National Cyber Director, NSA and CISA: Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (2 December 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+  },
+  {
+   "title": "Cybersecurity Dive: Cybersecurity experts urge calm as government encryption warnings spark confusion (3 December 2026)",
+   "url": "https://cybersecuritydive.com/news/ai-encryption-quantum-nsa-cisa-oncd-cryptography-warnings/876273"
+  },
+  {
+   "title": "SecurityInfoWatch: CISA, NSA Urge Cybersecurity Upgrades as AI Capabilities Advance (3 December 2026)",
+   "url": "https://www.securityinfowatch.com/cybersecurity/news/55422894/cisa-nsa-urge-cybersecurity-upgrades-as-ai-capabilities-advance"
+  }
+ ],
+ "body_html": "<p>Three United States government bodies issued a <a href=\"https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf\">joint statement</a> on 2 December 2026 about advanced AI and the encryption that protects everyday digital life. They are the Office of the National Cyber Director (part of the White House), the National Security Agency (NSA) and the Cybersecurity and Infrastructure Security Agency (CISA), which works with operators of essential services.</p>\n<h2>What the statement says</h2>\n<p>The statement says the latest generation of advanced AI models has solved some complex and previously unsolved mathematical problems, and that US AI companies have disclosed discoveries that affect the security of some cryptography currently in use. It does not name the systems, the companies or the techniques involved.</p>\n<p>The agencies' assessment is calm but firm. In their words: \"recent SI advances do not present an immediate and widespread threat to that cryptography.\" (The statement uses the term \"SI\" for these advanced AI systems.) It then says industry and government need to work together to upgrade digital infrastructure and cybersecurity capabilities quickly, and that operators of critical infrastructure need the information and tools to do so.</p>\n<p>The statement refers to an earlier executive order on securing the country against advanced cryptographic attacks and to readiness for post-quantum cryptography: newer encryption methods designed to resist attacks from future quantum computers. It sets no new deadlines and gives no specific steps for the public.</p>\n<h2>How it was received</h2>\n<p>A <a href=\"https://cybersecuritydive.com/news/ai-encryption-quantum-nsa-cisa-oncd-cryptography-warnings/876273\">trade publication report</a> says that the statement caused some confusion because it gave few details, and that security experts urged calm. It notes there is no evidence that AI has broken modern encryption, and quotes experts who describe the statement as a strategic call to act rather than an emergency. That report and <a href=\"https://www.securityinfowatch.com/cybersecurity/news/55422894/cisa-nsa-urge-cybersecurity-upgrades-as-ai-capabilities-advance\">another</a> both say that eight large technology companies publicly backed the guidance. They also describe a separate NSA call to speed up the move to post-quantum cryptography, though the two outlets describe its wording differently.</p>\n<p>What is not known: which encryption methods are affected, how far the findings go, and how soon any practical risk could arise.</p>\n<h2>Why this matters for devices and robots</h2>\n<p>Encryption keeps your messages private, checks that a software update really comes from the maker, and stops strangers from sending commands to a connected device. A home robot, a car or a medical device may stay in use for ten years or more. If the encryption inside it cannot be updated, it may fall behind just as the methods for attacking it get better.</p>\n<p>That is why the ability to update security over a product's whole life matters. It is covered by <a href=\"https://humasure.org/directives/#d6\">D6 Secure and supported</a> and <a href=\"https://humasure.org/directives/#d10\">D10 Safe for its whole life</a>, with <a href=\"https://humasure.org/directives/#d5\">D5 Private by default</a> covering the data that encryption protects. A device whose commands can be forged is one nobody is fully in charge of. See our page on <a href=\"https://humasure.org/security/\">security and staying in charge</a>.</p>\n<h2>What you can do</h2>\n<p>For most people the advice is the same as always: install security updates when they arrive, and when buying a connected device or robot, ask the maker how long it will receive security updates and whether those updates can replace its encryption if needed. Our list of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> can help.</p>"
+}

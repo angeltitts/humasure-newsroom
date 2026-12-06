@@ -1,0 +1,10 @@
+DoorDash says attackers used automated AI tools to reach user contact data
+
+The US delivery company says attackers used automated AI tools to exploit a flaw and access names, emails, phone numbers and addresses. It says passwords and payment cards were not accessed.
+
+Why it matters: D6 Secure and supported, D5 Private by default, D9 Accountable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: BleepingComputer; PYMNTS; CBS Austin / The National News Desk.
+
+#HumanInCharge #AISafety #RobotSafety #UnitedStates

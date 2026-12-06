@@ -1,0 +1,10 @@
+India's central bank sets AI model rules for lenders, with human oversight
+
+The Reserve Bank of India has finalised guidance on model risk that, per its draft and reports, asks lenders to keep humans in command of AI, with override and kill-switch arrangements.
+
+Why it matters: D1 Always stoppable, D2 Bounded autonomy, D4 Honest identity.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Reserve Bank of India; Reserve Bank of India; Swarajya.
+
+#HumanInCharge #AISafety #RobotSafety #AIRegulation #India

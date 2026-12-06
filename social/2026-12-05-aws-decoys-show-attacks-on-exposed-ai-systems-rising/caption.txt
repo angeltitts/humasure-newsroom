@@ -1,0 +1,10 @@
+Amazon's decoy servers record sharp rise in attacks on exposed AI systems
+
+Amazon Web Services says attempts to exploit known flaws in AI software rose about 800% between early and late 2026, and that one decoy was probed by what it believes was an AI agent.
+
+Why it matters: D6 Secure and supported, D2 Bounded autonomy, D1 Always stoppable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: About Amazon; The Register; GBHackers.
+
+#HumanInCharge #AISafety #RobotSafety #UnitedStates

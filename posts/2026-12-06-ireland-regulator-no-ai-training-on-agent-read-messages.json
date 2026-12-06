@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-06-ireland-regulator-no-ai-training-on-agent-read-messages",
+ "type": "news",
+ "slug": "ireland-regulator-no-ai-training-on-agent-read-messages",
+ "title": "Ireland's privacy regulator says AI agents' access to messages won't feed AI training",
+ "excerpt": "Ireland's Data Protection Commission says several tech companies have committed not to train AI on private messages read by AI agents, and not to train on sensitive data such as health information.",
+ "category": "Regulation",
+ "tags": [
+  "Ireland",
+  "European Union",
+  "AI agents",
+  "privacy",
+  "GDPR",
+  "AI training",
+  "data protection"
+ ],
+ "directives": [
+  "D5",
+  "D2",
+  "D9"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "PPC Land: Tech firms drop plans to train AI on private messages, Ireland's DPC says (5 December 2026)",
+   "url": "https://ppc.land/tech-firms-drop-plans-to-train-ai-on-private-messages-irelands-dpc-says/"
+  },
+  {
+   "title": "Daily AI Brief: Irish regulator gets tech firms to drop AI training on private messages read by agents (6 December 2026)",
+   "url": "https://dailyaibrief.com/news/irish-dpc-ai-agents-private-messages-training-MBWsvQdJ"
+  },
+  {
+   "title": "SMTPedia: Irish DPC: Tech firms won't train AI on agent-read emails (5 December 2026)",
+   "url": "https://smtpedia.com/irish-dpc-ai-agents-no-training-private-messages-email/"
+  }
+ ],
+ "body_html": "<p>Ireland's Data Protection Commission (DPC) said on 4 December 2026 that several large technology companies have dropped plans to train artificial intelligence (AI) models on private messages that AI agents read for their users. The DPC did not name the companies.</p>\n<p>The DPC is Ireland's privacy regulator. Under the EU's General Data Protection Regulation (GDPR), it acts as the lead supervisory authority for many global technology companies whose main European base is in Ireland, so its positions can matter for people across the European Union and the wider European Economic Area.</p>\n<h2>What the regulator said</h2>\n<p>According to reports of the statement, the DPC had been in talks \"in recent weeks\" with companies it supervises about AI agents and \"personalised intelligence\" tools: assistants that connect to a person's email, direct messages and other accounts to act on their behalf. The regulator said it had identified critical data protection concerns and passed them on to the companies.</p>\n<p>The DPC pointed out that connecting an agent to email and messaging gives access to very personal information on a large scale. It also affects other people: anyone who writes to the account holder may have no idea that an AI agent is reading their message.</p>\n<p>The regulator said several companies had planned to use data from private messages, accessed through agents, to train AI models. After what it called extensive engagement, it secured commitments that this training will not now happen. In the words quoted by PPC Land, the DPC obtained \"clear commitments from those companies that AI training on private communications will not now happen\".</p>\n<p>Separately, several companies committed not to use special category data, such as health information, to train AI. Under the GDPR, special category data is information that needs extra protection, including health, religion and sexual orientation.</p>\n<h2>What happens next</h2>\n<p>The DPC said it will work to make sure the commitments are kept and will take further regulatory action where necessary. It said its engagement on health data and other issues is continuing, and that it will keep assessing these tools with other European data protection authorities.</p>\n<p>The regulator also reminded people of their right to opt out of AI model training and encouraged users to read the companies' policies and opt-out settings.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>Which companies made the commitments, and which products are covered.</li>\n<li>Whether the commitments apply only in the EU and European Economic Area or worldwide.</li>\n<li>How the DPC will check that the commitments are being kept.</li>\n<li>The statement concerns AI training only. Reports say it does not address other uses of the data, such as advertising.</li>\n</ul>\n<h2>Why it matters for staying in charge</h2>\n<p>An AI agent that reads your inbox needs wide access to do its job. The question is whether that access stays limited to the task you asked for. Using it to train future models is a different purpose, and it reaches people who never agreed to anything.</p>\n<p>This links to several of the <a href=\"https://humasure.org/directives/\">Humasure Directives</a>. <a href=\"https://humasure.org/directives/#d5\">D5 Private by default</a> means personal data is used only for what the person expects. <a href=\"https://humasure.org/directives/#d2\">D2 Bounded autonomy</a> means an agent's access and actions stay within clear limits. <a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a> means someone answers for how the system handles data, and a regulator can hold them to it.</p>\n<p>If you use an AI assistant connected to your email or messages, it is worth asking the maker what it reads, what it keeps, and whether any of it is used for training. Our list of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> can help.</p>"
+}

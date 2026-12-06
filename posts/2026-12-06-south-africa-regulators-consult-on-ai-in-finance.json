@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-06-south-africa-regulators-consult-on-ai-in-finance",
+ "type": "news",
+ "slug": "south-africa-regulators-consult-on-ai-in-finance",
+ "title": "South Africa's financial regulators consult on how to govern AI in finance",
+ "excerpt": "South Africa's central bank and two financial regulators have published a discussion paper on AI in finance, floating a three-tier risk approach. Comments are open until 26 February 2027.",
+ "category": "Regulation",
+ "tags": [
+  "South Africa",
+  "Africa",
+  "financial services",
+  "AI agents",
+  "consultation",
+  "risk-based regulation"
+ ],
+ "directives": [
+  "D9",
+  "D8",
+  "D2",
+  "D6"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "TechCentral: Regulators want answers on use of AI in financial sector (4 December 2026)",
+   "url": "https://techcentral.co.za/regulators-ai-south-africa-financial-sector/289119/"
+  },
+  {
+   "title": "Ecofin Agency: South Africa opens consultation on AI oversight in finance (4 December 2026)",
+   "url": "https://www.ecofinagency.com/news-digital/0412-61479-south-africa-opens-consultation-on-ai-oversight-in-finance"
+  },
+  {
+   "title": "i10x: South Africa AI discussion paper: what a three-tier risk model means for banks (6 December 2026)",
+   "url": "https://i10x.ai/news/south-africa-ai-discussion-paper-financial-sector-three-tier-risk"
+  }
+ ],
+ "body_html": "<p>South Africa's financial regulators have asked banks, insurers, technology providers and the public how artificial intelligence (AI) in the financial sector should be governed. Comments are open until 26 February 2027.</p>\n<p>The South African Reserve Bank (the central bank), its Prudential Authority, which supervises the safety of banks and insurers, and the Financial Sector Conduct Authority, which oversees how financial firms treat customers, released a discussion paper on 1 December 2026, according to reports. Its title is \"Governance and regulatory considerations for artificial intelligence in the South African financial sector\".</p>\n<h2>A discussion, not new rules</h2>\n<p>The paper does not create any new requirements. As TechCentral put it, \"The regulators stress that the paper sets no rules\". Any future rules would go through a separate formal consultation.</p>\n<p>The paper sets out 11 topics for comment. They include risk-based classification, governance and accountability, data governance, model risk, reliance on outside providers, cybersecurity, transparency and consumer protection, fairness, how customers can get problems put right, AI agents, and skills.</p>\n<h2>A three-tier risk approach</h2>\n<p>The regulators float a classification with three levels, high, medium and low, so that the level of oversight matches how an AI system is used. Reports say uses such as credit decisions, insurance pricing and claims would sit at the top. Ecofin Agency reports that the paper asks how firms should explain to customers when AI has influenced a loan refusal or an insurance premium.</p>\n<p>Other questions in the paper, as reported, include whether firms should name accountable officials for AI, whether existing outsourcing rules cover AI vendors, and whether depending on a small number of AI providers creates risk for the whole financial system. TechCentral reports that the paper also looks at AI agents, including the risk that many similar agents acting at once could make market swings worse. Cybersecurity would fall under an existing joint standard on cyber resilience from 2024.</p>\n<h2>Why the regulators are asking</h2>\n<p>The paper draws on a 2024 survey of about 2,080 financial institutions, of which 220 reported actively using AI. Among those users, only about 30% reported oversight of AI at board level, and more than a third had no method for explaining AI decisions, according to the reports. Ecofin Agency quotes the authorities: \"Governance maturity has not kept pace with adoption.\"</p>\n<h2>What is still unknown</h2>\n<p>Which of the ideas will become rules, and when, is not yet known. Humasure could not open the paper itself for this story, so the details above rely on reporting about it; readers who plan to respond should check the paper's own text and submission instructions on the South African Reserve Bank website.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Decisions about loans, insurance and claims shape people's lives. A risk-based approach puts the most checks where the stakes are highest. That connects to <a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a> (a named person answers for the system), <a href=\"https://humasure.org/directives/#d8\">D8 Fair treatment</a> (decisions can be explained and challenged), <a href=\"https://humasure.org/directives/#d2\">D2 Bounded autonomy</a> (AI agents act within clear limits) and <a href=\"https://humasure.org/directives/#d6\">D6 Secure and supported</a>.</p>\n<p>If a financial service uses AI in a decision about you, you can ask whether a person reviews it and how to challenge it. See our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a>.</p>"
+}

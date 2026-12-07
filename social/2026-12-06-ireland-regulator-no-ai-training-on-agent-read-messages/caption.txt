@@ -1,0 +1,10 @@
+Ireland's privacy regulator says AI agents' access to messages won't feed AI training
+
+Ireland's Data Protection Commission says several tech companies have committed not to train AI on private messages read by AI agents, and not to train on sensitive data such as health information.
+
+Why it matters: D5 Private by default, D2 Bounded autonomy, D9 Accountable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: PPC Land; Daily AI Brief; SMTPedia.
+
+#HumanInCharge #AISafety #RobotSafety #AIRegulation #EuropeanUnion

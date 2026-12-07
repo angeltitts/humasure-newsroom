@@ -1,0 +1,10 @@
+Two-step sign-in for your robot and smart home accounts: why and how
+
+The app account behind a home robot or smart device is the key to controlling it. Turning on two-step sign-in is one of the simplest ways to keep that key yours.
+
+Why it matters: D6 Secure and supported, D1 Always stoppable, D5 Private by default.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: UK National Cyber Security Centre; UK National Cyber Security Centre.
+
+#HumanInCharge #AISafety #RobotSafety

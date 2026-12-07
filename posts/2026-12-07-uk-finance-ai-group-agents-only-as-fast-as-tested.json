@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-07-uk-finance-ai-group-agents-only-as-fast-as-tested",
+  "type": "news",
+  "slug": "uk-finance-ai-group-agents-only-as-fast-as-tested",
+  "title": "UK finance AI group: roll out AI agents only as fast as firms can test and control them",
+  "excerpt": "A forum set up by the Bank of England and the FCA says AI agents in finance should spread only as fast as firms can show testing and control. It is not official guidance.",
+  "category": "Regulation",
+  "tags": [
+    "United Kingdom",
+    "financial services",
+    "AI agents",
+    "human oversight",
+    "testing",
+    "AI at work"
+  ],
+  "directives": [
+    "D2",
+    "D1",
+    "D9",
+    "D6"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Bank of England: Artificial Intelligence Consortium Report 2026 (3 December 2026)",
+      "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026"
+    },
+    {
+      "title": "Regulation Tomorrow: AI Consortium Report 2026 (December 2026)",
+      "url": "https://www.regulationtomorrow.com/2026/12/ai-consortium-report-2026/"
+    },
+    {
+      "title": "FStech: Bank of England report warns AI could amplify financial system risks (4 December 2026)",
+      "url": "https://fstech.co.uk/fst/Bank_Of_England_Report_Warns_AI_Could_Amplify_Financial_System_Risks.php"
+    }
+  ],
+  "body_html": "<p>A group of banks, technology providers and academics brought together by the United Kingdom's financial regulators published its first report on 3 December 2026. Its central message about AI agents, meaning AI systems that can take actions on their own, is simple: they should be used only as far as firms can prove they are tested and under control.</p>\n<p>The <a href=\"https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026\">Artificial Intelligence Consortium Report 2026</a> is published by the Bank of England, the UK's central bank, which also supervises banks and insurers. The Consortium is a forum the Bank runs with the Financial Conduct Authority (FCA), which regulates financial firms' conduct. It has 26 members, chosen from more than 300 applicants, who take part in a personal capacity.</p>\n<h2>Not official rules</h2>\n<p>The report is clear about its status. It reflects members' views from workshops, not the views of the Bank or the FCA, and it says it should not be taken as formal guidance or a sign of future policy. Commentary from <a href=\"https://www.regulationtomorrow.com/2026/12/ai-consortium-report-2026/\">law firm writers</a> and <a href=\"https://fstech.co.uk/fst/Bank_Of_England_Report_Warns_AI_Could_Amplify_Financial_System_Risks.php\">trade press</a> describes it the same way.</p>\n<h2>What it says about AI agents</h2>\n<p>The report names AI agents as the clearest example of edge cases: unusual situations where AI behaves in ways that ordinary controls do not expect. It says common assumptions become harder to rely on with agents, such as the idea that a system stays the same once approved, that only the firm can change it, and that a person can step in in time.</p>\n<p>In the report's words, deployment \"should advance only as fast as firms can demonstrate adequate testing and effective control.\" Where that cannot be shown, it says the use should be restricted, redesigned or put off.</p>\n<p>It suggests that firms decide in advance what counts as a warning sign, keep records that let them replay what happened, set firm limits on what an agent may do and change, and design a safe fallback state before an agent goes live.</p>\n<h2>Human oversight and stopping</h2>\n<p>The report says human oversight only works where it is clear who has authority, when and where a person can step in, and what happens next. It also makes a practical point: a complete shutdown is not always the safest response. In finance, switching a system off suddenly could interrupt services people rely on, so a tested, reduced way of working may be safer than a hard stop.</p>\n<h2>Shared risks</h2>\n<p>Many firms depend on the same AI models, cloud services and platforms. The report says this can let problems spread across firms, either quickly through an outage at a common provider or slowly through shared errors. FStech notes that services from different providers may sit on the same underlying model. The report suggests firms map these dependencies, test how they would switch provider, and diversify where practical. It also says voluntary, pooled sharing of AI failures and near misses may be worth exploring.</p>\n<h2>What is unknown</h2>\n<p>The report sets no deadlines. The Bank and the FCA say they will keep working with industry, but it is not yet known whether any of these ideas will become rules.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>The report's approach matches several Humasure Directives: agents with clear limits on what they can do (<a href=\"https://humasure.org/directives/#d2\">D2 Bounded autonomy</a>), a tested way to stop or step down safely (<a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a>), records that show who answers for what (<a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>), and security across shared suppliers (<a href=\"https://humasure.org/directives/#d6\">D6 Secure and supported</a>). Its point that a safe stop may mean a controlled slow-down, not just an off switch, is a useful one for any system people depend on. For how AI agents are changing work, see <a href=\"https://humasure.org/ai-at-work/\">AI at work</a>.</p>"
+}

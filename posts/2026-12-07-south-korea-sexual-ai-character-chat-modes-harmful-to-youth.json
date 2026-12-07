@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-07-south-korea-sexual-ai-character-chat-modes-harmful-to-youth",
+  "type": "news",
+  "slug": "south-korea-sexual-ai-character-chat-modes-harmful-to-youth",
+  "title": "South Korea labels 27 sexual AI character chat modes harmful to young people",
+  "excerpt": "South Korea's content regulator has designated 27 sexually suggestive filters and modes in AI character chat services as harmful to young people, requiring labels and access limits.",
+  "category": "Regulation",
+  "tags": [
+    "South Korea",
+    "Asia-Pacific",
+    "AI chatbots",
+    "AI companions",
+    "child safety",
+    "age checks",
+    "regulation"
+  ],
+  "directives": [
+    "D7",
+    "D2",
+    "D9",
+    "D5"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "SBS News: Media Regulator Designates 27 Sexually Suggestive AI Chat Filters and Modes as Harmful to Youth",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869971"
+    },
+    {
+      "title": "Seoul Economic Daily: Korea Flags 27 Sexualized AI Chat Features as Harmful to Minors",
+      "url": "https://en.sedaily.com/business/2026/11/30/korea-flags-27-sexualized-ai-chat-features-as-harmful-to"
+    },
+    {
+      "title": "Seoul Economic Daily: Korea Weighs Rules for AI Character Chat as Industry Seeks Clarity",
+      "url": "https://en.sedaily.com/business/2026/12/01/korea-weighs-rules-for-ai-character-chat-as-industry-seeks"
+    }
+  ],
+  "body_html": "<p>South Korea's broadcasting and online content regulator has designated 27 filters and modes in AI character chat services as \"media harmful to youth\" because they contain sexually suggestive content. The regulator's telecommunications review subcommittee announced the decision on 30 November 2026, according to <a href=\"https://news.sbs.co.kr/english/article.do?news_id=N1008869971\">SBS News</a> and the <a href=\"https://en.sedaily.com/business/2026/11/30/korea-flags-27-sexualized-ai-chat-features-as-harmful-to\">Seoul Economic Daily</a>. English-language reports translate the body's name in slightly different ways; it is the commission that reviews broadcast and online content in Korea.</p>\n<p>AI character chat services let people talk with virtual characters, often with a set personality and backstory.</p>\n<h2>What the regulator decided</h2>\n<p>According to both reports, the commission reviewed character images, profiles, tags and the opening scenarios that start a conversation. It also found cases where the AI described bodily exposure or sexual acts when users gave it suggestive prompts.</p>\n<p>Operators of the designated filters and modes must now display a \"harmful to youth\" label and restrict access for young people under the relevant Korean laws. The commission also urged operators to separate adult content, limit access to identity-verified users, block harmful material at both the input and output stages, and make it easier for users to report problems.</p>\n<p>The commission did not publish the names of the services involved. The Seoul Economic Daily <a href=\"https://en.sedaily.com/business/2026/12/01/korea-weighs-rules-for-ai-character-chat-as-industry-seeks\">reported on 1 December</a> that advance notices had gone to 32 sites on 3 November, and that five were left out of the final decision, four of them run by operators based outside Korea. The commission is reported to be considering whether overseas operators can also be designated.</p>\n<h2>How companies have responded</h2>\n<p>The Seoul Economic Daily reported that two of the larger Korean operators announced new limits for younger users. Scatter Lab, which runs the Zeta service, and Wrtn Technologies, which runs Crack, said they will cap basic daily use by minors at three hours and set a basic monthly spending limit of 100,000 won. Scatter Lab said it had set up a dedicated safety team. The newspaper did not say whether these services were among those designated.</p>\n<h2>What is still unknown</h2>\n<p>It is not yet clear how age and identity checks will work in practice, how quickly operators must comply, or how the rules will apply to services based abroad. The Seoul Economic Daily reported industry concern that \"standards for judging harmfulness have yet to be concretely established.\" Humasure could not open the commission's own announcement and will update this story if an official text is published in English.</p>\n<h2>Which Humasure Directives cover this risk</h2>\n<p><a href=\"https://humasure.org/directives/#d7\">Directive 7, No manipulation</a>, says AI products should not steer people, especially young people, into content or habits they did not choose. <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>, means a chatbot's behaviour should stay within clear limits that hold even when a user pushes against them. <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>, means someone must answer for what a service shows to its users, and <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>, matters because stronger age checks often mean collecting identity data, which should be kept to a minimum.</p>\n<h2>Questions you can ask</h2>\n<p>If you or your family use an AI character or companion app anywhere, you can ask the maker: How do you check a user's age, and what data do you keep to do it? What stops a character from producing sexual content for a young user, even when prompted? How do I report a conversation that went wrong, and who reviews it? Humasure's <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> offer more.</p>\n<p>Cases like this are why independent standards for AI products matter: they give parents, regulators and companies a shared way to check that safeguards work before problems reach users.</p>"
+}

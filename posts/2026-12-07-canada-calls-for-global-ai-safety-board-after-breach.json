@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-07-canada-calls-for-global-ai-safety-board-after-breach",
+  "type": "news",
+  "slug": "canada-calls-for-global-ai-safety-board-after-breach",
+  "title": "Canada calls for a global AI safety board and funds AI cyber defence research",
+  "excerpt": "After a breach of an export control system, Canada's AI minister says a global AI safety board is urgently needed and announced $2 million for AI cyber defence research.",
+  "category": "News",
+  "tags": [
+    "Canada",
+    "Americas",
+    "security",
+    "AI-enabled attacks",
+    "AI safety institutes",
+    "international cooperation",
+    "incident"
+  ],
+  "directives": [
+    "D6",
+    "D9",
+    "D1"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "Global News (The Canadian Press): AI minister says Canada urgently needs global safety board",
+      "url": "https://globalnews.ca/news/12177718/canada-ai-cyberattacks/"
+    },
+    {
+      "title": "CKOM (The Canadian Press): Cybersecurity centre reports no new breaches from apparent attack on federal networks",
+      "url": "https://www.ckom.com/2026/12/03/ai-minister-says-need-for-global-tech-stability-board-is-urgent/"
+    },
+    {
+      "title": "Canadian Manufacturing (The Canadian Press): Solomon says need for global AI safety board is urgent",
+      "url": "https://www.canadianmanufacturing.com/manufacturing/solomon-says-need-for-global-ai-safety-board-is-urgent-323268/"
+    }
+  ],
+  "body_html": "<p>Canada's Minister of Artificial Intelligence, Evan Solomon, said on Thursday 3 December 2026 that the world needs to move quickly to set up a global AI safety board. Speaking at a cyber security conference in Ottawa, he also announced $2 million (Canadian dollars) for the Canadian AI Safety Institute to research AI-enabled attacks and cyber defences, <a href=\"https://globalnews.ca/news/12177718/canada-ai-cyberattacks/\">The Canadian Press reported</a>.</p>\n<p>The remarks came days after the Government of Canada said it had found unauthorised activity in its networks that appeared to involve attackers using AI-enabled tools. Humasure <a href=\"https://humasure.org/news/\">reported on that announcement</a> on 1 December.</p>\n<h2>What happened</h2>\n<p>According to The Canadian Press, the government said on Tuesday 1 December that about 4,600 people and organisations and some 125,000 documents were affected by a breach of New Export Controls Online, a Global Affairs Canada system that businesses use to apply for export permits.</p>\n<p>On 3 December the Canadian Centre for Cyber Security, the country's technical authority on cyber security, said that apart from that serious breach involving export control data, no other incidents had compromised information, <a href=\"https://www.ckom.com/2026/12/03/ai-minister-says-need-for-global-tech-stability-board-is-urgent/\">The Canadian Press reported</a>. A Canadian Armed Forces recruitment website that was taken offline as a precaution lost no data, the Centre said.</p>\n<h2>What Canada is proposing</h2>\n<p>Mr Solomon said the proposed board would be modelled on the Financial Stability Board, the international body set up after the 2008 financial crisis in which countries' finance ministries, central banks and regulators watch for risks to the global financial system together. Prime Minister Mark Carney and Mr Solomon have both promoted the idea of a \"global technology stability board\" abroad. Asked whether such a body was agreed, Mr Solomon said, \"We're working with our allies,\" according to <a href=\"https://www.canadianmanufacturing.com/manufacturing/solomon-says-need-for-global-ai-safety-board-is-urgent-323268/\">The Canadian Press</a>.</p>\n<p>The new funding goes to the Canadian AI Safety Institute, the government body that studies risks from advanced AI. The money is for research to better understand AI-enabled attacks, detect threats and build defences.</p>\n<p>Canada's federal privacy commissioner, Philippe Dufresne, told the same reporters that his office received more than 1,100 breach reports in the 2025-26 financial year, affecting more than 20 million Canadian accounts, and that most were the result of cyber attacks.</p>\n<h2>What is still unknown</h2>\n<p>Officials have not said who was behind the breach or exactly how AI tools were used. Mr Solomon declined to discuss the investigation. It is not clear whether other countries have agreed to a global board, what powers it would have, or whether Canada will put more money into government cyber defence; Mr Solomon said the prime minister would have more to say soon.</p>\n<h2>Which Humasure Directives cover this risk</h2>\n<p><a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>, applies directly: as attackers automate, the systems people rely on need defences and updates that keep pace. <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>, matters because people affected by a breach need to know who answers for it and how they will be told. A shared international board, if it is created, would also touch on <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>: governments are asking how to spot and halt fast-moving AI-driven risks across borders.</p>\n<h2>Questions you can ask</h2>\n<p>For any service that holds your data, you can ask: How will you tell me if my information is involved in a breach? How quickly are security fixes applied? Who can I contact with questions? Humasure's <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> and our <a href=\"https://humasure.org/security/\">security page</a> offer more.</p>\n<p>Incidents like this one are a reason for shared, independent safety and security standards, so that defences improve everywhere at once rather than one breach at a time.</p>"
+}

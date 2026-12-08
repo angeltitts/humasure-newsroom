@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-08-microsoft-asks-congress-for-ai-safety-law-by-mid-2027",
+  "type": "news",
+  "slug": "microsoft-asks-congress-for-ai-safety-law-by-mid-2027",
+  "title": "Microsoft asks US Congress for an AI safety law, including power to halt releases",
+  "excerpt": "Microsoft has called on the US Congress to pass AI safety legislation in the first half of 2027, with legal limits on the most dangerous capabilities and government power to delay a model's release.",
+  "category": "Regulation",
+  "tags": [
+    "United States",
+    "global",
+    "frontier AI",
+    "AI safety law",
+    "incident reporting",
+    "AI agents"
+  ],
+  "directives": [
+    "D1",
+    "D9",
+    "D6",
+    "D2"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Microsoft On the Issues: AI safety can't wait (8 December 2026)",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    },
+    {
+      "title": "RTTNews: Microsoft Urges For Legal Limits On Most Dangerous AI Capabilities (8 December 2026)",
+      "url": "https://www.rttnews.com/3721426/microsoft-urges-for-legal-limits-on-most-dangerous-ai-capabilities.aspx"
+    },
+    {
+      "title": "Techzine Global: Microsoft wants legal limits on the most dangerous AI (8 December 2026)",
+      "url": "https://www.techzine.eu/news/applications/146403/microsoft-wants-legal-limits-on-the-most-dangerous-ai/"
+    }
+  ],
+  "body_html": "<p>Microsoft has asked the United States Congress to pass broad AI safety legislation, with support from both main parties, in the first half of 2027. The proposal was set out on 8 December 2026 in a post by Brad Smith, the company's president and vice chair, alongside a policy paper and a meeting of leaders in Washington, D.C.</p>\n<p>The proposal is a company's view of what the law should say. It is not a bill, and Congress has not acted on it.</p>\n<h2>Five steps</h2>\n<p>The post groups its ideas into five steps.</p>\n<ol>\n<li><strong>Legal limits on the most dangerous capabilities.</strong> The post argues that governments, not private companies, should decide which AI risks are acceptable. It names AI designed to break encryption as something private parties should not be allowed to deploy, and says AI that improves itself autonomously and repeatedly, with unlimited computing power, at the frontier of model training should be put off limits. It raises limits on frontier training compute as an open question, not a firm proposal.</li>\n<li><strong>Safety rules and government testing for the most advanced models.</strong> The post calls for mandatory government evaluations of frontier models and for \"explicit legal authority for the government to halt and delay the release of a model\". It says these rules should not reach models below the frontier, including open-weight models, and that safety evaluations should be more transparent to the public.</li>\n<li><strong>Checks across the technology industry.</strong> Cloud providers would have to know their customers, using risk-based checks, before giving access to frontier-scale computing or to high-risk model capabilities. The post also says AI agents should be governed like potential insider risks, and that safety brakes that can be enforced independently should be available for high-consequence systems.</li>\n<li><strong>Incident reporting and resilience.</strong> The rules should require reporting of defined critical incidents by those who can see and control them, with coordinated reporting channels, exercises and cross-border response.</li>\n<li><strong>International cooperation.</strong> The post suggests an international regime for frontier models modelled on civil aviation, where countries agree shared safety rules through a common body.</li>\n</ol>\n<p>RTTNews and Techzine both report the same five steps. Techzine notes the aviation comparison and the post's sense of urgency.</p>\n<h2>What is unknown</h2>\n<p>The post gives no numbers for where the \"frontier\" begins, which agency would test models or hold the power to halt a release, or what counts as a critical incident. It is not known whether Congress will take up the proposal, or how other companies, civil society groups and lawmakers will respond. Other countries already have their own rules for the most powerful models; the European Union's AI Act, for example, sets duties for makers of general-purpose AI models with systemic risk.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Several ideas in the proposal match the Humasure Directives. A legal power to stop or delay a release, and safety brakes that work independently of the system they control, echo <a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a>. Treating AI agents as potential insider risks fits <a href=\"https://humasure.org/directives/#d2\">D2 Bounded autonomy</a>: an agent should only be able to do what it has been allowed to do. Mandatory incident reporting supports <a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>, and limits on AI built to break encryption relate to <a href=\"https://humasure.org/directives/#d6\">D6 Secure and supported</a>.</p>\n<p>The proposal is aimed at the most powerful models, not at the chatbots, home robots and devices most people use. But the same questions apply at every level: can it be stopped, was it tested by someone independent, and who answers if something goes wrong? For questions you can ask any maker, see <a href=\"https://humasure.org/questions-to-ask/\">Questions to ask</a>.</p>"
+}

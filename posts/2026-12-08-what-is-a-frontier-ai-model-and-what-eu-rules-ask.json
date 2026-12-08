@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-08-what-is-a-frontier-ai-model-and-what-eu-rules-ask",
+  "type": "explainer",
+  "slug": "what-is-a-frontier-ai-model-and-what-eu-rules-ask",
+  "title": "What is a \"frontier\" AI model, and what do EU rules ask of its makers?",
+  "excerpt": "\"Frontier\" describes the most capable AI models of the moment. The EU AI Act calls many of them general-purpose models with systemic risk and gives their makers extra duties.",
+  "category": "Explainers",
+  "tags": [
+    "European Union",
+    "global",
+    "frontier AI",
+    "EU AI Act",
+    "general-purpose AI",
+    "incident reporting"
+  ],
+  "directives": [
+    "D9",
+    "D1",
+    "D6",
+    "D2"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "European Commission: General-purpose AI models in the AI Act – Questions & Answers",
+      "url": "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers"
+    },
+    {
+      "title": "European Commission: The General-Purpose AI Code of Practice",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+    },
+    {
+      "title": "EU Artificial Intelligence Act: Implementation timeline",
+      "url": "https://artificialintelligenceact.eu/implementation-timeline/"
+    }
+  ],
+  "body_html": "<p>News about AI safety often mentions \"frontier\" models. The word has no single legal meaning. It usually describes the most capable AI models of the moment: large models that can write, reason, write code and act across many tasks, and that other products are often built on. Calls for new laws, in several countries, increasingly focus on this top layer.</p>\n<p>This explainer sets out how the European Union's AI Act handles these models, because it is one of the few laws that already does.</p>\n<h2>What the EU calls them</h2>\n<p>The AI Act does not use the word \"frontier\". It talks about <strong>general-purpose AI models</strong>, and a smaller group of general-purpose models <strong>with systemic risk</strong>. According to the European Commission, systemic risks are risks of large-scale harm from the most advanced models of the time, or from models with a similar impact.</p>\n<p>The law gives a simple first test: a model trained with more than 10^25 floating-point operations (a 1 followed by 25 zeros) of computing power is presumed to have systemic risk. The Commission can change that threshold over time, and it can also designate other models, looking at things like their capabilities, number of users and access to tools. The Commission notes that a model below the threshold can still pose systemic risk.</p>\n<p>A maker whose model reaches, or will reach, the threshold must tell the Commission without delay, and within two weeks. The Commission points out that makers often know this before training ends, because the computing power is planned in advance.</p>\n<h2>What makers must do</h2>\n<p>All makers of general-purpose models have basic duties, such as technical documentation and information for the companies that build products on top of their models. Makers of models with systemic risk must also:</p>\n<ul>\n<li>evaluate their models, to find and reduce systemic risks;</li>\n<li>keep track of, document and report serious incidents to the EU's AI Office;</li>\n<li>protect the model and its computing infrastructure with adequate cybersecurity.</li>\n</ul>\n<p>Some exemptions for open-source models do not apply to models with systemic risk.</p>\n<h2>When it applies, and who checks</h2>\n<p>These duties have applied since 2 August 2025. Models that were already on the market before then have until 2 August 2027 to comply. The AI Office, part of the European Commission, supervises these makers. It can ask for information, run its own evaluations and ask for measures, including recalls. Fines can reach 3% of a company's worldwide yearly turnover or 15 million euros, whichever is higher.</p>\n<p>To help makers comply, the Commission has endorsed a <strong>General-Purpose AI Code of Practice</strong>. It is voluntary and has three chapters: transparency, copyright, and safety and security. The safety and security chapter is meant only for the small number of makers of the most advanced models. Following the code is one way to show compliance; makers who do not sign must show it another way.</p>\n<h2>What these rules do not cover</h2>\n<p>Rules for frontier models are about the model itself. They do not replace the rules for the products built on it. A chatbot, a home robot or a car that uses a powerful model still has to meet the laws for that kind of product, such as product safety, data protection and, for some uses, the AI Act's rules for high-risk systems. A safe model can be put into an unsafe product, and the reverse.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Most people never deal with a frontier model directly, but many of the AI tools and devices they use depend on one. Rules that require testing, incident reporting and security at that level support <a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a> and <a href=\"https://humasure.org/directives/#d6\">D6 Secure and supported</a>. They do not, on their own, guarantee that the product in your hands can be stopped (<a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a>) or only does what you allowed (<a href=\"https://humasure.org/directives/#d2\">D2 Bounded autonomy</a>). Those are questions to ask about the product, too. See <a href=\"https://humasure.org/questions-to-ask/\">Questions to ask</a>.</p>"
+}

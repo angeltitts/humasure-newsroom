@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-08-chile-government-rewrites-ai-bill-drops-risk-tiers",
+  "type": "news",
+  "slug": "chile-government-rewrites-ai-bill-drops-risk-tiers",
+  "title": "Chile's government files rewrite of AI bill, dropping risk tiers and AI fines",
+  "excerpt": "Chile's government has sent the Senate a full replacement for its AI bill. Reports say it drops the EU-style risk levels and AI-specific fines in favour of a lighter framework law.",
+  "category": "Regulation",
+  "tags": [
+    "Chile",
+    "Latin America",
+    "AI law",
+    "risk-based regulation",
+    "accountability"
+  ],
+  "directives": [
+    "D9",
+    "D2",
+    "D1",
+    "D6"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Diario Financiero: Ministra Lincolao sobre indicación sustitutiva al proyecto de ley de IA que ingresó al Senado (7 December 2026)",
+      "url": "https://www.df.cl/df-lab/tech-empresas/ministra-lincolao-sobre-indicacion-sustitutiva-al-proyecto-de-ley-de-ia-que"
+    },
+    {
+      "title": "Nuevo Poder: Gobierno ingresa nueva propuesta para regular la IA en Chile tras meses de retraso (7 December 2026)",
+      "url": "https://www.nuevopoder.cl/gobierno-ingresa-nueva-propuesta-para-regular-la-ia-en-chile-tras-meses-de-retraso/"
+    },
+    {
+      "title": "IA en un minuto: Chile: ley de IA sin clasificación de riesgos (7 December 2026)",
+      "url": "https://iaenunminuto.com/noticias/2026-12-07-gobierno-chile-ley-ia-indicacion-sustitutiva/"
+    },
+    {
+      "title": "CNN Chile: Avanza en el Senado proyecto de ley que regula los sistemas de inteligencia artificial en Chile",
+      "url": "https://www.cnnchile.com/pais/avanza-en-el-senado-proyecto-de-ley-que-regula-los-sistemas-de-inteligencia-artificial-en-chile-como-funciona/"
+    },
+    {
+      "title": "La Tercera: Incertidumbre por Ley IA (26 October 2026)",
+      "url": "https://www.latercera.com/nacional/noticia/incertidumbre-por-ley-ia-indicacion-del-gobierno-lleva-meses-lista-pero-aun-no-llega-al-congreso-y-tensiona-a-lincolao/"
+    },
+    {
+      "title": "ATM Chile: Mapa regulatorio de la IA: Chile prepara un texto sustitutivo (updated 19 November 2026)",
+      "url": "https://www.atmchile.com/insights/regulacion-ia-chile-senado-eu-ai-act"
+    }
+  ],
+  "body_html": "<p>Chile's government has filed a complete rewrite of the country's artificial intelligence bill. The replacement text, known in Chile as an <em>indicación sustitutiva</em>, was presented on Friday 4 December 2026, according to <a href=\"https://www.df.cl/df-lab/tech-empresas/ministra-lincolao-sobre-indicacion-sustitutiva-al-proyecto-de-ley-de-ia-que\">Diario Financiero</a> and <a href=\"https://www.nuevopoder.cl/gobierno-ingresa-nueva-propuesta-para-regular-la-ia-en-chile-tras-meses-de-retraso/\">Nuevo Poder</a>. It would replace the version that the Chamber of Deputies, Chile's lower house, has already passed.</p>\n<h2>The bill so far</h2>\n<p>The earlier bill (Boletín 16.821-19, according to <a href=\"https://www.atmchile.com/insights/regulacion-ia-chile-senado-eu-ai-act\">ATM Chile</a>) was modelled on the European Union's AI Act. As described by <a href=\"https://www.cnnchile.com/pais/avanza-en-el-senado-proyecto-de-ley-que-regula-los-sistemas-de-inteligencia-artificial-en-chile-como-funciona/\">CNN Chile</a>, it sorted AI systems into four risk levels, banned some uses such as social scoring, set stricter duties for AI in education, work and health, and created a supervisor able to fine companies up to 20,000 UTM (a Chilean inflation-indexed unit).</p>\n<p>In late October, the Senate's committee on future challenges, science and technology approved the bill in general and set 4 December as the deadline for amendments, <a href=\"https://www.latercera.com/nacional/noticia/incertidumbre-por-ley-ia-indicacion-del-gobierno-lleva-meses-lista-pero-aun-no-llega-al-congreso-y-tensiona-a-lincolao/\">La Tercera</a> reported.</p>\n<h2>What the rewrite changes</h2>\n<p>Reports on the new text describe a different approach:</p>\n<ul>\n<li><strong>No risk tiers.</strong> The risk classification is removed in favour of a \"framework law\" meant to enable the development and use of AI.</li>\n<li><strong>No prior permission.</strong> No authorisation, registration or certification would be needed simply to develop, test or use AI.</li>\n<li><strong>No AI-specific fines.</strong> Enforcement would fall to existing sector rules and general laws, such as Chile's cybersecurity framework law.</li>\n<li><strong>Government use of AI.</strong> A new section covers AI in public administration, and the ministry would prepare an AI action plan within 60 days of the law passing.</li>\n<li><strong>Open models.</strong> The text protects the publishing of open-source and open-weight AI models.</li>\n<li><strong>Liability.</strong> According to Nuevo Poder, decisions made by AI systems are attributed to those who put them into use, and providers answer for their own acts or omissions.</li>\n</ul>\n<p>Science Minister Ximena Lincolao told Diario Financiero: \"No estamos liderando desde el miedo\" (\"We are not leading from fear\"). Reports say she pointed to Japan, Singapore, South Korea and Estonia as models (<a href=\"https://iaenunminuto.com/noticias/2026-12-07-gobierno-chile-ley-ia-indicacion-sustitutiva/\">IA en un minuto</a>).</p>\n<h2>What is still unknown</h2>\n<p>The full text has not been published in the sources we could check. The reports do not say whether it keeps any banned uses, rules on telling people they are dealing with AI, or requirements for human oversight. Nuevo Poder reported that the Senate had not yet formally logged the text. Senators still have to debate it, and further changes are likely.</p>\n<h2>Why it matters</h2>\n<p>Chile is choosing between two broad models: detailed risk rules like the EU's, or a lighter framework that relies on existing laws. Either way, people using AI in Chile will still need clear answers to the same questions. Can a person stop the system or get a human decision? Who answers when it goes wrong, as in <a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>? Does the system stay within set limits, as in <a href=\"https://humasure.org/directives/#d2\">D2 Bounded autonomy</a>? These are among the <a href=\"https://humasure.org/questions-to-ask/\">questions anyone can ask a maker</a>, whatever the law requires.</p>"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-08-uae-law-ai-cannot-replace-government-decision-makers",
+  "type": "news",
+  "slug": "uae-law-ai-cannot-replace-government-decision-makers",
+  "title": "UAE law lets federal bodies use AI but keeps decisions with people",
+  "excerpt": "A new UAE federal decree-law says government AI may analyse and recommend, but may not replace officials or use their discretionary powers. Risk checks, oversight and disclosure are required.",
+  "category": "Regulation",
+  "tags": [
+    "United Arab Emirates",
+    "Middle East",
+    "government AI",
+    "human oversight",
+    "accountability",
+    "transparency"
+  ],
+  "directives": [
+    "D9",
+    "D1",
+    "D2",
+    "D4",
+    "D5"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "The National: UAE issues new rules for AI use in federal government (8 December 2026)",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/08/uae-issues-new-rules-for-ai-use-in-federal-government/"
+    },
+    {
+      "title": "Emirates 24|7 (WAM): UAE issues federal decree-law regulating use of AI in government entities (8 December 2026)",
+      "url": "https://www.emirates247.com/uae/uae-issues-federal-decree-law-regulating-use-of-ai-in-government-entities/8596"
+    },
+    {
+      "title": "Nukta: UAE law bars AI from replacing government decision-makers (8 December 2026)",
+      "url": "https://nukta.com/uae-law-bars-ai-from-replacing-government-decision-makers"
+    },
+    {
+      "title": "Crypto Briefing: UAE enacts law setting rules for AI use across federal government (8 December 2026)",
+      "url": "https://cryptobriefing.com/uae-law-regulating-ai-federal-government/"
+    }
+  ],
+  "body_html": "<p>The United Arab Emirates (UAE) has issued a federal decree-law that sets rules for how its federal government may use artificial intelligence. The provisions were made public on 8 December 2026 through the state news agency WAM. The core idea is that AI can help officials, but it cannot take their place.</p>\n<p>A decree-law is a law issued by the UAE government with the force of a federal law. Published reports have not yet given the law's number or the date it takes effect.</p>\n<h2>What AI may and may not do</h2>\n<p>Under the law, federal bodies may use AI systems to analyse information, help prepare recommendations and carry out official procedures. But AI may not replace a federal entity, take over its legal powers or exercise its discretionary authority, according to <a href=\"https://www.thenationalnews.com/news/uae/2026/12/08/uae-issues-new-rules-for-ai-use-in-federal-government/\">The National</a> and <a href=\"https://nukta.com/uae-law-bars-ai-from-replacing-government-decision-makers\">Nukta</a>. Using AI does not transfer or delegate any of those powers. The responsible authority stays answerable for every decision made with AI's help.</p>\n<p>The rules apply to federal government entities, their committees and others carrying out government functions. Reports say private companies and businesses in the country's free zones are outside its scope. So are basic uses such as generating text or analysing information, as long as the system cannot decide or act on its own through other tools.</p>\n<h2>Risk checks, oversight and disclosure</h2>\n<ul>\n<li><strong>Risk assessment:</strong> entities must assess and classify the risks of an AI system before they introduce it and keep doing so while it is in use.</li>\n<li><strong>Human oversight:</strong> people must review and oversee AI-produced decisions, recommendations and procedures. The level of oversight should match the use, its risks and how much the system can do by itself.</li>\n<li><strong>Telling people:</strong> when AI played a material role in a decision that legally affects someone, that person must be told, subject to confidentiality and security rules.</li>\n<li><strong>Rights kept:</strong> using AI does not remove anyone's existing right to file a grievance, object, appeal or ask for a review.</li>\n<li><strong>Data:</strong> data and documents given to AI systems must be protected against unauthorised access, use, disclosure or change.</li>\n</ul>\n<p>The country's Cabinet will issue general rules on AI use and may add specific rules for particular entities, sectors or activities. The WAM summary says the law covers <a href=\"https://www.emirates247.com/uae/uae-issues-federal-decree-law-regulating-use-of-ai-in-government-entities/8596\">human oversight, accountability and data protection</a>.</p>\n<h2>Why it matters</h2>\n<p>The UAE has set out plans to use AI widely across government. One report links the law to a goal, announced in April 2026, of moving at least half of federal operations to AI agents within two years (<a href=\"https://cryptobriefing.com/uae-law-regulating-ai-federal-government/\">Crypto Briefing</a>). AI agents are systems that can take actions, not just answer questions. That makes the question of who stays in charge more pressing.</p>\n<p>The law's answer lines up with several of the 10 Humasure Directives. Keeping legal responsibility with a named authority reflects <a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>. Human review and oversight that grows with a system's autonomy reflect <a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a> and <a href=\"https://humasure.org/directives/#d2\">D2 Bounded autonomy</a>. Telling people when AI shaped a decision about them reflects <a href=\"https://humasure.org/directives/#d4\">D4 Honest identity</a>, and the data rules reflect <a href=\"https://humasure.org/directives/#d5\">D5 Private by default</a>.</p>\n<h2>What is still unknown</h2>\n<p>The full legal text was not available in the reports. It is not yet clear when the law takes effect, which body will check compliance, what happens if an entity breaks the rules, or how \"material role\" will be defined. The Cabinet's further rules will fill in many of these details.</p>"
+}

@@ -1,0 +1,10 @@
+UK finance AI group: roll out AI agents only as fast as firms can test and control them
+
+A forum set up by the Bank of England and the FCA says AI agents in finance should spread only as fast as firms can show testing and control. It is not official guidance.
+
+Why it matters: D2 Bounded autonomy, D1 Always stoppable, D9 Accountable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Bank of England; Regulation Tomorrow; FStech.
+
+#HumanInCharge #AISafety #RobotSafety #AIRegulation #UnitedKingdom

@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-09-california-robotaxi-airport-and-driverless-vehicle-rules",
+  "type": "news",
+  "slug": "california-robotaxi-airport-and-driverless-vehicle-rules",
+  "title": "California regulator widens robotaxi airport access and sets steps for wheel-free cars",
+  "excerpt": "California's utilities regulator voted on 3 December 2026 to let more robotaxi programmes serve airports with airport consent, and set steps before vehicles without steering wheels can carry passengers.",
+  "category": "Regulation",
+  "tags": [
+    "United States",
+    "California",
+    "robotaxis",
+    "self-driving vehicles",
+    "passenger safety",
+    "transparency"
+  ],
+  "directives": [
+    "D9",
+    "D3",
+    "D2",
+    "D10"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Class Action Pulse: California lets more robotaxi services reach airports and sets rules for purpose-built driverless cars (December 2026)",
+      "url": "https://www.classactionpulse.com/news/california-cpuc-robotaxi-airport-purpose-built-rules-d-26-12-001"
+    },
+    {
+      "title": "Teslarati: Tesla, Zoox, Waymo get clear path for robotaxi airport pickups in California after CPUC vote (5 December 2026)",
+      "url": "https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/"
+    }
+  ],
+  "body_html": "<p>The California Public Utilities Commission (CPUC), the state body that licenses companies to carry paying passengers, voted 5-0 on 3 December 2026 to change its rules for robotaxi services. The decision, numbered D.26-12-001, covers airport trips, vehicles built without manual controls, and what companies must tell the public about where their cars operate.</p>\n<p>In California, two agencies share the job. The Department of Motor Vehicles (DMV) decides whether a self-driving vehicle may be tested or deployed on public roads. The CPUC decides whether a company may use those vehicles to carry passengers, through four permit programmes that range from pilots with a safety driver on board to fully driverless commercial service.</p>\n<h2>Airports</h2>\n<p>All four programmes may now serve airports, including driverless pilot services that could not before. Consent from the airport remains the main requirement, and airports keep their own power to set conditions on safety, emergency response and congestion. According to <a href=\"https://www.classactionpulse.com/news/california-cpuc-robotaxi-airport-purpose-built-rules-d-26-12-001\">Class Action Pulse</a>, which reviewed the decision text, \"The decision does not approve robotaxi service at any airport.\"</p>\n<p>What changes is the step at the CPUC. As reported, a company now emails CPUC staff before starting, naming the airport and confirming it has the airport's authorisation, and must keep that authorisation and show it on request. It may start once the notice is sent, without a staff review. The company must update its passenger safety plan only if airport service materially changes its approach.</p>\n<h2>Vehicles without steering wheels</h2>\n<p>For a new vehicle type, such as one built without a steering wheel, pedals or mirrors, a company must file an updated plan for informing and getting consent from passengers, plus the DMV authorisation that covers the vehicle. Depending on the programme, the vehicle cannot carry passengers until CPUC staff confirm the filing is complete, or until a formal filing known as an advice letter is resolved. Inspection rules now apply only to equipment a vehicle actually has. Broader policy on these vehicles was left for later.</p>\n<h2>Operating areas made public</h2>\n<p>More programmes must now publish where and when their vehicles operate: a map, the cities or counties, times of day, road types, weather limits and speed range, with updates due within one business day of a DMV-approved change. After a DMV suspension is lifted, a company must show the CPUC the reinstatement and, where a passenger safety issue was involved, that it has been fixed.</p>\n<h2>What is still unknown</h2>\n<p>We were not able to open the CPUC's own documents. Class Action Pulse notes it reviewed the final proposed version listed as adopted, and that the formal decision may take several days to be issued. As reported, the decision adds no new airport-specific data reporting. Which services will operate at which airports, and when, is not yet known. Rules for children riding without an adult were deferred.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>A self-driving car's operating domain, the places and conditions it is designed for, is one of the clearest limits on its autonomy. Publishing it lets riders, cities and emergency services see where a vehicle is meant to drive, in line with <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>, and <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>.</p>\n<p>Requiring fresh paperwork before a new vehicle type carries passengers, and proof that a safety issue is fixed after a suspension, touches <a href=\"https://humasure.org/directives/#d3\">Directive 3, Physical safety</a>, and <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a>. Passengers can still ask any operator the <a href=\"https://humasure.org/questions-to-ask/\">basic questions</a>: where is this vehicle allowed to drive, how was it tested, and who answers if something goes wrong?</p>"
+}

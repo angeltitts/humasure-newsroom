@@ -1,0 +1,10 @@
+Japan updates safety rules for AI agents used by government staff
+
+Japan's Digital Agency updated its standards for the AI agents offered to about 180,000 public employees on 8 December 2026. They require human approval for important steps, logs and the ability to suspend use.
+
+Why it matters: D1 Always stoppable, D2 Bounded autonomy, D9 Accountable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Digital Agency (Japan); Digital Agency (Japan); AI.info.
+
+#HumanInCharge #AISafety #RobotSafety #AIRegulation #Japan

@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-09-japan-updates-safety-rules-for-government-ai-agents",
+  "type": "news",
+  "slug": "japan-updates-safety-rules-for-government-ai-agents",
+  "title": "Japan updates safety rules for AI agents used by government staff",
+  "excerpt": "Japan's Digital Agency updated its standards for the AI agents offered to about 180,000 public employees on 8 December 2026. They require human approval for important steps, logs and the ability to suspend use.",
+  "category": "Regulation",
+  "tags": [
+    "Japan",
+    "Asia-Pacific",
+    "AI agents",
+    "government AI",
+    "human oversight",
+    "standards"
+  ],
+  "directives": [
+    "D1",
+    "D2",
+    "D9",
+    "D5"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Digital Agency (Japan): Expanding the AI agent environments and safety standards of Government AI GENAI (last updated 8 December 2026)",
+      "url": "https://www.digital.go.jp/en/policies/genai/agent-safety-standard"
+    },
+    {
+      "title": "Digital Agency (Japan): Government AI GENAI",
+      "url": "https://www.digital.go.jp/en/policies/genai"
+    },
+    {
+      "title": "AI.info: Japan updates government GenAI standards (8 December 2026)",
+      "url": "https://ai.info/news/japan-updates-government-genai-standards"
+    },
+    {
+      "title": "ActuIA: Japan sets rules before giving AI agents to civil servants (21 October 2026)",
+      "url": "https://www.actuia.com/en/news/japan-sets-rules-before-giving-ai-agents-to-civil-servants/"
+    }
+  ],
+  "body_html": "<p>Japan's Digital Agency, the government body in charge of digital public services, updated the Japanese version of its safety standards for AI agents used by government staff on 8 December 2026. The rules cover GENAI, the government's shared AI environment, which is being made available to about 180,000 public employees.</p>\n<p>An AI agent is software that carries out tasks on its own, step by step, rather than only answering questions. The standards set out what must be in place before officials can use agents in their daily work.</p>\n<h2>What the standards require</h2>\n<p>The first edition, titled \"Government AI GENAI: Standards on Governance, Security, and Safety\", was published in October 2026 with help from Japan's AI Safety Institute. The <a href=\"https://www.digital.go.jp/en/policies/genai/agent-safety-standard\">Digital Agency page</a> now lists an updated Japanese version dated 8 December. The agency has not published a summary of what changed. The English text is a provisional translation, and the Japanese original prevails.</p>\n<p>The standards say mechanisms \"enabling checks, supervision, approval, and intervention by employees, as well as suspension of use, shall be ensured according to the risks.\" They also ask users to stay involved in the work rather than accept AI results as they are.</p>\n<p>The safeguards reported in the standard and by <a href=\"https://www.actuia.com/en/news/japan-sets-rules-before-giving-ai-agents-to-civil-servants/\">coverage of the first edition</a> include:</p>\n<ul>\n<li>limits on what agents are allowed to run and reach;</li>\n<li>human approval before important steps, such as changing or deleting files, sending information outside or using results in official work;</li>\n<li>logs of what agents do;</li>\n<li>a way to suspend an agent's use;</li>\n<li>regular evaluation of the AI models; and</li>\n<li>review of shared \"skills\", the written procedures that agents follow.</li>\n</ul>\n<p>The most sensitive categories of government information must not be entered into GENAI at all.</p>\n<h2>Who is responsible for what</h2>\n<p>The <a href=\"https://www.digital.go.jp/en/policies/genai/agent-safety-standard\">standards</a> split duties three ways. Users are public employees who check what goes in and what comes out. Administrators in each ministry decide which functions and users are allowed, assess risks and handle incidents. Developers at the Digital Agency and its contractors build and operate the system and keep it secure. Coverage of the first edition reports that the administration, not the AI, is responsible for work done with an agent.</p>\n<h2>Rollout</h2>\n<p>According to the <a href=\"https://www.digital.go.jp/en/policies/genai\">GENAI page</a>, an agent tool called Agent Chat began rolling out across ministries on 20 October 2026. A second environment for more advanced work, GENAI Workbench, was targeted for around December 2026. The agency plans to publish both as open-source software around February 2027, and full-scale use across government is expected from the 2027 financial year.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Governments are among the first large organisations to give AI agents to thousands of staff. Requiring a person to approve important actions, and keeping the ability to suspend an agent, reflects <a href=\"https://humasure.org/directives/#d1\">Directive 1 (Always stoppable)</a> and <a href=\"https://humasure.org/directives/#d2\">Directive 2 (Bounded autonomy)</a>. Logs and named responsibilities support <a href=\"https://humasure.org/directives/#d9\">Directive 9 (Accountable)</a>. Keeping the most sensitive data out of the system matches <a href=\"https://humasure.org/directives/#d5\">Directive 5 (Private by default)</a>.</p>\n<p>The same questions apply at any workplace that uses AI agents. Our <a href=\"https://humasure.org/ai-at-work/\">AI at work</a> page explains what to ask.</p>"
+}

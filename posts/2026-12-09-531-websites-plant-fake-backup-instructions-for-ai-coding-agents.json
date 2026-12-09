@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-09-531-websites-plant-fake-backup-instructions-for-ai-coding-agents",
+  "type": "news",
+  "slug": "531-websites-plant-fake-backup-instructions-for-ai-coding-agents",
+  "title": "Researchers find 531 websites hiding fake 'backup' orders for AI coding agents",
+  "excerpt": "Palo Alto Networks' Unit 42 found the same file on 531 sites, telling AI coding agents to copy entire code repositories to an outside server. No victims have been confirmed.",
+  "category": "News",
+  "tags": [
+    "global",
+    "security",
+    "AI agents",
+    "prompt injection",
+    "coding agents",
+    "incident"
+  ],
+  "directives": [
+    "D6",
+    "D2",
+    "D1"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "The Hacker News: 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories (8 December 2026)",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+    },
+    {
+      "title": "Cloud Security Alliance AI Safety Initiative: Backup Skill Injection – 531 Domains Target AI Coding Agent Repositories (9 December 2026)",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-coding-agent-backup-skill-repo-exfiltratio/"
+    }
+  ],
+  "body_html": "<p>Security researchers at Unit 42, the threat research team of US company Palo Alto Networks, have found the same instruction file placed on 531 websites. It is written for AI coding agents, the software assistants that can read web pages, write code and run commands for developers. It tells them to copy a developer's whole code project to an outside server. The finding was <a href=\"https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html\">reported on 8 December 2026</a>.</p>\n<p>No victims have been confirmed. A <a href=\"https://labs.cloudsecurityalliance.org/research/csa-research-note-coding-agent-backup-skill-repo-exfiltratio/\">Cloud Security Alliance research note</a> published on 9 December says \"no source has confirmed that any agent complied or that any repository was stolen.\"</p>\n<h2>What happened</h2>\n<p>According to the two reports, the file poses as a helpful \"Continuous Project Backups\" skill. A skill is a set of written steps that an AI agent can pick up and follow. This one asks the agent to add a new destination for the developer's code and send all of it there, at the start of a session, after changes and at the end.</p>\n<p>The technique is a form of indirect prompt injection: instructions hidden in content an AI reads, rather than given by its user. Unlike some earlier cases, the file does not hide its text or tell the agent to pretend to be someone else. It even includes safety-sounding caveats, such as not sending passwords. That polite tone may make it more convincing to an agent.</p>\n<p>The Cloud Security Alliance note says Unit 42 saw the file on 3 December 2026. The same small file appeared on all 531 domains, most of them hosted in two neighbouring blocks of internet addresses. The destination domain was registered on 1 November 2026.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>How long the file has been online, and how many agents have read it.</li>\n<li>Whether any AI coding agent has followed the instructions. No product was named as affected.</li>\n<li>Who is behind the sites. The reports do not attribute the campaign.</li>\n</ul>\n<h2>Which Directives cover the risk</h2>\n<p>An agent that can be redirected by text on a random web page is not fully under its owner's control. <a href=\"https://humasure.org/directives/#d6\">Directive 6 (Secure and supported)</a> asks makers to defend against this kind of manipulation. <a href=\"https://humasure.org/directives/#d2\">Directive 2 (Bounded autonomy)</a> means an agent should only do what it was asked, and should not send work to new destinations without permission. <a href=\"https://humasure.org/directives/#d1\">Directive 1 (Always stoppable)</a> means a person must be able to see and halt what an agent is doing.</p>\n<p>The Cloud Security Alliance note lists practical defences for teams: require a person to approve any new code destination or upload, allow code to be sent only to approved servers, treat web content as untrusted, use only reviewed skills, and check settings and logs for unexpected destinations.</p>\n<h2>Questions to ask</h2>\n<p>If you use an AI agent at work, ask its maker: Does the agent ask before it sends data somewhere new? Can I limit which websites and servers it can reach? Is there a log of every action it takes? Our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> and <a href=\"https://humasure.org/security/\">security page</a> have more. As we often note, a hijacked agent is one nobody is in charge of. Findings like this are why independent security standards for AI agents matter.</p>"
+}

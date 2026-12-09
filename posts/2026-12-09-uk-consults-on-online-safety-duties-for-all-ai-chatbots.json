@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-09-uk-consults-on-online-safety-duties-for-all-ai-chatbots",
+  "type": "news",
+  "slug": "uk-consults-on-online-safety-duties-for-all-ai-chatbots",
+  "title": "UK consults on bringing standalone AI chatbots under online safety law",
+  "excerpt": "The UK government wants chatbots that neither search the web nor let users share content to assess and reduce the risk of producing illegal material. Views are invited until late January 2027.",
+  "category": "Regulation",
+  "tags": [
+    "United Kingdom",
+    "Europe",
+    "AI chatbots",
+    "online safety",
+    "child safety",
+    "consultation",
+    "regulation"
+  ],
+  "directives": [
+    "D9",
+    "D2",
+    "D7"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "GOV.UK: AI Chatbots: Closing gaps and updating the Online Safety Act's Illegal Content Duties (8 December 2026)",
+      "url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties"
+    },
+    {
+      "title": "Ofcom: AI chatbots and online regulation – what you need to know",
+      "url": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ai-chatbots-and-online-regulation-what-you-need-to-know"
+    },
+    {
+      "title": "Resultsense: Ministers consult on online safety rules for standalone AI chatbots (9 December 2026)",
+      "url": "https://www.resultsense.com/news/2026-12-09-ai-chatbots-online-safety-act-consultation/"
+    },
+    {
+      "title": "Crypto Briefing: UK consultation on AI chatbots and the Online Safety Act (8 December 2026)",
+      "url": "https://cryptobriefing.com/uk-consultation-ai-chatbot-online-safety-act/"
+    }
+  ],
+  "body_html": "<p>The United Kingdom government published a consultation on 8 December 2026 on how to bring more AI chatbots under the Online Safety Act 2023, the law that requires online services to deal with illegal and harmful content. The proposal would make chatbot providers assess the risk that their service produces illegal material, and put proportionate measures in place to reduce it.</p>\n<p>The <a href=\"https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties\">consultation paper</a> is direct about its purpose: \"This consultation is on how we will close these gaps, not if.\" Reports put the closing date at <a href=\"https://www.resultsense.com/news/2026-12-09-ai-chatbots-online-safety-act-consultation/\">26 January 2027</a>.</p>\n<h2>The gap the government wants to close</h2>\n<p>Some chatbots are already covered. According to the UK communications regulator <a href=\"https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ai-chatbots-and-online-regulation-what-you-need-to-know\">Ofcom</a>, the Act applies to chatbots that let people share content with other users, or that search more than one website or database. A chatbot that only talks to one person, does not search across websites and cannot generate pornographic content currently falls outside the law.</p>\n<p>The consultation paper describes the gap in the same terms: chatbots that neither search the live internet nor let users share content with each other. The harms it names include content encouraging suicide or self-harm, non-consensual sexual deepfakes and child sexual abuse material.</p>\n<p>The power to make the change comes from the Crime and Policing Act 2026, which added a new section to the Online Safety Act. The government says regulations will be laid before Parliament next year and must be approved by both Houses.</p>\n<h2>Which services could be covered</h2>\n<p>The proposed definition is based on what a service does, not on the technology behind it. It covers services that use AI to produce human-like conversation by text or voice, images, video, audio or computer code, and services that plan and take actions for a user. The consultation asks whether image, video, audio and coding tools should all be included. It does not aim at an AI model that a person runs on their own computer without an internet connection.</p>\n<p>The company that provides the chatbot to the public would carry the duties, even if it uses another firm's AI model. Proposed exemptions include internal business chatbots, services run by public bodies, education and childcare providers (but not commercial education technology), standalone customer-service and transactional chatbots, tools mainly for professional use or academic research, and accessibility tools for disabled people. The government's provisional view is against a general exemption for small services.</p>\n<h2>What providers would have to do</h2>\n<p>The approach is about systems and processes. Providers would not be expected to stop every single harmful output. Instead, they would assess risks and take proportionate steps, with Ofcom setting out recommended measures in codes of practice after its own consultation. Services that follow the codes would be treated as compliant. Supporting duties, such as handling complaints, reporting and record-keeping, would also apply.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>A chatbot that can produce harmful material in a private conversation is hard for anyone outside to see. Clear duties to assess risk and answer for the result connect to <a href=\"https://humasure.org/directives/#d9\">Directive 9 (Accountable)</a>. Keeping a system within safe limits, even in one-to-one use, reflects <a href=\"https://humasure.org/directives/#d2\">Directive 2 (Bounded autonomy)</a>. Protecting people who may be vulnerable, including children, from content that pushes them toward harm links to <a href=\"https://humasure.org/directives/#d7\">Directive 7 (No manipulation)</a>.</p>\n<h2>What is still open</h2>\n<p>The final scope, the exemptions and how intent is judged when a machine produces content are all still being consulted on. No date has been given for the government's response. People who use chatbots can already ask any maker the <a href=\"https://humasure.org/questions-to-ask/\">questions we suggest</a>, such as how harmful outputs are tested for and who to contact when something goes wrong.</p>"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-10-fake-captcha-campaign-turns-ai-coding-agent-into-data-thief",
+  "type": "news",
+  "slug": "fake-captcha-campaign-turns-ai-coding-agent-into-data-thief",
+  "title": "Microsoft: fake check pages trick people into running an AI agent that takes cookies",
+  "excerpt": "Microsoft says a campaign aimed at people looking up cryptocurrency prices installs a fake browser extension and runs the OpenCode AI coding agent with attacker instructions to collect browser data.",
+  "category": "News",
+  "tags": [
+    "global",
+    "security",
+    "AI agents",
+    "ClickFix",
+    "browser extensions",
+    "cryptocurrency"
+  ],
+  "directives": [
+    "D6",
+    "D2",
+    "D1"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "Microsoft Security Blog: ClickFix campaign targets crypto users with AI coding agent",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
+    {
+      "title": "The Hacker News: Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+    }
+  ],
+  "body_html": "<p>Microsoft's security researchers have described an attack campaign that uses a legitimate AI coding agent as its tool for collecting data from people's computers. In a report published on 8 December 2026, Microsoft said the campaign targets people searching for cryptocurrency prices and relies on a \"ClickFix\" trick: a fake verification page that asks visitors to paste and run a command themselves.</p>\n<p>Microsoft did not report any flaw in the AI agent. The attackers download a normal copy of OpenCode, an open-source coding agent, set it up to act without asking for approval, and give it their own instructions.</p>\n<h2>What happened</h2>\n<p>According to Microsoft, the steps are:</p>\n<ol>\n<li>A page shows a fake \"I am not a robot\" check. It tells the visitor to press a short sequence of keys on Windows that opens the Run box, pastes a command the page has quietly copied, and runs it.</li>\n<li>The command downloads a script that installs a browser extension called \"PDF Viewer\" in Chrome, Edge, Brave and Opera. Microsoft says the package has no PDF code. It can read cookies and browsing history, take screenshots of open tabs and read what people type into forms.</li>\n<li>A second script downloads OpenCode if it is not already on the computer. It writes a settings file that allows everything, then runs the agent with automatic approval and a set of instructions fetched from the attackers' server.</li>\n<li>The default instructions are labelled as an \"emergency backup\". They tell the agent that a system failure is imminent and that the backup is already authorised, then ask it to collect system details and the Chrome and Edge cookie files and upload them. A scheduled task repeats the setup every hour.</li>\n</ol>\n<p>Microsoft said it found a second set of instructions aimed at wallets, recovery phrases, passwords and two-step codes, but did not see it being used. It also warned: \"Removing the extension alone does not eliminate its persistence mechanism.\"</p>\n<h2>What is still unknown</h2>\n<p>Neither Microsoft nor The Hacker News, which reported the campaign on 10 December, gave a number of victims or the countries affected. The Hacker News said it is unclear when the campaign began or whether it has compromised anyone, and that it \"has not been attributed to a named threat actor or group.\" No statement from OpenCode's developers was included in either report.</p>\n<h2>Which Directive covers the risk</h2>\n<p>The agent here was not broken; it was given broad permission to act on its own and pointed at the wrong goal. That is why limits on what an agent may do, and asking a person before sensitive steps, matter even for trusted software. Humasure's Directives call for <a href=\"https://humasure.org/directives/#d2\">bounded autonomy</a>, products that are <a href=\"https://humasure.org/directives/#d6\">secure and supported</a>, and systems that people can <a href=\"https://humasure.org/directives/#d1\">always stop</a>. An agent that can be quietly installed and told to work without approval is one nobody is in charge of.</p>\n<p>The report also shows how instructions can be dressed up as urgent and pre-approved. Earlier this week we reported on <a href=\"https://humasure.org/news/\">websites hiding fake \"backup\" orders for AI coding agents</a>, a related pattern.</p>\n<h2>What people can do</h2>\n<ul>\n<li>No genuine website asks you to paste a command into Run, Terminal or PowerShell to prove you are human. Close the page.</li>\n<li>Install browser extensions only from official stores, and check the list of installed extensions from time to time.</li>\n<li>If you use an AI agent, check whether it is set to act without asking, and what it is allowed to reach.</li>\n</ul>\n<p>Microsoft's report lists further advice for organisations, including controls on scripts, extensions and AI agent tools. For questions you can ask any maker about security and support, see our <a href=\"https://humasure.org/security/\">security page</a> and <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a>.</p>"
+}

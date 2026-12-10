@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-10-australia-privacy-policies-must-disclose-automated-decisions",
+  "type": "news",
+  "slug": "australia-privacy-policies-must-disclose-automated-decisions",
+  "title": "Australia: privacy policies must now say when computers make key decisions",
+  "excerpt": "From 10 December 2026, organisations covered by Australia's Privacy Act must explain in their privacy policies when computer programs, including AI, help make decisions that significantly affect people.",
+  "category": "Regulation",
+  "tags": [
+    "Australia",
+    "Asia-Pacific",
+    "automated decision-making",
+    "privacy",
+    "transparency",
+    "AI decisions"
+  ],
+  "directives": [
+    "D9",
+    "D5",
+    "D8"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Office of the Australian Information Commissioner: New resources on transparency for use of AI and automated decision-making",
+      "url": "https://www.oaic.gov.au/news/media-centre/new-resources-on-transparency-for-use-of-ai-and-automated-decision-making"
+    },
+    {
+      "title": "Office of the Australian Information Commissioner: APP Guidelines, Chapter 1 (APP 1, open and transparent management of personal information)",
+      "url": "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-1-app-1-open-and-transparent-management-of-personal-information"
+    },
+    {
+      "title": "Federal Register of Legislation (Australia): Privacy and Other Legislation Amendment Act 2024",
+      "url": "https://legislation.gov.au/C2024A00128/asmade/2024-12-10/text/original/epub/OEBPS/document_1/document_1.html"
+    }
+  ],
+  "body_html": "<p>A new transparency rule in Australia's privacy law starts today, 10 December 2026. Organisations and government agencies covered by the Privacy Act must now say in their privacy policies when they use computer programs, including AI, to make decisions that could significantly affect people, and what personal information those programs use.</p>\n<p>The rule was added by the Privacy and Other Legislation Amendment Act 2024, which received Royal Assent on 10 December 2024. The law gave organisations two years to prepare: the automated decisions part starts on the day after a 24-month period from that date.</p>\n<h2>What the rule says</h2>\n<p>Australia's privacy law sets out Australian Privacy Principles (APPs). The first, APP 1, requires an up-to-date privacy policy. The new paragraphs, APP 1.7 to 1.9, apply when three things are true:</p>\n<ul>\n<li>an organisation has arranged for a computer program to make a decision, or to do something substantially and directly related to making it;</li>\n<li>the decision could reasonably be expected to significantly affect a person's rights or interests; and</li>\n<li>personal information about that person is used when the program runs.</li>\n</ul>\n<p>When that happens, the privacy policy must describe the kinds of personal information the programs use, the kinds of decisions made by the programs alone, and the kinds of decisions where a program does something substantially and directly related to the decision. The law says refusing or failing to decide also counts as a decision, and an effect can be good or bad for the person.</p>\n<h2>Human review does not take a system out of scope</h2>\n<p>The Office of the Australian Information Commissioner (OAIC), the national privacy regulator, published updated guidance on 30 September 2026, with a fact sheet and a flowchart. It says it received 90 written submissions while preparing it.</p>\n<p>The guidance makes a point that matters for AI tools: a decision can be in scope \"even where a computer program output does not replace the entire decision-making process or is subject to human review.\" Using software for unrelated tasks, such as word processing, is not covered.</p>\n<p>The OAIC gives examples of decisions that can significantly affect people: granting or refusing a benefit under a law, such as a housing benefit; decisions affecting rights under a contract, such as a life insurance policy; and decisions affecting access to a significant service, such as healthcare.</p>\n<h2>What it does not do</h2>\n<p>As written, the rule sets out what a privacy policy must contain. It does not itself require an organisation to notify each person at the moment a program decides something about them, and it does not create a new process for challenging such a decision.</p>\n<p>It is not yet known how closely the rule will be checked in its first months, or how many organisations have updated their policies.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>People cannot question a decision they do not know a computer helped make. Telling people where automated systems are used, and what data feeds them, is a first step towards being able to ask for a human, spot unfair outcomes and hold someone responsible. These are the ideas behind Humasure's Directives on being <a href=\"https://humasure.org/directives/#d9\">accountable</a>, <a href=\"https://humasure.org/directives/#d5\">private by default</a> and <a href=\"https://humasure.org/directives/#d8\">fair in how people are treated</a>.</p>\n<p>If you live in Australia, the next time you apply for credit, insurance, a job or a benefit, the organisation's privacy policy should now tell you whether computer programs play a part in that kind of decision. If you want to know more, you can ask the organisation directly. Our guide on <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> may help.</p>"
+}

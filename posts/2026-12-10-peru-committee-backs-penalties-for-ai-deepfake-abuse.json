@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-10-peru-committee-backs-penalties-for-ai-deepfake-abuse",
+  "type": "news",
+  "slug": "peru-committee-backs-penalties-for-ai-deepfake-abuse",
+  "title": "Peru committee backs prison terms for abuse using AI-made fake content",
+  "excerpt": "A justice committee in Peru's Chamber of Deputies approved changes to the Penal Code covering defamation, harassment, extortion and impersonation with AI-generated or altered content.",
+  "category": "Regulation",
+  "tags": [
+    "Peru",
+    "Latin America",
+    "deepfakes",
+    "child safety",
+    "AI law",
+    "consent"
+  ],
+  "directives": [
+    "D4",
+    "D9",
+    "D5"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Congress of the Republic of Peru: Aprueban dictamen para sancionar la difusión de contenido alterado con inteligencia artificial",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-para-sancionar-la-difusion-de-contenido-alterado-con-inteligencia-artificial/"
+    },
+    {
+      "title": "Caretas: Deepfakes en Perú: Congreso propone sancionar la difusión de imágenes y videos generados con inteligencia artificial",
+      "url": "https://caretas.pe/sociedad/deepfakes-en-peru-congreso-propone-sancionar-la-difusion-de-imagenes-y-videos-generados-con-inteligencia-artificial"
+    },
+    {
+      "title": "CiberLATAM: Perú avanza contra deepfakes con IA en el Congreso",
+      "url": "https://ciberlatam.com/noticias/peru-avanza-deepfakes-ia-congreso"
+    },
+    {
+      "title": "CiberLATAM: Congreso peruano avanza con leyes sobre IA",
+      "url": "https://ciberlatam.com/noticias/congreso-peruano-avanza-leyes-ia"
+    },
+    {
+      "title": "Evidencia: Aprueban penas contra violencia digital con Inteligencia Artificial",
+      "url": "https://evidencia.pe/aprueban-penas-contra-violencia-digital-con-inteligencia-artificial/"
+    },
+    {
+      "title": "Notiperu (Europa Press): Congreso: aprueban dictamen en comisión para proteger a menores en entornos digitales",
+      "url": "https://www.notiperu.com.pe/peru/noticia-peru-congreso-aprueban-dictamen-comision-proteger-menores-entornos-digitales-20261207231742.html"
+    }
+  ],
+  "body_html": "<p>Lawmakers in Peru have taken a first step towards specific criminal penalties for people who use artificial intelligence to fake someone's image, voice or video in order to harm them. On 1 December 2026, the Justice and Human Rights Committee of Peru's Chamber of Deputies unanimously approved a committee report, with 13 votes in favour, according to the Congress of Peru.</p>\n<p>Peru's Congress now has two chambers. A committee report (called a <em>dictamen</em>) is a recommendation to the full chamber. It is not yet law.</p>\n<h2>What the proposal covers</h2>\n<p>The report combines two bills (6-2026-2031-CD and 447-2026-2031-CD). According to the Congress announcement, it would amend three articles of Peru's Penal Code, on defamation, harassment and extortion, add a new article, and change Article 9 of the country's computer crimes law (Law 30096), which deals with impersonation.</p>\n<p>The aim is to set penalties, including prison terms, for those offences when they are committed using content that an AI system has generated or altered. The Congress announcement points to the harm done when such content is made or spread \"without the consent of the person depicted\" (our translation). It says the harm is especially serious when the person targeted is a woman or under 18.</p>\n<h2>Penalties: what is reported and what is not</h2>\n<p>The official Congress announcement does not list sentence lengths. Peruvian news reports do. One outlet, citing a Congress communiqué, reports penalties of up to 25 years in prison for extorting a minor with synthetic content, and up to 12 years for impersonating a minor. Another describes a range of proposed penalties, including two to four years for creating false sexual content of a person without consent, even if it is never shared.</p>\n<p>The reports do not agree on which bill or committee report carries each figure, and the final text has not been published. Readers should treat the sentence lengths as proposals that may change.</p>\n<h2>A second bill on children online</h2>\n<p>Separately, on 7 December 2026 the chamber's Consumer Protection Committee approved, by majority, a report meant to strengthen protection of children and adolescents in digital environments by amending consumer law, according to a report carried by Europa Press. Details of the duties it would place on online services were not reported.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>When the full Chamber of Deputies will vote on either report.</li>\n<li>The final wording, including exact sentences, after any changes in the chamber and in Peru's Senate.</li>\n<li>How the new offences would sit alongside an existing 2025 law (Law 32314) that already covers some AI-assisted offences.</li>\n</ul>\n<h2>Why it matters for staying in charge</h2>\n<p>Laws like this aim at the people who misuse AI tools, not at the tools themselves. They sit alongside duties on the makers of AI products. Humasure Directive <a href=\"https://humasure.org/directives/#d4\">D4, Honest identity</a>, asks that AI content and systems do not pass as a real person. <a href=\"https://humasure.org/directives/#d5\">D5, Private by default</a>, protects people's images and voices from use without their consent. <a href=\"https://humasure.org/directives/#d9\">D9, Accountable</a>, asks that someone answers when things go wrong.</p>\n<p>Peru joins a growing number of countries writing AI-made fake content into their criminal law. Clear rules on misuse help people trust the many legitimate uses of the same technology.</p>"
+}

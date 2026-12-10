@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-10-eu-draft-jobs-law-ai-brain-data-human-dismissal",
+  "type": "news",
+  "slug": "eu-draft-jobs-law-ai-brain-data-human-dismissal",
+  "title": "EU draft jobs law would curb AI monitoring and keep firing decisions human",
+  "excerpt": "Leaked drafts of the EU's Quality Jobs Act, due on 15 December, would limit how employers use AI to monitor workers, including brain data, and require a person to make dismissal decisions.",
+  "category": "Regulation",
+  "tags": [
+    "European Union",
+    "Europe",
+    "AI at work",
+    "algorithmic management",
+    "worker privacy",
+    "human oversight"
+  ],
+  "directives": [
+    "D9",
+    "D5",
+    "D8",
+    "D1"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Agence Europe: European Commission to seek to strengthen workers' rights in face of AI, subcontracting abuses and psychosocial risks",
+      "url": "https://agenceurope.eu/en/bulletin/article/14000/18/european-commission-to-seek-to-strengthen-workers-rights-in-face-of-ai-subcontracting-abuses-and-psychosocial-risks"
+    },
+    {
+      "title": "The Next Web: Draft EU law would ban AI brain monitoring at work, with safety carve-outs",
+      "url": "https://thenextweb.com/news/eu-quality-jobs-act-ai-brain-data-workers"
+    },
+    {
+      "title": "CEA Digital Law: Quality Jobs Act: leaked draft and monitoring of workers' concentration",
+      "url": "https://ceadigilaw.org/en/blog/quality-jobs-act-leaked-draft-worker-monitoring/"
+    },
+    {
+      "title": "EUR-Lex: Working conditions in platform work (summary of Directive (EU) 2024/2831)",
+      "url": "https://eur-lex.europa.eu/EN/legal-content/summary/working-conditions-in-platform-work.html"
+    }
+  ],
+  "body_html": "<p>The European Commission, the European Union's executive body, is expected to present a new law on working conditions, the Quality Jobs Act, on 15 December 2026. Drafts reported by Brussels media this week suggest it would set EU-wide limits on how employers use AI to manage and monitor staff.</p>\n<p>The Commission has not published or confirmed the text. What follows is based on leaked or provisional drafts described by several outlets, and the final proposal may differ.</p>\n<h2>Limits on AI monitoring</h2>\n<p>According to a provisional version seen by Agence Europe, a specialist EU news service, member states would have to ensure that employers do not use algorithmic management (software that directs, monitors or evaluates workers) to:</p>\n<ul>\n<li>process workers' brain data;</li>\n<li>predict how an individual will behave or whether they will exercise their rights;</li>\n<li>infer protected characteristics;</li>\n<li>use biometric data to check identity, unless needed for health and safety;</li>\n<li>process data on a worker's emotional or psychological state; or</li>\n<li>process data on private conversations.</li>\n</ul>\n<p>Brain data would come from devices that read brain activity, such as headsets that measure concentration or fatigue. An earlier draft would have let national law allow this for \"specific and duly justified purposes\", such as spotting fatigue in high-risk jobs. That version drew criticism from trade unions, according to reports. The Next Web reports that safety exceptions such as fatigue monitoring may still survive in some form, while productivity monitoring would not. The reports do not settle this point.</p>\n<h2>A person, not a system, makes the big decisions</h2>\n<p>The provisional text would also require that decisions to dismiss someone, not renew a contract, or take disciplinary action are taken \"not by an algorithmic management system but by a human being\", Agence Europe reports. Workers could ask for an explanation and have a decision reviewed by a named person within two weeks.</p>\n<p>These ideas are not new to EU law. The Platform Work Directive, adopted in October 2024 for people who work through apps and online platforms, already bans some of this data processing and requires that decisions to suspend or end a platform worker's account are taken by a human. EU countries had until 2 December 2026 to put that directive into national law. The draft Quality Jobs Act would extend similar protections to all workers.</p>\n<p>The drafts also reportedly cover psychosocial risks at work, a right to disconnect, and responsibility in subcontracting chains.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>Whether the Commission presents the proposal on 15 December as reported, and how far it matches the drafts.</li>\n<li>Whether any exception for safety-related fatigue monitoring remains.</li>\n<li>How it would fit with the EU AI Act, which already treats many workplace AI systems as high-risk.</li>\n<li>A proposal is only a starting point. The European Parliament and EU governments must agree the final law, which usually takes a year or more.</li>\n</ul>\n<h2>Why it matters for people staying in charge</h2>\n<p>AI can make work safer and fairer, for example by spotting fatigue before an accident. The question is who stays in charge. Humasure Directive <a href=\"https://humasure.org/directives/#d9\">D9, Accountable</a>, asks that a person answers for decisions that matter. <a href=\"https://humasure.org/directives/#d5\">D5, Private by default</a>, and <a href=\"https://humasure.org/directives/#d8\">D8, Fair treatment</a>, cover what data is collected and how people are judged. <a href=\"https://humasure.org/directives/#d1\">D1, Always stoppable</a>, reflects the same idea: people can step in and override a system. More on AI in the workplace: <a href=\"https://humasure.org/ai-at-work/\">humasure.org/ai-at-work</a>.</p>"
+}

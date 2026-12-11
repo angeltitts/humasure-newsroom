@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-11-ecb-reviews-bank-plans-against-ai-powered-cyberattacks",
+  "type": "news",
+  "slug": "ecb-reviews-bank-plans-against-ai-powered-cyberattacks",
+  "title": "European Central Bank reviews banks' plans to defend against AI-powered cyberattacks",
+  "excerpt": "The ECB is analysing action plans from the euro area's largest banks on AI-driven cyber threats and expects to share high-level findings in early 2027.",
+  "category": "Regulation",
+  "tags": [
+    "European Union",
+    "euro area",
+    "security",
+    "financial services",
+    "AI-enabled attacks",
+    "cyber resilience"
+  ],
+  "directives": [
+    "D6",
+    "D10",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "European Central Bank Banking Supervision: Letter to banks on AI-enabled cybersecurity threats (7 July 2026)",
+      "url": "https://www.bankingsupervision.europa.eu/press/letterstobanks/shared/pdf/2026/ssm.2026_letter_on_AI_enabled_cybersecurity_threats.en.pdf"
+    },
+    {
+      "title": "European Central Bank Banking Supervision: Bank resilience in the age of AI and emerging risks to cryptography, speech by Frank Elderson (9 December 2026)",
+      "url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html"
+    },
+    {
+      "title": "Crypto Briefing: ECB reviews euro zone banks' plans to withstand AI-powered cyberattacks (7 December 2026)",
+      "url": "https://cryptobriefing.com/ecb-reviews-banks-ai-cyberattack-plans/"
+    },
+    {
+      "title": "Computer Weekly: European Central Bank demands AI security action plan (8 July 2026)",
+      "url": "https://computerweekly.com/news/366645712/European-Central-Bank-demands-AI-security-action-plan"
+    }
+  ],
+  "body_html": "<p>The European Central Bank (ECB), which supervises the largest banks in the euro area, says it is now analysing the plans those banks submitted to defend themselves against cyberattacks made faster and larger by AI. It expects to share high-level findings publicly in the first quarter of 2027.</p>\n<h2>What the ECB asked for</h2>\n<p>On 7 July 2026, the chair of the ECB's Supervisory Board, Claudia Buch, sent a <a href=\"https://www.bankingsupervision.europa.eu/press/letterstobanks/shared/pdf/2026/ssm.2026_letter_on_AI_enabled_cybersecurity_threats.en.pdf\">letter</a> to the chief executives of all \"significant institutions\", the banks the ECB supervises directly. It warned that AI models can find software weaknesses and generate \"functioning exploits at unprecedented speed\", shortening the time between a flaw being discovered and attacked.</p>\n<p>The letter asked each bank to:</p>\n<ul>\n<li>assess the impact of this changing threat without delay;</li>\n<li>fix open supervisory findings and known security weaknesses;</li>\n<li>speed up finding and patching vulnerabilities, starting with internet-facing systems and third-party and open-source software;</li>\n<li>check that oversight of outside suppliers is fit for purpose;</li>\n<li>replace or update old and unsupported technology, and improve recovery and crisis plans;</li>\n<li>submit a full action plan, with resources, roles and timelines, by 31 October 2026.</li>\n</ul>\n<p>The letter uses the language of expectations (\"should\", \"expects\") rather than new legal rules. It points to the EU's existing Digital Operational Resilience Act (DORA), which already sets digital security duties for financial firms.</p>\n<h2>Where things stand</h2>\n<p>In a <a href=\"https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html\">speech</a> on 9 December 2026, Frank Elderson, a member of the ECB's Executive Board and Vice-Chair of its Supervisory Board, confirmed the plans had been submitted and said: \"We are now analysing the plans.\" He said a second workshop with all supervised banks is planned for early 2027, followed by public communication of high-level observations in the first quarter of 2027. He also said that around 40% of major incidents reported by these banks under DORA start with third-party providers. Crypto Briefing reported on 7 December that the review of submissions was under way.</p>\n<p>The ECB has also said it will address risks to today's encryption methods, including from future quantum computers, in a separate letter. Its timing has not been announced.</p>\n<h2>What is still unknown</h2>\n<p>The ECB has not published how many plans met its expectations, what weaknesses it found, or whether it will take supervisory action against any bank. None of the individual plans are public.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Banks run systems that millions of people rely on every day. The ECB's approach, asking firms to show concrete plans and then checking them, reflects Humasure Directive <a href=\"https://humasure.org/directives/#d6\">D6</a>, Secure and supported: systems should be kept patched and defended, including against new kinds of attack. Replacing unsupported technology is part of <a href=\"https://humasure.org/directives/#d10\">D10</a>, Safe for its whole life, and requiring named roles and timelines supports <a href=\"https://humasure.org/directives/#d9\">D9</a>, Accountable.</p>\n<p>A hacked system is one nobody is in charge of. Our <a href=\"https://humasure.org/security/\">security page</a> explains why Humasure treats security as part of keeping humans in charge.</p>"
+}

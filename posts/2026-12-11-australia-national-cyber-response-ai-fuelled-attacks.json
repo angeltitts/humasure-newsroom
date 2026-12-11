@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-11-australia-national-cyber-response-ai-fuelled-attacks",
+  "type": "news",
+  "slug": "australia-national-cyber-response-ai-fuelled-attacks",
+  "title": "Australia convenes national cyber response, saying AI is adding to a wave of attacks",
+  "excerpt": "Australia's government and financial regulators are responding to a run of cyber incidents at businesses and public bodies, saying AI is contributing to the rise in attacks.",
+  "category": "News",
+  "tags": [
+    "Australia",
+    "Asia-Pacific",
+    "security",
+    "cyberattacks",
+    "AI-enabled attacks",
+    "data breaches",
+    "incident"
+  ],
+  "directives": [
+    "D6",
+    "D5",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "ABC News: Anthony Albanese to meet with AI top bosses on G20 sidelines over cyber attacks (11 December 2026)",
+      "url": "https://www.abc.net.au/news/2026-12-11/albanese-to-meet-with-ai-top-bosses/107490202"
+    },
+    {
+      "title": "The Irish Times (Reuters): Albanese says cyberattacks are attempted in Australia every six minutes (11 December 2026)",
+      "url": "https://www.irishtimes.com/world/australia/2026/12/11/albanese-says-cyberattacks-are-attempted-in-australia-every-six-minutes/"
+    },
+    {
+      "title": "The Star (Reuters): Australia calls for global response to wave of AI-fuelled hacks (10 December 2026)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/10/australia-calls-for-global-response-to-wave-of-ai-fuelled-hacks"
+    },
+    {
+      "title": "NZCity: Banks, super funds and insurers called to emergency briefing on cyber attacks (10 December 2026)",
+      "url": "https://home.nzcity.co.nz/news/article.aspx?id=459663&fm=psp%2Ctsf"
+    }
+  ],
+  "body_html": "<p>Australia's government has convened a national response to a wave of cyberattacks on businesses and public bodies, and says advances in AI are contributing to the rise. Prime Minister Anthony Albanese said on 11 December 2026 that cyberattacks are being attempted in Australia every six minutes on average, and that he will raise the issue with leaders of AI companies at the G20 summit in the United States next week.</p>\n<h2>What happened</h2>\n<p>Over recent days several Australian organisations have reported cyber incidents. According to Reuters and the ABC, the national broadcaster, these include the supermarket chain Woolworths, which was unable to fulfil some online orders for several days; Australia Post, the state-owned postal service, where about five million records were reported accessed; Bunnings, owned by Wesfarmers; and the Attorney-General's Department, which said a register of family dispute resolution practitioners was involved in a contained incident. National Australia Bank said a denial-of-service attack caused an outage but that customer data and money were not affected.</p>\n<p>On 10 December, the financial regulators APRA (the Australian Prudential Regulation Authority) and ASIC (the Australian Securities and Investments Commission) called banks, superannuation (pension) funds and insurers to an urgent briefing, attended by the Australian Signals Directorate (ASD), the national cyber intelligence agency. An APRA spokesperson said: \"Post-quantum cryptography and frontier AI are key supervisory priorities for APRA.\"</p>\n<p>On 11 December, the ABC reported that the government had convened its National Coordination Mechanism, which brings in state and territory governments, and that a further set of privacy laws would be introduced in the new year to reduce how much data companies collect about Australians. Albanese said in an earlier interview, reported by Reuters: \"We need to make sure that humans remain in control in the interests of humanity.\"</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>Whether AI tools were used in any specific attack. Officials say AI is contributing to the rise in attacks generally, but the reports we read do not confirm AI use in a particular incident.</li>\n<li>Who is responsible, and whether the incidents are linked. Officials have not named anyone.</li>\n<li>The full scale of data accessed, and the details of the promised privacy laws.</li>\n</ul>\n<h2>Which Directives cover the risk</h2>\n<p>Humasure Directive <a href=\"https://humasure.org/directives/#d6\">D6</a>, Secure and supported, asks that products and services are defended and patched against current threats, including those made faster by AI. <a href=\"https://humasure.org/directives/#d5\">D5</a>, Private by default, asks that systems collect only the data they need, which limits the harm when a breach happens. <a href=\"https://humasure.org/directives/#d9\">D9</a>, Accountable, asks that organisations tell people promptly and clearly when something goes wrong.</p>\n<p>Incidents like these are why independent security standards exist. They are not a reason to fear AI itself: the same tools are also being used to find and fix weaknesses faster.</p>\n<h2>Questions you can ask</h2>\n<ul>\n<li>What data do you hold about me, and how long do you keep it?</li>\n<li>How will you tell me if my information is involved in a breach, and how quickly?</li>\n<li>How do you keep your systems and the AI tools you use updated against new attacks?</li>\n</ul>\n<p>See our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> and our <a href=\"https://humasure.org/security/\">security page</a> for more.</p>"
+}

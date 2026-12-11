@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-11-morocco-plans-ai-law-with-banned-and-closely-watched-uses",
+ "type": "news",
+ "slug": "morocco-plans-ai-law-with-banned-and-closely-watched-uses",
+ "title": "Morocco plans an AI law with banned, closely watched and encouraged uses",
+ "excerpt": "Morocco's AI minister told parliament on 7 December 2026 that a bill on AI and personal data will come in 2027. Courts have already limited judges to using AI for preparatory work.",
+ "category": "Regulation",
+ "tags": [
+  "Morocco",
+  "Africa",
+  "Middle East and North Africa",
+  "AI law",
+  "human oversight",
+  "courts"
+ ],
+ "directives": [
+  "D9",
+  "D1",
+  "D5",
+  "D8"
+ ],
+ "names_companies": true,
+ "incident": false,
+ "sources": [
+  {
+   "title": "Le360: Govt sets five priorities to digitize administration and integrate AI",
+   "url": "https://en.le360.ma/economy/govt-sets-five-priorities-to-digitize-administration-and-integrate-ai_4HAYVLNAGNGCPNGOKI4HPCFBDA/"
+  },
+  {
+   "title": "CEA Digital Law: Morocco announces an artificial intelligence bill for 2027",
+   "url": "https://ceadigilaw.org/en/blog/morocco-announces-an-artificial-intelligence-bill-for-2027/"
+  },
+  {
+   "title": "iAfrica: Morocco's judiciary issues AI rules: assistive tool only, never a substitute for judges",
+   "url": "https://iafrica.com/moroccos-judiciary-issues-ai-rules-assistive-tool-only-never-a-substitute-for-judges/"
+  },
+  {
+   "title": "CEA Digital Law: Morocco: the CSPJ sets limits on judges' use of AI",
+   "url": "https://ceadigilaw.org/en/blog/morocco-the-cspj-sets-limits-on-judges-use-of-ai/"
+  }
+ ],
+ "body_html": "<p>Morocco's government intends to bring forward a law on artificial intelligence and personal data protection in 2027. Ahmed Rahhou, the Minister for Artificial Intelligence, Digital Transition and Administrative Reform, set out the plan in the House of Representatives, the lower house of parliament, during oral questions on Monday 7 December 2026, according to the Moroccan news site Le360 and the legal analysis blog CEA Digital Law.</p>\n<p>No bill text has been published. What follows is the government's description of its intentions, which may change before a draft reaches parliament.</p>\n<h2>Three groups of AI uses</h2>\n<p>According to both reports, the planned law would sort AI applications into three groups:</p>\n<ul>\n<li><strong>Prohibited uses</strong>, which would be banned outright. Which uses would fall into this group has not been stated.</li>\n<li><strong>Uses under stricter oversight</strong>, with health care, education and justice named as examples.</li>\n<li><strong>Uses to be encouraged.</strong></li>\n</ul>\n<p>Le360 reported that the framework \"will distinguish between AI applications that should be prohibited, those requiring stricter oversight\" and those to be encouraged, and that it would clarify each party's responsibilities. CEA Digital Law said the government is looking at the EU AI Act and at approaches in the UK, Japan, Singapore and South Korea.</p>\n<p>For civil servants, the minister said the government would provide guidelines, manuals and secure tools. He also described plans for a sovereign AI platform for public bodies, run on national infrastructure, that would mask or anonymise sensitive data before it is processed, and an open-source language model that includes Amazigh, one of Morocco's official languages. No timetable or budget was given for these projects.</p>\n<h2>Courts have already drawn a line</h2>\n<p>Morocco's judiciary has moved first. The Supreme Council of the Judicial Power, the body that oversees judges, issued a circular on 30 November 2026 limiting how judges may use AI, iAfrica and CEA Digital Law reported. Under it:</p>\n<ul>\n<li>AI may be used only for preparatory, technical and research tasks, such as searching laws and case law or summarising and translating documents.</li>\n<li>Judges should not rely on AI as a basis for any judicial decision; the decision remains the judge's own.</li>\n<li>Every law, reference and precedent an AI tool produces must be checked against official sources, because these tools can invent material, including cases that do not exist.</li>\n<li>Protected case documents and the personal details of the parties must not be entered into platforms that lack adequate security and confidentiality safeguards.</li>\n</ul>\n<p>The council is also working with the public prosecution service and the Ministry of Justice on a secure national judicial information system that includes AI. No launch date has been reported.</p>\n<h2>What is still unknown</h2>\n<p>It is not known which uses would be banned, what oversight the higher-risk group would face, who would enforce the law, what penalties it would carry or when a draft will be published. The circular's full text was not available to Humasure, so the summary above relies on two independent reports of it.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>A risk-based law, with the strictest rules for health, education and justice, reflects <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>: someone must answer for how AI is used where the stakes are highest. The courts' rule that AI can assist but never decide is a clear example of a human keeping the final say, in the spirit of <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>. Keeping case files and personal data out of insecure tools reflects <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>, and checking AI output before it affects anyone's rights supports <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>.</p>"
+}

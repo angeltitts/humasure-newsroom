@@ -1,0 +1,10 @@
+Microsoft: fake check pages trick people into running an AI agent that takes cookies
+
+Microsoft says a campaign aimed at people looking up cryptocurrency prices installs a fake browser extension and runs the OpenCode AI coding agent with attacker instructions to collect browser data.
+
+Why it matters: D6 Secure and supported, D2 Bounded autonomy, D1 Always stoppable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Microsoft Security Blog; The Hacker News.
+
+#HumanInCharge #AISafety #RobotSafety

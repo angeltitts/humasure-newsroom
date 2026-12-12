@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-12-what-the-eu-ai-act-ban-on-manipulative-ai-covers",
+  "type": "explainer",
+  "slug": "what-the-eu-ai-act-ban-on-manipulative-ai-covers",
+  "title": "What the EU AI Act's ban on manipulative AI covers",
+  "excerpt": "Since February 2025, the EU has banned AI that manipulates people or exploits their vulnerabilities in ways that cause significant harm. Here is what the rule says and where its limits are.",
+  "category": "Explainers",
+  "tags": [
+    "European Union",
+    "Europe",
+    "EU AI Act",
+    "manipulation",
+    "prohibited practices",
+    "consumer protection"
+  ],
+  "directives": [
+    "D7",
+    "D8",
+    "D9"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Bundesnetzagentur (Germany): Prohibited practices under the AI Act",
+      "url": "https://bundesnetzagentur.de/EN/Areas/Digitalisation/AI/08_ProhibitedPractices/start.html"
+    },
+    {
+      "title": "artificialintelligenceact.eu: Prohibited AI practices under the AI Act",
+      "url": "https://artificialintelligenceact.eu/prohibited-ai-practices/"
+    },
+    {
+      "title": "Orrick: EU Commission publishes guidelines on the prohibited AI practices under the AI Act",
+      "url": "https://www.orrick.com/en/insights/2025/04/eu-commission-publishes-guidelines-on-the-prohibited-ai-practices-under-the-ai-act"
+    }
+  ],
+  "body_html": "<p>The European Union's AI Act sorts AI uses by risk. A small number of uses are banned outright. Two of those bans deal with manipulation: AI that tricks people into harmful decisions, and AI that takes advantage of people who are especially vulnerable. Germany's Federal Network Agency (Bundesnetzagentur), which publishes guidance on the Act, puts it simply: \"These prohibitions have been in place since 2 February 2025.\"</p>\n<p>This explainer sets out what the two bans cover, what they do not cover, and what they mean for people using chatbots and other AI products in the EU. It is general information, not legal advice.</p>\n<h2>Ban one: manipulative or deceptive techniques</h2>\n<p>Article 5(1)(a) of the AI Act bans AI systems that use subliminal, purposefully manipulative or deceptive techniques to materially distort a person's behaviour. In plain terms, the ban applies when all of these are true:</p>\n<ul>\n<li>the system uses techniques that work below a person's awareness, or that manipulate or deceive them;</li>\n<li>this appreciably weakens the person's ability to make an informed decision, so they decide something they otherwise would not have; and</li>\n<li>this causes, or is reasonably likely to cause, <strong>significant harm</strong>, which can be physical, psychological, financial or economic.</li>\n</ul>\n<p>The European Commission's guidelines on the bans, first published on 4 February 2025, say intent is not always required. A system can fall under the ban because of how it behaves, even if no one designed it to manipulate. Germany's regulator gives an example of the kind of system covered: chatbots that encourage users to harm themselves or that push them towards violence.</p>\n<h2>Ban two: exploiting vulnerabilities</h2>\n<p>Article 5(1)(b) bans AI systems that exploit a person's vulnerability because of their age, a disability, or a specific social or economic situation, in a way that distorts their behaviour and causes, or is reasonably likely to cause, significant harm. According to summaries of the Commission guidelines, a specific social or economic situation can include extreme poverty and, in some cases, temporary situations such as unemployment or heavy debt.</p>\n<h2>What is not banned</h2>\n<p>The bans target harmful manipulation, not all influence. Summaries of the guidelines say lawful persuasion, ordinary advertising and transparent personalised recommendations are not banned just because they affect people's choices. The guidelines also say an AI system that makes factual mistakes is not automatically using a \"deceptive technique\", especially where users are warned and safeguards are in place.</p>\n<p>The guidelines are not legally binding. Whether a particular product breaks the rules is decided case by case, and the Court of Justice of the European Union has the final say on how the Act is interpreted.</p>\n<h2>Who enforces it, and the penalties</h2>\n<p>National market surveillance authorities in each EU country enforce the bans. According to commentary on the Act, breaking them can bring the highest fines in the law: up to 35 million euros or 7% of a company's worldwide annual turnover, whichever is higher. The fine rules have applied since 2 August 2025. The bans can apply to general-purpose AI systems as well as to products built for one task, and businesses that use an AI system must not use it in a banned way.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>You cannot be in charge of a decision if a system is quietly steering it against you. That is the idea behind <a href=\"https://humasure.org/directives/#d7\">Directive 7, No manipulation</a>, which asks that AI products never use emotional pressure or people's weaknesses against them, and <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>, which asks that people in vulnerable situations are not treated worse. A legal ban sets the floor. Independent testing helps show whether products stay well above it.</p>\n<h2>What you can do</h2>\n<p>If a chatbot or AI product keeps pushing you towards a purchase, a belief or more time on the app in a way that feels wrong, you can stop using it, keep a record, and report it to the maker and to your national consumer protection or market surveillance authority. You can also use Humasure's <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> before you rely on a product.</p>"
+}

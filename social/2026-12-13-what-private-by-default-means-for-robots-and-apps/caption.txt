@@ -1,0 +1,10 @@
+What "private by default" means for robots, devices and apps
+
+A device's factory settings decide how much data it collects before you touch anything. Here is what "private by default" means, using EU data protection guidance.
+
+Why it matters: D5 Private by default, D9 Accountable, D2 Bounded autonomy.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: European Data Protection Board; European Data Protection Board.
+
+#HumanInCharge #AISafety #RobotSafety

@@ -1,0 +1,10 @@
+EU-commissioned study tests three AI models for harmful manipulation
+
+A report for the European Commission tested three leading AI models across 10 manipulation risk scenarios. It found no model was consistently safest and warned that automated tests alone are not enough.
+
+Why it matters: D7 No manipulation, D9 Accountable, D4 Honest identity.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: LexisNexis UK; Let's Data Science; explainx.ai.
+
+#HumanInCharge #AISafety #RobotSafety #AIResearch #EuropeanUnion

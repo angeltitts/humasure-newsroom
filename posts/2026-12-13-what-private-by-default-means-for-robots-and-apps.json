@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-13-what-private-by-default-means-for-robots-and-apps",
+ "type": "guide",
+ "slug": "what-private-by-default-means-for-robots-and-apps",
+ "title": "What \"private by default\" means for robots, devices and apps",
+ "excerpt": "A device's factory settings decide how much data it collects before you touch anything. Here is what \"private by default\" means, using EU data protection guidance.",
+ "category": "Explainers",
+ "tags": [
+  "global",
+  "European Union",
+  "privacy",
+  "data protection",
+  "default settings",
+  "smart devices",
+  "robots"
+ ],
+ "directives": [
+  "D5",
+  "D9",
+  "D2"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "European Data Protection Board: Data protection by design and by default, guidelines at a glance (February 2026)",
+   "url": "https://www.edpb.europa.eu/system/files/2026-11/edpb-guidelines-at-a-glance-gdpr-data-protection-design-default_en.pdf"
+  },
+  {
+   "title": "European Data Protection Board: Guidelines 4/2019 on Article 25, Data Protection by Design and by Default (consultation version, 2019)",
+   "url": "https://edpb.europa.eu/sites/default/files/consultation/edpb_guidelines_201904_dataprotection_by_design_and_by_default.pdf"
+  }
+ ],
+ "body_html": "<p>When you unbox a home robot, a smart speaker or a new app, it already has settings: what it records, how long it keeps it and who can see it. Most people never change them. That is why the starting point matters so much, and why \"private by default\" is one of the 10 Humasure Directives (<a href=\"https://humasure.org/directives/#d5\">D5</a>).</p>\n<p>This guide explains the idea using guidance from the European Data Protection Board (EDPB), the body that brings together the EU's national data protection regulators. The principle comes from Article 25 of the EU's General Data Protection Regulation (GDPR), but it is a useful test wherever you live. This is general information, not legal advice.</p>\n<h2>The basic idea</h2>\n<p>\"By default\" means the settings a product or service has before you change anything, sometimes called factory presets. The EDPB's summary puts it simply: default settings should be \"the most privacy-friendly possible\". If you want the product to collect or share more, you should be the one who chooses that. In the EDPB's words, \"Users should have to intervene to increase the scope of data processing.\"</p>\n<p>The opposite approach, where everything is switched on and you have to find the controls to turn things off, puts the work on the person least able to judge the risks.</p>\n<h2>Four things defaults should limit</h2>\n<p>The EDPB groups data protection by default into four dimensions:</p>\n<ol>\n<li><strong>How much data is collected.</strong> Only what is needed for the purpose, at the level of detail needed. A robot vacuum needs a map to clean; it does not obviously need a camera feed stored in the cloud.</li>\n<li><strong>How far the data is used.</strong> Data collected for one job should not quietly be reused for another. The EDPB gives the example of location data collected to find the nearest shop, which should not be used for personalised advertising unless the person opts in.</li>\n<li><strong>How long it is kept.</strong> Data should be deleted or made anonymous once it is no longer needed.</li>\n<li><strong>Who can see it.</strong> Access should be limited to those who need it. Data should never be made available to an unlimited audience, such as through search engines, without the person's own action.</li>\n</ol>\n<h2>Why this matters more for robots and AI</h2>\n<p>A device with cameras, microphones and sensors can collect a great deal about a home and the people in it, including visitors and children who never agreed to anything. AI features can make that data more revealing, because they can recognise faces, voices and routines. Good defaults limit the harm if something goes wrong later, such as a data breach or a sale of the company, because data that was never collected cannot be lost.</p>\n<p>Defaults also matter for AI agents that act on your behalf. An agent that can read every email or file by default holds far more than one that asks for access task by task. This is close to the idea of bounded autonomy (<a href=\"https://humasure.org/directives/#d2\">D2</a>): limits should be set before anything happens, not after.</p>\n<h2>Who is responsible</h2>\n<p>Under the GDPR the legal duty sits with the organisation that decides how personal data is used, known as the controller. The EDPB says it applies to every organisation, whatever its size. Makers of products are not always directly covered, but the EDPB tells organisations buying software and hardware to ask the maker to show how the product supports these principles. That puts pressure on makers to design privacy in from the start, which is what accountability (<a href=\"https://humasure.org/directives/#d9\">D9</a>) asks.</p>\n<h2>How to check a product</h2>\n<ul>\n<li>At set-up, look at what is switched on before you change anything. Are optional features such as cloud video storage, voice recording history or data sharing for \"product improvement\" already on?</li>\n<li>Check how long recordings and maps are kept, and whether you can delete them.</li>\n<li>Check who else can see your data, including other household accounts and any advertising firms the company shares data with.</li>\n<li>Ask whether the product still works if you refuse the optional extras.</li>\n</ul>\n<p>For step-by-step help, see our guide to <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a>. A product that starts private and lets you choose to share more keeps you in charge from the first day.</p>"
+}

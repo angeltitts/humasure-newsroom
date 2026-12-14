@@ -1,0 +1,10 @@
+UK safety institute drafts practices to detect and stop harmful AI activity
+
+The UK AI Security Institute has published three draft technical practices for frontier AI developers, covering monitoring, transparency about automated AI research and risk sign-off.
+
+Why it matters: D1 Always stoppable, D9 Accountable, D2 Bounded autonomy.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: AI Security Institute; ITPro; Crypto Briefing.
+
+#HumanInCharge #AISafety #RobotSafety #AIRegulation #UnitedKingdom

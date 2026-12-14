@@ -1,0 +1,10 @@
+France's AI safety institute shares first tests of AI cyber and agent risks
+
+France's national AI evaluation institute presented its first assessments on 7 December 2026, finding that AI helps attackers more than defenders but does not make the impossible possible.
+
+Why it matters: D6 Secure and supported, D2 Bounded autonomy, D1 Always stoppable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: ANSSI (cyber.gouv.fr); Banque des Territoires (Localtis); CASRAI.
+
+#HumanInCharge #AISafety #RobotSafety #AIResearch #France

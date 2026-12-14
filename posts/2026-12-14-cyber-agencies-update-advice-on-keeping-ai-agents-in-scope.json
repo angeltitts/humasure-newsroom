@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-14-cyber-agencies-update-advice-on-keeping-ai-agents-in-scope",
+ "type": "news",
+ "slug": "cyber-agencies-update-advice-on-keeping-ai-agents-in-scope",
+ "title": "Six cyber agencies update their advice on using AI agents, adding containment",
+ "excerpt": "Agencies from Australia, Canada, New Zealand, the UK and the US have updated their April 2026 guidance on agentic AI, adding managed AI services and a case study on keeping agents within scope.",
+ "category": "News",
+ "tags": [
+  "global",
+  "Australia",
+  "New Zealand",
+  "Canada",
+  "United Kingdom",
+  "United States",
+  "security",
+  "AI agents",
+  "containment",
+  "guidance"
+ ],
+ "directives": [
+  "D1",
+  "D2",
+  "D6",
+  "D9"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "NCSC New Zealand: Careful adoption of agentic AI services (updated guidance, December 2026)",
+   "url": "https://www.ncsc.govt.nz/protect-your-organisation/careful-adoption-of-agentic-ai-services-2/"
+  },
+  {
+   "title": "NCSC New Zealand: Careful adoption of agentic AI services (PDF)",
+   "url": "https://www.ncsc.govt.nz/assets/guidance/Documents/Careful-adoption-of-agentic-AI-services.pdf"
+  },
+  {
+   "title": "US National Security Agency: NSA joins the ASD's ACSC and others to release guidance on agentic artificial intelligence systems",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4475134/nsa-joins-the-asds-acsc-and-others-to-release-guidance-on-agentic-artificial-in/"
+  }
+ ],
+ "body_html": "<p>Six national cybersecurity agencies from five countries have published an updated version of their joint guidance on using AI agents safely. AI agents are AI systems that can plan and take actions, such as calling software tools, reading files or sending messages, rather than only answering questions.</p>\n<p>The guidance, called <em>Careful adoption of agentic AI services</em>, was first released on 30 April 2026, according to the NSA. New Zealand's National Cyber Security Centre (NCSC-NZ) published the updated version on 14 December 2026. The agency says the update incorporates \"revised insights and security lessons learned since its original release\".</p>\n<h2>Who wrote it</h2>\n<p>The co-authors are the Australian Signals Directorate's Australian Cyber Security Centre, which leads the work; the US Cybersecurity and Infrastructure Security Agency (CISA) and National Security Agency (NSA); the Canadian Centre for Cyber Security; NCSC-NZ; and the UK's National Cyber Security Centre. These are the government bodies that advise organisations in each country on defending their computer systems.</p>\n<p>The guidance is advice, not law. When the first version came out, the NSA said organisations \"are encouraged to review this guidance and adopt the outlined cybersecurity mitigations\".</p>\n<h2>What is new</h2>\n<p>According to NCSC-NZ, the update widens the scope in three ways:</p>\n<ul>\n<li>It now covers <strong>managed AI service providers</strong>, meaning organisations that use agents run by an outside provider rather than building their own.</li>\n<li>It covers the <strong>harness</strong>: the orchestration software around an AI model that decides which tools an agent may use and passes its requests on.</li>\n<li>It adds a case study, \"Keeping agents within scope\", on containment: stopping an agent from acting beyond the task and access it was given. A closing section looks at emerging and future threats.</li>\n</ul>\n<h2>What the agencies recommend</h2>\n<p>The guidance document stresses strict least privilege. It tells organisations to give an agent only the access it needs, and never broad or unrestricted access, especially to sensitive data or critical systems. It also advises treating the results an agent gets back from tools, and the agent's own memory, as untrusted input that could carry hidden instructions.</p>\n<p>Other practical steps in the document include short-lived credentials handed out for a specific task, and records of every tool call, approval and refused action, so people can see what an agent did. The original release also called for deploying agents step by step, clear accountability, close monitoring and human oversight.</p>\n<p>The guidance is aimed mainly at developers, vendors and operators of agentic AI, and at government agencies, critical infrastructure operators and large organisations. It is not written for individual consumers, but its principles apply to any agent that acts on someone's behalf.</p>\n<h2>What is still unclear</h2>\n<p>The agencies do not set out how organisations should prove they follow the advice, and the first version noted that ways of evaluating agent security are still developing. No country has made the guidance mandatory.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Containment is the practical form of two Humasure Directives. <a href=\"https://humasure.org/directives/#d2\">Bounded autonomy (D2)</a> means an agent acts only within limits a person has set. <a href=\"https://humasure.org/directives/#d1\">Always stoppable (D1)</a> means someone can halt it, for example by withdrawing its access. Logs of what an agent did support <a href=\"https://humasure.org/directives/#d9\">accountability (D9)</a>, and treating outside content with suspicion is part of being <a href=\"https://humasure.org/directives/#d6\">secure and supported (D6)</a>.</p>\n<p>When agencies from five countries agree on the same baseline, buyers and makers get a shared reference point. Anyone choosing an AI agent can ask the maker what it can access, how it is stopped and what records it keeps. Our <a href=\"https://humasure.org/security/\">security page</a> and <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> can help.</p>"
+}

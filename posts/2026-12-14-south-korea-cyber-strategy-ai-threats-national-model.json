@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-14-south-korea-cyber-strategy-ai-threats-national-model",
+ "type": "news",
+ "slug": "south-korea-cyber-strategy-ai-threats-national-model",
+ "title": "South Korea's new cyber strategy targets AI-driven threats and AI system security",
+ "excerpt": "South Korea's National Cybersecurity Strategy, released 10 December 2026, plans a national cybersecurity AI model and security requirements across the life cycle of AI systems.",
+ "category": "Regulation",
+ "tags": [
+  "South Korea",
+  "Asia-Pacific",
+  "security",
+  "cyberattacks",
+  "AI-enabled attacks",
+  "critical infrastructure",
+  "national strategy"
+ ],
+ "directives": [
+  "D6",
+  "D10",
+  "D9"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "Korea JoongAng Daily: Korea unveils AI cybersecurity strategy",
+   "url": "https://www.koreajoongangdaily.com/korea/korea-unveils-ai-cybersecurity-strategy/13016174"
+  },
+  {
+   "title": "Seoulz: South Korea releases national cybersecurity strategy",
+   "url": "https://www.seoulz.com/news/south-korea-releases-national-cybersecurity-strategy-military-cyber-ai"
+  },
+  {
+   "title": "The Cryptonomist: South Korea cybersecurity strategy",
+   "url": "https://en.cryptonomist.ch/2026/12/10/south-korea-cybersecurity-strategy/"
+  }
+ ],
+ "body_html": "<p>South Korea released a new National Cybersecurity Strategy on 10 December 2026. It responds to what the government describes as growing cyber threats driven by advances in AI, according to <a href=\"https://www.koreajoongangdaily.com/korea/korea-unveils-ai-cybersecurity-strategy/13016174\">a report in a leading Korean newspaper</a>.</p>\n<p>The presidential National Security Office, which coordinates national security policy, leads the strategy and will act as the \"control tower\" for carrying it out. Reports say it was drafted with the Ministry of Science and ICT, the Ministry of Foreign Affairs and the Ministry of National Defense. Two reports also name the National Intelligence Service as a co-author.</p>\n<h2>The AI parts of the plan</h2>\n<ul>\n<li><strong>A national cybersecurity AI model.</strong> The government plans a national-level AI model for cyber defence.</li>\n<li><strong>Automated detection and response.</strong> An AI-based system is meant to detect, analyse and respond to threats. <a href=\"https://www.seoulz.com/news/south-korea-releases-national-cybersecurity-strategy-military-cyber-ai\">One report</a> says the aim is to detect, identify, track and block threats before intrusions happen.</li>\n<li><strong>Securing AI systems themselves.</strong> One report says the strategy covers security across the full life cycle of AI systems, and <a href=\"https://en.cryptonomist.ch/2026/12/10/south-korea-cybersecurity-strategy/\">another</a> says that security requirements will apply to how AI systems are developed and run. Neither report mentions AI agents or robots specifically.</li>\n</ul>\n<h2>Other priorities</h2>\n<p>The strategy has four goals, according to one report: comprehensive security and early response to threats; protecting critical infrastructure and keeping it running; strengthening the cybersecurity industry and workforce; and international cooperation. Support is planned for regions, small businesses, start-ups and the defence industry.</p>\n<p>One outlet also reports that baseline security rules and monitoring will extend to energy, telecoms, finance, transport, healthcare and data centres. It says the target date for moving the encryption that protects state secrets and critical infrastructure to quantum-resistant methods has been brought forward from 2035 to 2031. It adds that authorities plan to name those behind attacks in security advisories and apply sanctions where necessary. These points come from a single outlet, which says its article was prepared with AI assistance and reviewed by an editor, and Humasure has not confirmed them in the government's own text.</p>\n<h2>What is still unknown</h2>\n<p>The strategy sets direction rather than detailed rules. Reports say a master plan, implementation plans and possible legislation will follow, but no dates were given. It is not yet clear what the security requirements for AI systems will contain, who will check them, or whether they will reach consumer products such as connected devices and home robots.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>As attackers use AI, the security of AI systems becomes part of public safety. Requirements that run through an AI system's whole life, from design to retirement, match <a href=\"https://humasure.org/directives/#d6\">Secure and supported (D6)</a> and <a href=\"https://humasure.org/directives/#d10\">Safe for its whole life (D10)</a>. A system that has been taken over by an attacker is one nobody is in charge of.</p>\n<p>A national strategy cannot secure every product, so it is still worth asking any maker how long a device or AI service will get security updates and how you will be told about a problem. Our <a href=\"https://humasure.org/security/\">security page</a> and <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> explain what to look for.</p>"
+}

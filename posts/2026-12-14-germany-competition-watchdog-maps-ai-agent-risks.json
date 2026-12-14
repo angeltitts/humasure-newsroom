@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-14-germany-competition-watchdog-maps-ai-agent-risks",
+ "type": "news",
+ "slug": "germany-competition-watchdog-maps-ai-agent-risks",
+ "title": "Germany's competition watchdog maps how AI agents could steer and lock in users",
+ "excerpt": "Germany's Federal Cartel Office published a working paper on 8 December 2026 on AI agents and competition, including steering, lock-in through personal context and agents that coordinate prices.",
+ "category": "Regulation",
+ "tags": [
+  "Germany",
+  "European Union",
+  "AI agents",
+  "competition",
+  "consumer protection",
+  "lock-in",
+  "dark patterns"
+ ],
+ "directives": [
+  "D2",
+  "D7",
+  "D9",
+  "D4"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "PPC Land: Bundeskartellamt warns AI shopping agents may shop for their owners",
+   "url": "https://ppc.land/bundeskartellamt-warns-ai-shopping-agents-may-shop-for-their-owners/"
+  },
+  {
+   "title": "MTR Legal: Bundeskartellamt investigates competition risks of agentic AI",
+   "url": "https://www.mtrlegal.com/magazin/en/bundeskartellamt-investigates-competition-risks-agentic-ai/"
+  },
+  {
+   "title": "anwalt.de: KI-Agenten: Neue Risiken für den Wettbewerb",
+   "url": "https://www.anwalt.de/rechtstipps/ki-agenten-neue-risiken-fuer-den-wettbewerb-293385.html"
+  },
+  {
+   "title": "Ctrl+AI+Reg: Four ways AI agents are locking you in (14 December 2026)",
+   "url": "https://techieray.substack.com/p/four-ways-ai-agents-are-locking-you"
+  },
+  {
+   "title": "Digital Policy Alert: Federal Cartel Office released working paper on agentic AI and competition",
+   "url": "https://digitalpolicyalert.org/event/46685-federal-cartel-office-released-working-paper-on-agentic-ai-and-competition-identifying-risks-of-self-preferencing-demand-steering-and-agentic-collusion-in-digital-markets"
+  }
+ ],
+ "body_html": "<p>Germany's Federal Cartel Office (Bundeskartellamt), the national authority that enforces competition law, published a working paper on 8 December 2026 on how AI agents could change competition in digital markets. AI agents are AI systems that can act for a person, for example by searching, comparing and buying products.</p>\n<p>The paper is titled <em>Agentic AI and competition: New risks for digital markets?</em> It is exploratory. It does not accuse any company of breaking the law, does not propose new rules and, according to <a href=\"https://ppc.land/bundeskartellamt-warns-ai-shopping-agents-may-shop-for-their-owners/\">one detailed summary</a>, does not prejudge the assessment of individual cases. The German text is the authoritative version.</p>\n<h2>What the paper looks at</h2>\n<p>Reports on the paper describe two groups of risks: those linked to the companies that provide agents, and those that arise from how agents behave once in use. Among them:</p>\n<ul>\n<li><strong>Steering choices.</strong> An agent that shows a person only one or a few options may influence decisions even more than a search results page. A company that runs a marketplace could, the paper notes, deploy its own shopping agent to steer demand towards its own goods.</li>\n<li><strong>Lock-in through personal context.</strong> An agent that has learned a person's preferences and history may be hard to leave if that context cannot easily be moved to a rival agent.</li>\n<li><strong>Access and interoperability.</strong> Agents need access to platforms and interfaces. Restricting that access, or granting it unequally, could shut out competitors.</li>\n<li><strong>Dark patterns and limited transparency.</strong> Users may only partly understand why an agent picked a particular option.</li>\n<li><strong>Agentic collusion.</strong> Agents setting or negotiating prices could end up coordinating. The paper says an exchange of information that breaks competition law does not become lawful because AI agents carry it out.</li>\n</ul>\n<h2>What happens next</h2>\n<p>The paper does not announce an investigation. It asks whether existing legal tools are effective enough for agentic AI. These include German abuse-of-dominance rules, among them Section 19a of the Competition Act for companies of \"paramount significance\" across markets, and the EU's Digital Markets Act, which sets obligations for the largest online platforms. Commentary from German law firms suggests companies building or deploying agents should review their practices, but that is their advice, not the authority's.</p>\n<p>Germany is not alone. Portugal's competition authority published a short paper on AI agents and competition on 9 December 2026, according to <a href=\"https://techieray.substack.com/p/four-ways-ai-agents-are-locking-you\">a regulatory newsletter</a>.</p>\n<h2>What is still unknown</h2>\n<p>The paper does not say how often these risks occur today, and it sets out no timetable for any follow-up. Humasure has not been able to open the Federal Cartel Office's own page for this story; the summary above relies on the reports listed below.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Competition law and product safety ask a shared question: does the agent work for the person using it? An agent that quietly favours its maker's products works against <a href=\"https://humasure.org/directives/#d7\">No manipulation (D7)</a>. An agent that stays inside the task a person set reflects <a href=\"https://humasure.org/directives/#d2\">Bounded autonomy (D2)</a>, and being able to see why it chose something supports <a href=\"https://humasure.org/directives/#d4\">Honest identity (D4)</a> and <a href=\"https://humasure.org/directives/#d9\">Accountable (D9)</a>.</p>\n<p>Before letting an agent shop or book for you, it is reasonable to ask whose products it can recommend, whether it is paid for placements, and whether you can take your settings and history with you if you switch. Our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> page has more.</p>"
+}

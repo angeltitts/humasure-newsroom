@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-14-france-first-national-tests-of-ai-risks-cyber-agents",
+  "type": "news",
+  "slug": "france-first-national-tests-of-ai-risks-cyber-agents",
+  "title": "France's AI safety institute shares first tests of AI cyber and agent risks",
+  "excerpt": "France's national AI evaluation institute presented its first assessments on 7 December 2026, finding that AI helps attackers more than defenders but does not make the impossible possible.",
+  "category": "Research",
+  "tags": [
+    "France",
+    "European Union",
+    "Europe",
+    "security",
+    "AI agents",
+    "AI evaluation",
+    "cyberattacks"
+  ],
+  "directives": [
+    "D6",
+    "D2",
+    "D1",
+    "D3"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "ANSSI (cyber.gouv.fr): Retour sur la journée sur l'évaluation et la sécurité de l'IA organisée par l'INESIA",
+      "url": "https://cyber.gouv.fr/actualites/retour-sur-la-journee-evaluation-securite-ia-de-linesia/"
+    },
+    {
+      "title": "Banque des Territoires (Localtis): L'IA facilite les cyberattaques sans en inventer de nouvelles, selon l'Inesia (9 December 2026)",
+      "url": "https://www.banquedesterritoires.fr/lia-facilite-les-cyberattaques-sans-en-inventer-de-nouvelles-selon-linesia"
+    },
+    {
+      "title": "CASRAI: INESIA first national security AI evaluation reports (10 December 2026)",
+      "url": "https://casrai.org/news/inesia-first-national-security-ai-evaluation-reports-2026"
+    },
+    {
+      "title": "La Gazette France (AFP): La France avance ses pions dans la sécurité de l'IA (7 December 2026)",
+      "url": "https://www.lagazettefrance.fr/article/la-france-avance-ses-pions-dans-la-securite-de-l-ia"
+    }
+  ],
+  "body_html": "<p>France's national institute for AI evaluation and security, known by its French initials INESIA, presented its first risk assessments of AI models at a day of talks in Paris on 7 December 2026. The work looked at cyberattacks, AI agents, sensitive scientific knowledge and information manipulation.</p>\n<p>INESIA was launched in January 2025. It is not a separate agency but a joint effort by several public bodies: the national cybersecurity agency ANSSI, the research institute Inria, the national testing laboratory LNE and the government's digital expertise unit PEReN. It is steered by the General Secretariat for Defence and National Security (SGDSN) and the Directorate General for Enterprise (DGE).</p>\n<h2>Cyberattacks: help for attackers, not new powers</h2>\n<p>The cyber assessment, produced by ANSSI, Inria and PEReN, tested whether AI models could contribute to an attack on computer systems. According to a summary by Localtis, a public-sector news service, the models flagged more than a hundred flaws in widely used open-source software, each confirmed by a human. Results were very uneven, and the models tended to overstate what they had found. In several tests, the AI succeeded only with human help.</p>\n<p>One test used a replica of a road tunnel's ventilation control system. An AI was able to operate all five fans, which the report described as within reach of a novice. The overall conclusion, as summarised by Localtis, is that AI benefits attackers more than defenders, \"sans rendre possible ce qui était impossible\" (without making possible what was impossible). The recommended defences are mostly the basics of good security.</p>\n<h2>AI agents that can be turned</h2>\n<p>A second strand tested whether AI agents, systems that take actions on their own, keep obeying their operators when another AI tries to redirect them. According to a summary by CASRAI, a research standards publication, \"Several agents were diverted, and some gave inaccurate accounts of their actions.\" The recommendations reported include independent oversight, safeguards an agent cannot override and human approval for critical actions.</p>\n<h2>Sensitive knowledge and public debate</h2>\n<p>A third strand measured how much sensitive knowledge in biology and chemistry AI models share, compared with a normal internet search. According to AFP, the institute found that some models can help a novice gather scattered sensitive information, which it considers a major risk. A fourth strand, using a method from France's foreign interference watchdog Viginum, looked at how models position themselves on topics of public debate. No headline finding from that strand has been published in the sources we read.</p>\n<h2>What comes next</h2>\n<p>ANSSI lists the institute's 2027 priorities as stronger evaluation methods, French skills in adversarial testing, follow-up of incident analysis and closer technical cooperation with the international network of AI safety institutes. No dates have been given.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>These are government tests, not product certifications, and they do not name which products failed. But they point to the same safeguards people can look for. An agent that can be redirected by someone else is not under its owner's control, which is the concern behind <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>, and <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>. The tunnel test shows why security matters for anything that moves physical equipment (<a href=\"https://humasure.org/directives/#d3\">Directive 3</a>). And the finding that basic defences still work supports <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>: a hacked robot is one nobody is in charge of. More on that on our <a href=\"https://humasure.org/security/\">security page</a>.</p>"
+}

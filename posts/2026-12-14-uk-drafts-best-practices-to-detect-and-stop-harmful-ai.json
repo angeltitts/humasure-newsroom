@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-14-uk-drafts-best-practices-to-detect-and-stop-harmful-ai",
+  "type": "news",
+  "slug": "uk-drafts-best-practices-to-detect-and-stop-harmful-ai",
+  "title": "UK safety institute drafts practices to detect and stop harmful AI activity",
+  "excerpt": "The UK AI Security Institute has published three draft technical practices for frontier AI developers, covering monitoring, transparency about automated AI research and risk sign-off.",
+  "category": "Regulation",
+  "tags": [
+    "United Kingdom",
+    "Europe",
+    "frontier AI",
+    "AI monitoring",
+    "human oversight",
+    "accountability",
+    "standards"
+  ],
+  "directives": [
+    "D1",
+    "D9",
+    "D2"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "AI Security Institute: Towards safer frontier AI development: our first technical best practices (10 December 2026)",
+      "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+    },
+    {
+      "title": "ITPro: AI Security Institute publishes best practice guidelines in bid to create a 'shared vision of AI safety'",
+      "url": "https://www.itpro.com/business/policy-legislation/ai-security-institute-publishes-best-practice-guidelines-in-bid-to-create-a-shared-vision-of-ai-safety"
+    },
+    {
+      "title": "Crypto Briefing: UK AI Security Institute publishes draft frontier AI safety guidelines ahead of G20",
+      "url": "https://cryptobriefing.com/uk-ai-security-institute-draft-guidelines-g20/"
+    }
+  ],
+  "body_html": "<p>The United Kingdom's AI Security Institute, the government body that tests advanced AI systems, published three draft \"technical best practices\" for companies building the most capable AI models on 10 December 2026. The drafts set out how developers could show that harmful AI behaviour would be spotted and stopped, how they could report on the use of AI to build AI, and who should sign off on risky work.</p>\n<p>The institute calls the drafts \"documents for discussion, rather than final products\". News reports describe them as voluntary: no developer is legally required to follow them. The institute says it will keep developing them over the coming months with AI companies, other governments and independent experts. No deadline for comments has been published.</p>\n<h2>The three drafts</h2>\n<p><strong>Monitoring.</strong> The first draft covers monitoring of high-risk uses of AI systems inside the companies that build them. Its aim, in the institute's words, is to show \"that harmful AI activity would be detected and stopped in time, even if an AI system were trying to avoid detection\". The institute describes monitoring as one of the most valuable tools for spotting an AI system acting against its developer's intentions.</p>\n<p><strong>Transparency on automated AI research.</strong> The second draft sets out consistent measures developers could share, securely and with the right audiences, about how fast capabilities are improving, how much of their own research and development is being done by AI, and how they would respond if progress sped up.</p>\n<p><strong>Risk documentation.</strong> The third draft asks developers to write down the risks and safeguards before a high-stakes activity begins, such as a large training run or a new internal deployment. That record would be reviewed independently, and a named senior person would be accountable for accepting the risk. The documentation should be kept up to date, and developers should act if the evidence changes.</p>\n<h2>What it does not do</h2>\n<p>The institute is clear about the limits. Following these practices \"would not on its own be enough to manage the risks\", it says. The drafts are not law and do not create an inspection or approval system. The institute's post repeats a principle set by the UK government: \"humans must remain in control of AI.\"</p>\n<p>Several outlets noted that the drafts were published shortly before a G20 summit, and that the United Kingdom takes over the G20 presidency next year. The institute's own post does not mention the G20.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>The monitoring draft is about the most basic safety question: if an AI system starts doing something harmful, will anyone notice, and can it be stopped in time? That is the idea behind <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>. Stopping only works if the problem is seen first, which is why monitoring comes before the off switch.</p>\n<p>The risk documentation draft links safety to a named person. <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>, rests on the same idea: someone answers for a decision to go ahead. The draft on automated AI research touches <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>, because it asks how much work is being handed to AI and what happens if that changes quickly.</p>\n<p>These drafts are written for frontier AI developers, not for makers of home robots or apps. But the same questions apply to any AI product: how would you know it was going wrong, who can stop it, and who signed off on the risk? Those are among the <a href=\"https://humasure.org/questions-to-ask/\">questions you can ask any maker</a>.</p>"
+}

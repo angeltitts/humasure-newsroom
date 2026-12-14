@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-14-brazil-regulator-plans-rules-on-children-and-ai-chatbots",
+  "type": "news",
+  "slug": "brazil-regulator-plans-rules-on-children-and-ai-chatbots",
+  "title": "Brazil's data regulator plans rules on children's use of AI chatbots",
+  "excerpt": "Brazil's data protection authority says rules on how children and teenagers access AI chatbots, including AI companions, will be part of its child online safety agenda.",
+  "category": "Regulation",
+  "tags": [
+    "Brazil",
+    "Latin America",
+    "children",
+    "AI chatbots",
+    "AI companions",
+    "privacy",
+    "age assurance"
+  ],
+  "directives": [
+    "D7",
+    "D5",
+    "D4"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "ANPD: ANPD promove edição especial dos Estudos Técnicos para apresentar pesquisas sobre IA e proteção infantojuvenil (8 December 2026)",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-promove-edicao-especial-dos-estudos-tecnicos-para-apresentar-pesquisas-sobre-ia-e-protecao-infantojuvenil"
+    },
+    {
+      "title": "ANPD: ANPD leva debates sobre ECA Digital e participação social na regulação à conferência anual da Data Privacy Brasil (8 December 2026)",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-leva-debates-sobre-eca-digital-e-participacao-social-na-regulacao-a-conferencia-anual-da-data-privacy-brasil"
+    },
+    {
+      "title": "KhanList (C-Level/Folha report): Acesso a 'namorados de IA' por menores e padrões viciantes serão prioridade no ECA Digital, diz regulador (8 December 2026)",
+      "url": "https://khanlist.com/story/acesso-a-namorados-de-ia-por-menores-e-padres-viciantes-9d60f0aa"
+    },
+    {
+      "title": "Geekiki: Brazil's ANPD Prioritizes AI Chatbot Rules for Minors Under ECA Digital (9 December 2026)",
+      "url": "https://geekiki.com/blog/anpd-priorizara-regras-para-acesso-de-menores-a-chatbots-de-ia-e-padroes-viciantes-no-eca-digital?lang=en"
+    }
+  ],
+  "body_html": "<p>Brazil's National Data Protection Authority (ANPD) plans to set rules on how children and teenagers access AI chatbots, including AI companion apps, according to reports of remarks by its interim director-president, Iagê Miola, at a privacy conference in São Paulo on 7 December 2026.</p>\n<p>The ANPD is now the federal agency that enforces Brazil's Digital Statute of Children and Adolescents, known as the ECA Digital. The law has applied since March 2026 and sets duties for online services used by young people.</p>\n<h2>What the regulator said</h2>\n<p>According to a report by C-Level, a business section of the newspaper Folha de S.Paulo, Mr Miola said rules on minors' access to chatbots would be set within two years and would be part of the ECA Digital regulatory agenda, which the agency expected to publish later in December. AI companions were singled out for special attention. The report says the ANPD also intends, within about a year and a half, to set clearer standards on safe design, compulsive use and manipulative practices. A separate summary says the regulator will define which product features count as addictive design.</p>\n<p>The ANPD's own account of the conference says Mr Miola stressed that companies covered by the law must show their protections actually work: \"Os agentes regulados precisam ser capazes de demonstrar a efetividade dos mecanismos de proteção\" (regulated companies need to be able to demonstrate that their protection mechanisms are effective). He also discussed age checks and parental supervision.</p>\n<h2>Early research findings</h2>\n<p>On 4 December 2026, the ANPD heard preliminary results from studies it commissioned with the United Nations Development Programme on AI, data protection and children. The studies are still being finalised and are expected to be published in the first half of 2027. According to the ANPD's summary:</p>\n<ul>\n<li>One researcher tested 20 apps and found that none fully met the ideal requirements for protection by default.</li>\n<li>Another found signs of behavioural tracking aimed at minors in 18 of 20 apps, and only 5 used age checks stronger than users simply stating their age.</li>\n<li>A researcher said AI conversational assistants show emerging patterns such as favouring brands and imitating authority figures, and that some interfaces are designed to exploit cognitive biases to keep people using them longer.</li>\n<li>A study on autonomous AI agents said tracking their data flows and auditing what they do behind the interface is a major challenge.</li>\n</ul>\n<h2>What is still unknown</h2>\n<p>The draft rules themselves have not been published. It is not yet known exactly what they will require of chatbot makers, how age will be checked, or when enforcement will begin. Reported timelines come from press accounts of the regulator's remarks, not from a published rule.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Children cannot be in charge of a product that is built to keep them hooked or that hides how it works. Design that pushes compulsive use is the concern behind <a href=\"https://humasure.org/directives/#d7\">Directive 7, No manipulation</a>. Tracking minors without strong age checks touches <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>. And a chatbot that imitates an authority figure raises <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>: people, especially young people, should always know they are talking to a machine.</p>\n<p>The regulator's point that protections must be shown to work, not just promised, matches why independent testing matters. Parents and schools can use our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> when choosing an AI app for a young person.</p>"
+}

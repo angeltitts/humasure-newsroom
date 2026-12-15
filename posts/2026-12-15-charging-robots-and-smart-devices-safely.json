@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-15-charging-robots-and-smart-devices-safely",
+  "type": "guide",
+  "slug": "charging-robots-and-smart-devices-safely",
+  "title": "How to charge robots and other battery-powered devices safely at home",
+  "excerpt": "Robot vacuums, toys and cordless devices often run on lithium-ion batteries. Official advice from Australia and the UK covers chargers, warning signs, old batteries and what to do in a fire.",
+  "category": "Explainers",
+  "tags": [
+    "global",
+    "Australia",
+    "United Kingdom",
+    "home robots",
+    "battery safety",
+    "product safety"
+  ],
+  "directives": [
+    "D3",
+    "D10",
+    "D9"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Australian Competition and Consumer Commission, Product Safety: Lithium-ion batteries guide",
+      "url": "https://www.productsafety.gov.au/consumers/handle-chemicals-and-poisons-safely/lithium-ion-batteries-guide"
+    },
+    {
+      "title": "Scottish Fire and Rescue Service: Lithium-ion batteries (updated 28 October 2026)",
+      "url": "https://www.firescotland.gov.uk/at-home/lithium-ion-batteries"
+    },
+    {
+      "title": "Cheshire Fire and Rescue Service (UK): Rechargeable lithium-ion battery safety advice (updated 7 January 2026)",
+      "url": "https://www.cheshirefire.gov.uk/your-safety/home-safety/rechargeable-lithium-ion-battery-safety-advice"
+    }
+  ],
+  "body_html": "<p>Much of what makes a home robot useful comes from its battery. Many cordless devices use lithium-ion batteries, which store a lot of energy in a small space. Used as intended, they are part of everyday life. Damaged, or charged with the wrong equipment, they can overheat and catch fire.</p>\n<p>This guide brings together advice from <a href=\"https://www.productsafety.gov.au/consumers/handle-chemicals-and-poisons-safely/lithium-ion-batteries-guide\">Australia's product safety regulator</a> and two UK fire services, in <a href=\"https://www.firescotland.gov.uk/at-home/lithium-ion-batteries\">Scotland</a> and <a href=\"https://www.cheshirefire.gov.uk/your-safety/home-safety/rechargeable-lithium-ion-battery-safety-advice\">Cheshire</a>. Their pages cover rechargeable devices in general, not robots in particular, so your product's manual comes first.</p>\n<h2>Before you buy</h2>\n<ul><li>Choose a reputable seller, especially online. The Scottish service links many fires to counterfeit electrical goods.</li>\n<li>Register the product with its maker, so that you can be reached if there is a safety notice or recall.</li>\n<li>Check which battery and charger it needs, and whether replacements are sold by the maker or another reputable supplier.</li></ul>\n<h2>Use the right charger</h2>\n<p>Use the charger that came with the product, or one the maker approves. A plug that fits is not proof that a charger is suitable: the Australian guide says \"compatible\" means designed for that battery. Stop using a charger or cable that is worn or damaged.</p>\n<h2>Choose the place and time</h2>\n<ul><li>Charge on a hard surface that does not burn easily. Avoid beds, sofas and carpet.</li>\n<li>Keep charging devices away from exits and hallways, so that a fire would not block your way out.</li>\n<li>Do not cover a device or charger while it is charging.</li>\n<li>Let a battery cool after use before you recharge it, and keep it out of hot places such as a parked car.</li>\n<li>Both UK services say not to charge while you are asleep. They also advise against leaving charging devices unattended or charging while you are out.</li>\n<li>Unplug when charging is complete.</li></ul>\n<h2>What about robots that charge themselves?</h2>\n<p>Some robots return to a dock and charge with nobody present. That sits awkwardly with the advice above, and the three official pages do not address it. Check what the manual says about leaving the dock plugged in, and ask the maker:</p>\n<ul><li>Is the dock designed to stay powered all the time?</li>\n<li>What does the robot do if its battery gets too hot or stops charging properly?</li>\n<li>How do I switch it off fully, and can I do that without the app?</li>\n<li>Where should the dock go, and what should be kept away from it?</li></ul>\n<h2>Know the warning signs</h2>\n<p>Stop using and charging a device if you notice:</p>\n<ul><li>swelling, bulging, leaking or dents;</li>\n<li>unusual heat;</li>\n<li>a strong or strange smell;</li>\n<li>hissing or cracking sounds;</li>\n<li>charging that becomes slow or never finishes.</li></ul>\n<p>Take extra care after a robot has been dropped, crushed or soaked. If it is charging and it is safe to do so, unplug it. Do not open or repair the battery yourself. Contact the maker.</p>\n<h2>If there is smoke or fire</h2>\n<p>Get out, stay out and call your local emergency number. Do not try to put the fire out yourself. The Australian guide warns that these fires can start again after they seem to be over.</p>\n<h2>When the battery or robot is finished</h2>\n<p>Never put a lithium-ion battery, or a device that contains one, in household rubbish or recycling bins. It can start a fire in a bin, a collection truck or a waste site. Use a battery recycling point or your local waste centre. Ask the centre how to bring in a damaged battery, because the advice differs from place to place.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Software gets most of the attention, but a robot is also an electrical appliance. Batteries fall under <a href=\"https://humasure.org/directives/#d3\">Directive 3, Physical safety</a>, and care from first charge to disposal is part of <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a>. A maker who can be reached, and who tells you about a recall, is part of <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>.</p>\n<p>A good maker should be able to answer the dock questions above clearly. There are more on our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> page.</p>"
+}

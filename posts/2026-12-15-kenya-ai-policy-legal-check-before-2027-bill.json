@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-15-kenya-ai-policy-legal-check-before-2027-bill",
+  "type": "news",
+  "slug": "kenya-ai-policy-legal-check-before-2027-bill",
+  "title": "Kenya's AI policy heads for a legal check, with a new AI bill planned for 2027",
+  "excerpt": "Kenya is revising its draft AI policy before it goes to the Attorney-General. It proposes an AI safety institute and a public register of AI systems. Work on a bill is planned from January 2027.",
+  "category": "Regulation",
+  "tags": [
+    "Kenya",
+    "Africa",
+    "AI law",
+    "AI governance",
+    "AI safety institute",
+    "transparency"
+  ],
+  "directives": [
+    "D9",
+    "D4",
+    "D8"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "TechTrendsKE: Kenya prepares new AI legislation as draft policy heads for validation (14 December 2026)",
+      "url": "https://techtrendske.co.ke/2026/12/14/kenya-ai-policy/"
+    },
+    {
+      "title": "People Daily: Kenya moves to regulate AI as govt plans new bill in 2027 (15 December 2026)",
+      "url": "https://peopledaily.digital/news/kenya-moves-to-regulate-ai-as-govt-plans-new-bill-in-2027"
+    },
+    {
+      "title": "Kenya Today: Kenya's AI policy moves to approval stage as ministry prepares 2027 legislation (14 December 2026)",
+      "url": "https://kenya-today.com/report-kenyas-ai-policy-moves-to-approval-stage-as-ministry-prepares-2027-legislation-42705/"
+    },
+    {
+      "title": "TechTrendsKE: Kenya seeks consent rules as AI taps indigenous knowledge (15 December 2026)",
+      "url": "https://techtrendske.co.ke/2026/12/15/kenya-seeks-consent-rules-as-ai-taps-indigenous-knowledge/"
+    }
+  ],
+  "body_html": "<p>Kenya's government is revising its draft national policy on artificial intelligence and plans to start work on a separate AI bill in January 2027, according to reports published on 14 and 15 December 2026. Kenya does not yet have a law written specifically for AI.</p>\n<p>The ministry responsible for information, communications and the digital economy is using comments from a public consultation that closed on 4 August 2026. The revised policy is then expected to go to the Attorney-General, the government's chief legal adviser, for validation, and after that to a committee for approval, <a href=\"https://techtrendske.co.ke/2026/12/14/kenya-ai-policy/\">TechTrendsKE reports</a>.</p>\n<h2>What the draft policy proposes</h2>\n<p>As reported, the draft Artificial Intelligence and Other Emerging Technologies Policy would set up:</p>\n<ul><li>a national steering committee and a regulatory council;</li>\n<li>a Kenya AI Safety Institute;</li>\n<li>a public registry of AI systems.</li></ul>\n<p>The reports do not say what powers each body would have, or which systems the registry would list.</p>\n<h2>Why a bill as well as a policy</h2>\n<p>A policy sets direction. It does not by itself create duties that can be enforced. The planned Artificial Intelligence and Other Emerging Technologies Bill would provide the legal basis for obligations, regulatory powers and enforcement, according to TechTrendsKE.</p>\n<p>It would be separate from the Artificial Intelligence Bill, 2026, sponsored by Senator Karen Nyamu. How the two would fit together has not been explained.</p>\n<p><a href=\"https://peopledaily.digital/news/kenya-moves-to-regulate-ai-as-govt-plans-new-bill-in-2027\">People Daily</a> reports that concerns behind the plan include misuse of personal information, deepfakes (realistic fake images, audio or video), misinformation, and who is accountable when AI causes harm.</p>\n<h2>Consent for community knowledge</h2>\n<p>At a panel in Nairobi, Information and Communications Technology Principal Secretary John Tanui said communities should be consulted, give consent and share in the benefits when their languages and traditional knowledge are used in AI, <a href=\"https://techtrendske.co.ke/2026/12/15/kenya-seeks-consent-rules-as-ai-taps-indigenous-knowledge/\">TechTrendsKE reports</a>. The draft policy commits to developing safeguards for this, and acknowledges that current protections fall short.</p>\n<h2>What is still unknown</h2>\n<ul><li><strong>The timetable.</strong> No dates have been reported for the Attorney-General's review or the committee's approval. It is also unclear whether January marks the start of drafting or a later step.</li>\n<li><strong>The final text.</strong> We have not found the revised policy published. This story relies on news reports, and none of them links to an official document.</li>\n<li><strong>The regulator.</strong> No body has been named to enforce the planned bill.</li></ul>\n<h2>Why it matters for staying in charge</h2>\n<p>A public registry can answer a basic question: where is AI being used, and by whom? People cannot question a decision if they do not know that a system was involved. That links to <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a> and, where decisions affect people's lives, to <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>.</p>\n<p>The step from policy to law is about <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. A safety institute and a council can give advice. Someone also needs the legal power to ask questions, require answers and act on them. Whether Kenya's bill provides that is the detail to look for in 2027.</p>"
+}

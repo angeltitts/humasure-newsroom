@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-15-india-central-bank-ai-agents-stopped-from-outside",
+  "type": "news",
+  "slug": "india-central-bank-ai-agents-stopped-from-outside",
+  "title": "India's central bank: an AI agent should be stoppable from outside the agent",
+  "excerpt": "Voluntary guidance from the Reserve Bank of India says finance firms should limit what AI agents may do, keep a separate way to stop them, and offer customers a non-AI channel.",
+  "category": "Regulation",
+  "tags": [
+    "India",
+    "Asia-Pacific",
+    "AI agents",
+    "financial services",
+    "human oversight",
+    "kill switch"
+  ],
+  "directives": [
+    "D1",
+    "D2",
+    "D4",
+    "D9"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Reserve Bank of India: Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 (RBI/2026-27/327, 10 December 2026)",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0"
+    },
+    {
+      "title": "MediaNama: What does the voluntary AI guidance of RBI say about agentic AI (11 December 2026)",
+      "url": "https://www.medianama.com/2026/12/223-rbi-voluntary-ai-guidance-agentic-ai/"
+    },
+    {
+      "title": "Let's Data Science: RBI issues voluntary AI guidance calling for human assistance options for bank customers (10 December 2026)",
+      "url": "https://letsdatascience.com/news/rbi-issues-voluntary-ai-guidance-calling-for-human-assistanc-ec340769"
+    }
+  ],
+  "body_html": "<p>The Reserve Bank of India (RBI), the country's central bank and banking regulator, published <a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0\">guidance on the responsible use of AI in finance</a> on 10 December 2026. It covers AI agents directly: software that pursues a goal and can use tools or other systems with little or no human input at each step.</p>\n<p>The guidance is voluntary. The RBI describes it as a \"non-prescriptive reference and practical resource\", and it does not replace existing law. The central bank also says it will examine whether more formal guidelines or directions are needed.</p>\n<h2>How this differs from the earlier RBI document</h2>\n<p>Early in December the RBI issued separate guidance on model risk management, which deals with how lenders control the models behind their decisions. The new document is broader. It is addressed to everyone involved in AI-enabled financial services in India, including regulated firms, fintech companies, technology suppliers and AI model developers. Where an AI system relies on a model, the new text points back to the model risk guidance.</p>\n<h2>What it says about AI agents</h2>\n<ul><li><strong>Narrow permissions.</strong> An agent's permissions should be limited to what its authorised purpose needs, and should be reviewed (paragraph 139).</li>\n<li><strong>A line between acting and asking.</strong> Firms should set clear boundaries between what an agent may do alone and what needs human approval, with more human control where the consequences are greater (paragraph 140).</li>\n<li><strong>A stop that does not depend on the agent.</strong> There should be effective means to \"intervene, override, suspend or terminate the system independently of the AI Agent\" (paragraph 142).</li>\n<li><strong>A trail.</strong> It should be possible to identify an agent's material actions and, where necessary, reconstruct them (paragraph 142).</li></ul>\n<p>The section on resilience adds that firms may need to be able to suspend or disable AI-enabled actions promptly, including through a kill switch \"where warranted\". It also asks firms to test from time to time that critical services can carry on without AI for a reasonable period.</p>\n<h2>What it says about customers</h2>\n<p>A customer who deals directly with an AI system should be told so clearly. If AI materially influences a decision about a customer, the firm should give an understandable explanation of the main factors. Customers should have a choice of conventional channels that do not use AI, and access to human help when the system cannot meet their needs or when they ask for a person.</p>\n<p>The staff who receive those cases should have enough authority and information to correct or override an AI-assisted outcome.</p>\n<h2>Not every decision needs a person</h2>\n<p>The RBI does not ask for human review of everything. It describes a range, from a person approving each output, to a person monitoring and able to step in, to a system working alone within set limits. The level should be proportionate and written down. Where a person is expected to intervene, that person needs the information, authority and ability to do it effectively.</p>\n<h2>What is still unknown</h2>\n<p>Because the guidance is voluntary, it does not show how many firms will follow it or how customers would find out. <a href=\"https://letsdatascience.com/news/rbi-issues-voluntary-ai-guidance-calling-for-human-assistanc-ec340769\">One report</a> notes that no compliance deadline or penalty has been announced. <a href=\"https://www.medianama.com/2026/12/223-rbi-voluntary-ai-guidance-agentic-ai/\">Another</a> says the RBI will review and update the text periodically and has invited feedback. The RBI has not said when it will decide about formal rules.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>The most useful idea here reaches beyond banking. If the only way to stop an agent is to ask the agent, the stop depends on the thing being stopped. A separate control does not. That is the heart of <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>.</p>\n<p>Narrow permissions and approval points reflect <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>. Telling customers when they are dealing with AI reflects <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>, and a record that can be reconstructed supports <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>.</p>\n<p>Anyone offered an AI agent, in finance or elsewhere, can ask the same things: what may it do without me, how do I stop it, and does that stop work if the agent itself does not respond? Our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> page has more.</p>"
+}

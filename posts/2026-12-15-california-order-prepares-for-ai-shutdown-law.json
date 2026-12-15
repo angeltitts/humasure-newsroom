@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-15-california-order-prepares-for-ai-shutdown-law",
+  "type": "news",
+  "slug": "california-order-prepares-for-ai-shutdown-law",
+  "title": "California prepares for an AI emergency shutdown law, but has no such power yet",
+  "excerpt": "An executive order signed on 11 December 2026 tells state agencies to draft shutdown guidance and measures of AI-run AI research. Both wait for new laws. Only an encryption step has a deadline.",
+  "category": "Regulation",
+  "tags": [
+    "United States",
+    "California",
+    "AI law",
+    "emergency shutdown",
+    "frontier AI",
+    "encryption"
+  ],
+  "directives": [
+    "D1",
+    "D2",
+    "D6",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "State of California: Executive Order N-16-26 (PDF, signed 11 December 2026)",
+      "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
+    },
+    {
+      "title": "The Center Square via Just the News: Newsom calls for guardrails, says 'AI is moving fast'",
+      "url": "https://justthenews.com/nation/states/center-square/newsom-calls-guardrails-says-ai-moving-fast"
+    },
+    {
+      "title": "PPC Land: Newsom gives California's tech agency 72 hours to order weak encryption out",
+      "url": "https://ppc.land/newsom-gives-californias-tech-agency-72-hours-to-order-weak-encryption-out/"
+    },
+    {
+      "title": "Crypto Briefing: Newsom signs executive order advancing emergency shutoffs for dangerous AI models",
+      "url": "https://cryptobriefing.com/newsom-executive-order-ai-emergency-shutoffs/"
+    }
+  ],
+  "body_html": "<p>Governor Gavin Newsom of California, in the United States, signed <a href=\"https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf\">Executive Order N-16-26</a> on 11 December 2026. It tells state agencies to get ready for AI safety laws that have been proposed but not passed, including one idea that has drawn wide attention: shutting down a powerful AI model in an emergency.</p>\n<p>Some reports say the order authorises shutdowns or caps certain AI research. The signed text does neither. It starts preparatory work, so that rules could be applied quickly if state legislators adopt them.</p>\n<h2>What the order asks for</h2>\n<ul><li><strong>Shutdown guidance.</strong> The California Office of Emergency Services is to prepare guidance for large developers of frontier AI, meaning the most capable models, on \"risk containment protocols\". These are meant to allow an orderly shutdown in an emergency. The guidance would be put into use with authorising legislation.</li>\n<li><strong>Measures of AI that builds AI.</strong> The Government Operations Agency is to draft a list of metrics on how far AI research and development is automated. The aim is to inform debate on capping \"recursive self-improvement\", where AI systems are used to make more capable AI systems. Requiring developers to disclose such figures would need a new law.</li>\n<li><strong>Staff and secrecy.</strong> The state is to begin updating job classifications and pay scales, and to protect trade secrets and other sensitive data it receives under AI safety laws.</li></ul>\n<p>None of these items has a deadline in the order.</p>\n<h2>The one step with a clock</h2>\n<p>The order gave the California Department of Technology 72 hours to direct state bodies to retire encryption known or suspected to be weak, and to replace it with methods that can withstand attacks using AI or quantum computers. <a href=\"https://ppc.land/newsom-gives-californias-tech-agency-72-hours-to-order-weak-encryption-out/\">PPC Land</a> calculates that this fell on 14 December. The order sets no date for finishing the replacement, and we have not found public confirmation that the direction was issued.</p>\n<p>The emergency services office must also update its risk assessment for critical infrastructure, such as essential utilities, and work with operators to adopt newer encryption sooner.</p>\n<h2>How it follows from November</h2>\n<p>In November 2026 the state published a report recommending emergency shutdown powers and independent checks on frontier models. The order says legislators introduced significant AI safety and security bills in the week it was signed. It does not name them.</p>\n<h2>Reactions</h2>\n<p>Mark Dalton of the R Street Institute, a US policy research group, <a href=\"https://justthenews.com/nation/states/center-square/newsom-calls-guardrails-says-ai-moving-fast\">told The Center Square</a> he doubts regulation is the most effective way to keep AI safe, and questioned ordering measurements of something that may not yet exist. Assemblymember Christopher Ward said the order is meant to prepare agencies that will need time to put new laws into practice. <a href=\"https://cryptobriefing.com/newsom-executive-order-ai-emergency-shutoffs/\">Crypto Briefing</a> notes that no company faces a new shutdown duty today.</p>\n<h2>What is still unknown</h2>\n<ul><li>Whether the bills will pass, and in what form.</li>\n<li>When the shutdown guidance and the metrics will be ready, and whether drafts will be open to public comment.</li>\n<li>What \"shutdown\" would mean in practice for a model that runs in many data centres or has been released for download. The order does not define it.</li>\n<li>How the next governor will proceed. Newsom leaves office in early January 2027, <a href=\"https://justthenews.com/nation/states/center-square/newsom-calls-guardrails-says-ai-moving-fast\">The Center Square reports</a>.</li></ul>\n<h2>Why it matters for staying in charge</h2>\n<p>A stop button is only useful if someone has worked out beforehand who may press it, what happens next and how to check that it worked. That planning is what <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a> is about, and it applies to a home robot as much as to a large AI model.</p>\n<p>Measuring how much AI development runs without people relates to <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>. Stronger encryption belongs to <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>, and the open question of who may order a stop, and who answers for it, belongs to <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. For now, California has begun the homework. The power itself would have to come from a law.</p>"
+}

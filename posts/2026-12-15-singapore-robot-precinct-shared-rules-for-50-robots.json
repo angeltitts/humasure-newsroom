@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-15-singapore-robot-precinct-shared-rules-for-50-robots",
+  "type": "news",
+  "slug": "singapore-robot-precinct-shared-rules-for-50-robots",
+  "title": "Singapore to test shared rules for more than 50 robots in one public district",
+  "excerpt": "From early 2027, robots from over 30 companies will clean, patrol and guide visitors in Singapore's Punggol district, while agencies work out common rules for how they behave.",
+  "category": "News",
+  "tags": [
+    "Singapore",
+    "Asia-Pacific",
+    "service robots",
+    "public spaces",
+    "robot safety",
+    "security"
+  ],
+  "directives": [
+    "D3",
+    "D1",
+    "D2",
+    "D6",
+    "D5"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Singapore Institute of Technology: SIT expands industry collaboration at Punggol Digital District's official opening (11 December 2026)",
+      "url": "https://www.singaporetech.edu.sg/news/sit-expands-industry-collaboration-punggol-digital-districts-official-opening"
+    },
+    {
+      "title": "MediaNama: Singapore to test shared safety and data rules for robots in Punggol precinct (14 December 2026)",
+      "url": "https://world.medianama.com/singapore-to-test-shared-safety-and-data-rules-for-robots-in-punggol-precinct/"
+    },
+    {
+      "title": "Malay Mail: Singapore to roll out over 50 robots in Punggol 'Robot Precinct' from 2027 (11 December 2026)",
+      "url": "https://www.malaymail.com/news/singapore/2026/12/11/singapore-to-roll-out-over-50-robots-in-punggol-robot-precinct-from-2027/246828"
+    },
+    {
+      "title": "AsiaOne: Punggol Digital District opens with Singapore's first robot precinct (11 December 2026)",
+      "url": "https://www.asiaone.com/singapore/punggol-digital-district-robot-precinct"
+    }
+  ],
+  "body_html": "<p>Singapore plans to run more than 50 robots from over 30 companies in a single public district from the first quarter of 2027, and to use the trial to work out common rules for how robots should behave around people.</p>\n<p>The plan, called Robot Precinct, was presented on 11 December 2026 at the official opening of Punggol Digital District, a business and university area in the north-east of the city-state. It is led by the Infocomm Media Development Authority (IMDA, the digital regulator), the state industrial developer JTC, the National Robotics Programme and the <a href=\"https://www.singaporetech.edu.sg/news/sit-expands-industry-collaboration-punggol-digital-districts-official-opening\">Singapore Institute of Technology</a>.</p>\n<h2>What the robots will do</h2>\n<p>The first services are large-area cleaning, security patrols and helping visitors find their way. Robots will be deployed over <a href=\"https://www.asiaone.com/singapore/punggol-digital-district-robot-precinct\">about six months</a>, in offices, a shopping mall, a university campus and nearby public housing blocks.</p>\n<p>Security firm Certis will supply patrol robots, including a four-legged one for stairwells, <a href=\"https://www.malaymail.com/news/singapore/2026/12/11/singapore-to-roll-out-over-50-robots-in-punggol-robot-precinct-from-2027/246828\">Malay Mail reports</a>, citing The Straits Times. Four robots from technology company NCS will give visitors directions.</p>\n<h2>The limits reported so far</h2>\n<p>According to Malay Mail, every robot is for now limited to 6 kilometres per hour, has an emergency stop and has a trained remote operator on standby. Cleaning robots are expected to reach some housing blocks later in 2027, once they pass safety tests for crossing roads.</p>\n<p>The trial also needs legal room. A joint statement quoted by <a href=\"https://world.medianama.com/singapore-to-test-shared-safety-and-data-rules-for-robots-in-punggol-precinct/\">MediaNama</a> says an exemption for the whole precinct from two transport laws, the Active Mobility Act and the Road Traffic Act, \"lets robots operate in the district under agreed conditions.\"</p>\n<h2>Common rules, still to be written</h2>\n<p>The agencies will develop and test what they call Common Operating Rules and Expectations, or CORE, covering how robots behave and interact with their surroundings. The precinct will also serve as a testbed for rules on safety, cybersecurity and data privacy.</p>\n<p>Security gets specific attention because these robots will use lifts and doors. The Cyber Security Agency of Singapore will look at the robots themselves, their links to building management systems and other systems that control physical equipment.</p>\n<h2>What is still unknown</h2>\n<p>We found no published text of the common rules or of the conditions attached to the exemption. We could not open IMDA's or JTC's own pages for this story, so some details rest on news reports and on statements by organisations taking part. The reports we read do not explain how long camera footage will be kept, how many robots one remote operator may watch, or how incidents will be made public.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Most robot safety work looks at one machine from one maker. Daily life will be different: several robots from different companies may share the same lift lobby with a child, a wheelchair user and someone in a hurry. Shared rules can make their behaviour predictable for everyone.</p>\n<p>The reported limits match familiar ideas. A speed cap supports <a href=\"https://humasure.org/directives/#d3\">Directive 3, Physical safety</a>. An emergency stop supports <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>. A defined area and agreed conditions are examples of <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>. Testing the links to lifts and doors is part of <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>, because a hacked robot is one nobody is in charge of.</p>\n<p>For residents, some practical questions are worth asking wherever robots arrive. Where is the stop button, and may I press it? Who do I call? What does the robot record? Our <a href=\"https://humasure.org/questions-to-ask/\">list of questions to ask</a> has more.</p>"
+}

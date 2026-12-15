@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-15-what-the-ce-mark-on-a-device-tells-you",
+  "type": "explainer",
+  "slug": "what-the-ce-mark-on-a-device-tells-you",
+  "title": "What the CE mark on a robot or smart device tells you, and what it doesn't",
+  "excerpt": "The CE mark is the maker's own statement that a product meets European Union rules. It is not a quality award, and it often does not mean that an outside expert tested the product.",
+  "category": "Explainers",
+  "tags": [
+    "European Union",
+    "global",
+    "CE marking",
+    "product safety",
+    "connected devices",
+    "robots"
+  ],
+  "directives": [
+    "D9",
+    "D3",
+    "D6"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "European Union, Your Europe: CE marking",
+      "url": "https://europa.eu/youreurope/business/product-requirements/labels-markings/ce-marking/index_en.htm"
+    },
+    {
+      "title": "DIN (German Institute for Standardization): CE marking",
+      "url": "https://www.din.de/en/about-standards/standards-and-the-law/ce-marking-61878"
+    },
+    {
+      "title": "Consumer Rights Protection Centre of Latvia (PTAC): CE marking",
+      "url": "https://www.ptac.gov.lv/en/ce-marking"
+    },
+    {
+      "title": "US National Institute of Standards and Technology: Compliance FAQs, CE marking (last updated August 2022)",
+      "url": "https://www.nist.gov/node/1259256"
+    }
+  ],
+  "body_html": "<p>Turn over a toy, a charger or a robot vacuum and you may find two letters: CE. The mark appears on products far beyond Europe, and it is often mistaken for a safety award. It is useful, but it says something narrower.</p>\n<h2>What the mark means</h2>\n<p>The CE mark is a statement by the manufacturer. By adding it, the manufacturer <a href=\"https://europa.eu/youreurope/business/product-requirements/labels-markings/ce-marking/index_en.htm\">indicates that the product meets the requirements</a> set out in European Union product rules. With the mark, the product can be sold across the European Economic Area, which is the EU plus Iceland, Liechtenstein and Norway, wherever it was made.</p>\n<p>The mark is added by the manufacturer or its authorised representative. No public office hands it out. The manufacturer makes the declaration <a href=\"https://www.din.de/en/about-standards/standards-and-the-law/ce-marking-61878\">on its own responsibility</a>, according to DIN, the German standards institute.</p>\n<h2>What it does not mean</h2>\n<ul><li><strong>It is not a quality mark.</strong> Both DIN and <a href=\"https://www.ptac.gov.lv/en/ce-marking\">Latvia's consumer protection authority</a> say so plainly. It does not tell you whether a product is better or longer-lasting than another.</li>\n<li><strong>It does not mean \"made in Europe\".</strong> Products from any country can carry it.</li>\n<li><strong>It does not always mean an outside test.</strong> For many products, the manufacturer does the checking itself.</li>\n<li><strong>It is not required on everything.</strong> Only products covered by certain EU rules need it, such as toys, machinery, electrical goods, radio equipment and medical devices.</li></ul>\n<h2>When an independent body is involved</h2>\n<p>For some products, EU law requires a check by an independent organisation called a notified body. When one is required, its <a href=\"https://europa.eu/youreurope/business/product-requirements/labels-markings/ce-marking/index_en.htm\">four-digit number must appear</a> next to the CE mark.</p>\n<p>That makes the number a helpful clue. Two letters alone usually point to the maker's own assessment. Two letters and four digits point to an outside body that was involved in the process. The EU keeps a public database of these bodies, called NANDO, where you can look up who they are and which products they may assess.</p>\n<h2>The paperwork behind the letters</h2>\n<p>A manufacturer must also draw up an EU declaration of conformity and keep technical documents that support it. <a href=\"https://www.nist.gov/node/1259256\">Guidance from the US standards agency NIST</a>, written for exporters, says these papers must be kept for 10 years or for the period the relevant rule sets. National authorities can carry out checks.</p>\n<p>The declaration should tell you who takes responsibility for the product and which rules it was checked against. Many makers put it in the manual or on their website.</p>\n<h2>How to use the mark when you buy</h2>\n<ol><li>Look for the mark on the product, the packaging or the papers that come with it.</li>\n<li>Check for a four-digit number. If there is one, look it up in NANDO.</li>\n<li>Find the declaration of conformity and see which rules it lists. A product can meet electrical safety rules without that telling you anything about, for example, how it uses your data.</li>\n<li>Check that a maker or importer is named, with an address you can write to.</li>\n<li>Ask about what the mark does not tell you: how long security updates will last, how to stop the product, and what it records.</li></ol>\n<p>Other regions have their own marks and rules, so a missing CE mark on something bought outside Europe does not by itself mean that it is unsafe.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>A mark is most useful when you know who stands behind it. The CE mark is a claim that a maker has to answer for, which is the starting point of <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. For machines that move, the rules behind it deal with <a href=\"https://humasure.org/directives/#d3\">Directive 3, Physical safety</a>. Security after the sale, covered by <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>, is still worth asking about separately.</p>\n<p>The best question to ask about any label is the same everywhere: who checked this, against what, and who answers if it goes wrong? You can find more on our page of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a>.</p>"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-15-taiwan-guidelines-ai-at-work-people-decide",
+  "type": "news",
+  "slug": "taiwan-guidelines-ai-at-work-people-decide",
+  "title": "Taiwan's workplace AI guidelines: people decide, and AI alone is no reason to dismiss",
+  "excerpt": "Taiwan's Ministry of Labor published guidelines on 15 December 2026 saying AI can assist employers but people must make the final call on hiring, appraisal and dismissal.",
+  "category": "Regulation",
+  "tags": [
+    "Taiwan",
+    "Asia-Pacific",
+    "AI at work",
+    "human oversight",
+    "employment"
+  ],
+  "directives": [
+    "D9",
+    "D8",
+    "D5",
+    "D1"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Focus Taiwan (CNA): Taiwan issues workplace AI guidelines, clarifies limits on layoffs (15 December 2026)",
+      "url": "https://focustaiwan.tw/society/202612150024"
+    },
+    {
+      "title": "CNA (in Chinese): Ministry of Labor guidelines on employers' use of AI (15 December 2026)",
+      "url": "https://www.cna.com.tw/news/ahel/202612150243.aspx"
+    },
+    {
+      "title": "United Daily News (in Chinese): Employers may not adopt AI with the aim of replacing workers (15 December 2026)",
+      "url": "https://udn.com/news/story/7238/9941854"
+    },
+    {
+      "title": "PTS News (in Chinese): Ministry of Labor sets out AI labour guidelines (15 December 2026)",
+      "url": "https://news.pts.org.tw/article/840176"
+    },
+    {
+      "title": "Liberty Times (in Chinese): AI is an aid and employers keep responsibility for decisions (15 December 2026)",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5673509"
+    }
+  ],
+  "body_html": "<p>Taiwan's Ministry of Labor published guidelines on 15 December 2026 for employers who use artificial intelligence at work. The central message is that AI can assist, but people make the decisions and the employer answers for them.</p>\n<p>The ministry presented the document in Taipei together with the Ministry of Digital Affairs. Deputy Labor Minister Lee Chien-hung put it this way, <a href=\"https://focustaiwan.tw/society/202612150024\">according to Focus Taiwan</a>, the English service of Taiwan's national news agency: \"AI is merely an assistive tool, not a substitute for human decision-making.\"</p>\n<h2>Five principles</h2>\n<p>The guidelines rest on five principles, <a href=\"https://udn.com/news/story/7238/9941854\">listed by the United Daily News</a>:</p>\n<ul><li>transparency;</li><li>privacy and protection of personal data;</li><li>human decision-making and oversight;</li><li>communication and dialogue between employers and workers;</li><li>protection of employment rights, and help with finding new work.</li></ul>\n<p>In hiring, appraisal, promotion and dismissal, a person makes the final judgment and the employer carries the responsibility. <a href=\"https://ec.ltn.com.tw/article/breakingnews/5673509\">The Liberty Times reports</a> that people should also be able to call a halt to the AI where necessary.</p>\n<h2>Before and after AI arrives</h2>\n<p>Before introducing a system, employers are advised to assess the risks, tell workers about it, talk with them or their representatives, provide training and set up human oversight. Afterwards, the advice covers a way to have results reviewed by a person, data security and record keeping, management of suppliers, and regular re-evaluation, <a href=\"https://www.cna.com.tw/news/ahel/202612150243.aspx\">according to CNA</a>.</p>\n<p>The package includes a checklist, case studies and a risk-assessment template that employers can use.</p>\n<h2>What it says about dismissals</h2>\n<p>Employers cannot point to the adoption of AI alone as grounds for dismissing someone if the nature of the business has not changed. Even where it has changed, the employer must first look for another suitable position. Dismissal is the last resort.</p>\n<p>The ministry said it knows of three court rulings on AI-related dismissals in which employers relied on a change in their business. Two were decided in November 2026, both in favour of the workers, because the employers had not looked for alternative positions.</p>\n<h2>What the guidelines do not do</h2>\n<p>They are not a new law. The ministry says they explain how existing labour law applies to AI and add no new legal duties. Each dismissal dispute is still assessed on its own facts.</p>\n<p>Some points remain open. We could not open the guideline text itself, so this story relies on news reports of the ministry's press conference. Those reports do not say in detail what employers should disclose, or describe specific limits on AI monitoring of staff. An English version is planned for 2027. Union representatives <a href=\"https://news.pts.org.tw/article/840176\">told PTS News</a> they want concrete retraining and placement plans.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>A decision about someone's job should have a person behind it who can explain it and change it. That is the idea in <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>, and in <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>. The advice on personal data connects to <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>, and the ability to halt a system to <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>.</p>\n<p>The guidelines do not argue against AI at work. They describe how to bring it in with workers informed and people deciding. Anyone facing a new system at work, in any country, can ask three simple questions: what is it used for, who reviews its output, and who can overrule it? There is more on our <a href=\"https://humasure.org/ai-at-work/\">AI at work page</a>.</p>"
+}

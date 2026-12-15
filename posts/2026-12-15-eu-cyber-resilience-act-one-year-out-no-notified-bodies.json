@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-15-eu-cyber-resilience-act-one-year-out-no-notified-bodies",
+  "type": "analysis",
+  "slug": "eu-cyber-resilience-act-one-year-out-no-notified-bodies",
+  "title": "One year before EU device security rules apply in full, no outside assessors are listed",
+  "excerpt": "The EU Cyber Resilience Act applies in full on 11 December 2027. On 11 December 2026, the EU's official database showed no body yet approved to carry out its independent checks.",
+  "category": "Regulation",
+  "tags": [
+    "European Union",
+    "Europe",
+    "Cyber Resilience Act",
+    "security",
+    "connected devices",
+    "standards"
+  ],
+  "directives": [
+    "D6",
+    "D9",
+    "D10"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "European Commission, EU Transition Pathways: Guidance to support Cyber Resilience Act implementation",
+      "url": "https://transition-pathways.europa.eu/adv-man/policy/commission-publishes-guidance-support-cyber-resilience-act-implementation"
+    },
+    {
+      "title": "WeSpeakIoT: No CRA notified bodies by the EU deadline (11 December 2026)",
+      "url": "https://www.wespeakiot.com/cra-notified-bodies-deadline-smart-home/"
+    },
+    {
+      "title": "cyberresilienceact.eu (independent site): Where the Cyber Resilience Act stands on 11 December 2026 (10 December 2026)",
+      "url": "https://www.cyberresilienceact.eu/news/cra-one-year-before-full-application-11-december-2026.html"
+    },
+    {
+      "title": "Cyber Cert Labs: CRA notified bodies 2026 (updated 14 December 2026)",
+      "url": "https://www.cybercertlabs.com/case-studies/insights-cra-notified-bodies-2026/"
+    },
+    {
+      "title": "Ignys: The Cyber Resilience Act, where things stand in December 2026 (2 December 2026)",
+      "url": "https://ignys.com/blog/the-cyber-resilience-act-where-things-stand-in-december-2026/"
+    }
+  ],
+  "body_html": "<p>The European Union's main security law for connected products will apply in full on 11 December 2027. With one year to go, two pieces it depends on are still missing: approved outside assessors, and the technical standards that let many makers check their own products.</p>\n<p>The law is the Cyber Resilience Act, or CRA. It sets security requirements for products with digital elements sold in the EU, from smart locks to software. The European Commission's guidance also <a href=\"https://transition-pathways.europa.eu/adv-man/policy/commission-publishes-guidance-support-cyber-resilience-act-implementation\">covers connected machinery and industrial robots</a>. One part already works: since 11 September 2026, makers have had to report actively exploited flaws and severe security incidents.</p>\n<h2>No assessors listed on the target date</h2>\n<p>Some products will need to be examined by a \"notified body\". This is an independent organisation that a member state has approved for the job and notified to the Commission. The law asked countries to strive to have enough of them by 11 December 2026.</p>\n<p>On that day, a search of NANDO, the EU's official database of notified bodies, <a href=\"https://www.wespeakiot.com/cra-notified-bodies-deadline-smart-home/\">returned no results for the CRA</a>, according to the trade publication WeSpeakIoT. <a href=\"https://www.cybercertlabs.com/case-studies/insights-cra-notified-bodies-2026/\">Cyber Cert Labs</a>, a compliance firm, reports the same. The date was a best-efforts target, so missing it brings no penalty for countries.</p>\n<p>Work is under way. The Dutch accreditation council has given pre-accreditation to BSI Group's Dutch subsidiary, and Germany's accreditation body had <a href=\"https://www.cyberresilienceact.eu/news/cra-one-year-before-full-application-11-december-2026.html\">nine applications pending</a>. Being accredited is a step on the way, but it is not the same as being notified.</p>\n<h2>Standards are running late too</h2>\n<p>Most connected products will not need an outside assessor, because their makers may assess them themselves. For a middle group called \"important\" products, class I, self-assessment is allowed only if the maker fully applies recognised standards, common specifications or a suitable certification scheme. WeSpeakIoT says this group includes smart door locks, security cameras, baby monitors, alarm systems and routers.</p>\n<p>No standard for the CRA has yet been cited in the EU's Official Journal, the step that gives it this legal effect. A key standard on handling vulnerabilities <a href=\"https://www.cyberresilienceact.eu/news/cra-one-year-before-full-application-11-december-2026.html\">missed its 30 November 2026 delivery date</a>. Product-specific standards are now due by 31 January 2027.</p>\n<p>So for a maker of a smart lock, for example, the two most direct routes are not yet open: applying a recognised standard, or going to a notified body. It can still design the product to the law's requirements, which are already known.</p>\n<h2>What is still unknown</h2>\n<p>We do not know when the first notified body will be listed, or whether there will be enough of them during 2027. The reports we read describe the position on or before 11 December 2026, and we have not checked the database ourselves. According to Cyber Cert Labs, a Commission question-and-answer document published that day says a shortage of assessors does not excuse a maker from a required independent check.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>This is not a sign that products on sale today are unsafe, and it does not change the 2027 date. It shows that writing a rule is only the first step. Independent checking also needs trained people, agreed test methods and time.</p>\n<p>The law's aims match <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>: a hacked robot is one nobody is in charge of. Outside assessment supports <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>, because someone other than the maker has looked. Handling flaws after the sale is part of <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a>.</p>\n<p>Until the law applies in full, buyers can ask makers directly: how long will this product get security updates, how do I report a flaw, and who has tested it apart from you? Our <a href=\"https://humasure.org/security/\">security page</a> explains what good answers look like.</p>"
+}

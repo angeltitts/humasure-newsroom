@@ -1,0 +1,10 @@
+Six cyber agencies update their advice on using AI agents, adding containment
+
+Agencies from Australia, Canada, New Zealand, the UK and the US have updated their April 2026 guidance on agentic AI, adding managed AI services and a case study on keeping agents within scope.
+
+Why it matters: D1 Always stoppable, D2 Bounded autonomy, D6 Secure and supported.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: NCSC New Zealand; NCSC New Zealand; US National Security Agency.
+
+#HumanInCharge #AISafety #RobotSafety

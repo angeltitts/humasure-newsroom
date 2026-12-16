@@ -1,0 +1,10 @@
+When a person far away can control your robot: what teleoperation means
+
+Some robots can be guided by a human operator somewhere else. That can be useful, but you should know when it happens, what the operator can see and how to end it.
+
+Why it matters: D4 Honest identity, D5 Private by default, D1 Always stoppable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: US National Institute of Standards and Technology; US Occupational Safety and Health Administration; UK Information Commissioner's Office.
+
+#HumanInCharge #AISafety #RobotSafety

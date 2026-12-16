@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-16-netherlands-ai-visible-in-job-figures-no-mass-layoffs",
+  "type": "news",
+  "slug": "netherlands-ai-visible-in-job-figures-no-mass-layoffs",
+  "title": "Dutch agency sees AI in job figures for some occupations, but no mass layoffs",
+  "excerpt": "The Netherlands' employee insurance agency finds AI's mark on claims and vacancies in jobs such as customer contact and marketing. It also says its data cannot show why a person lost work.",
+  "category": "Research",
+  "tags": [
+    "Netherlands",
+    "European Union",
+    "Europe",
+    "AI at work",
+    "employment",
+    "research"
+  ],
+  "directives": [
+    "D9",
+    "D8"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "UWV (Dutch Employee Insurance Agency): Impact of AI on occupations, what we know now (report, in Dutch, 9 December 2026)",
+      "url": "https://www.uwv.nl/assets-kai/files/0d270a28-fb80-4a4d-8b2a-a34c47e49c8b/impact-van-ai-op-beroepen-wat-we-nu-weten.pdf"
+    },
+    {
+      "title": "Accountant.nl: UWV says effects of AI are becoming visible in the labour market (in Dutch, 10 December 2026)",
+      "url": "https://www.accountant.nl/nieuws/2026/12/uwv-effecten-van-ai-worden-zichtbaar-op-arbeidsmarkt/"
+    },
+    {
+      "title": "Computable: UWV says AI mainly affects ICT starters (in Dutch, 10 December 2026)",
+      "url": "https://www.computable.nl/2026/12/10/uwv-ai-raakt-vooral-ict-starter-vraag-naar-specialist-blijft/"
+    }
+  ],
+  "body_html": "<p>The Dutch agency that pays unemployment benefits says the effects of generative AI can now be seen in job figures for some occupations. It does not see a wave of mass layoffs in the office jobs where many expected one.</p>\n<p>The findings are in <a href=\"https://www.uwv.nl/assets-kai/files/0d270a28-fb80-4a4d-8b2a-a34c47e49c8b/impact-van-ai-op-beroepen-wat-we-nu-weten.pdf\">a report dated 9 December 2026</a> from UWV, the Employee Insurance Agency of the Netherlands. Generative AI means tools that produce text, images or computer code.</p>\n<h2>How the agency looked</h2>\n<p>UWV started with the 40% of occupations rated most exposed to AI on an index from the International Labour Organization, a United Nations agency. It compared unemployment benefit claims, vacancies and, in some cases, employment with those of similar occupations. Where the numbers stood out, it spoke to trade and professional bodies.</p>\n<h2>Three groups of jobs</h2>\n<ul><li><strong>Clearly affected:</strong> customer contact staff, controllers, financial analysts, advertising and marketing specialists, and creative occupations such as translators, photographers and graphic designers.</li>\n<li><strong>AI is plausible, but other causes matter too:</strong> transport planners, some secretaries, legal specialists, accountants, financial advisers and ICT workers.</li>\n<li><strong>No visible effect so far:</strong> data entry staff, general and financial administrative staff, payroll administrators and advocates (lawyers admitted to the bar).</li></ul>\n<p>For the last group, the agency suggests that the biggest step in digitalisation may have come before generative AI arrived.</p>\n<h2>What the numbers show</h2>\n<p>In marketing and advertising, unemployment benefit claims have more than doubled since late 2022, while vacancies fell by a fifth.</p>\n<p>In ICT, 3,310 people were receiving the benefit in January 2023 and 6,420 in July 2026. That is a rise of 94%, against 30% for all recipients. Even so, the report says AI will not cause mass unemployment among ICT workers in the short term, and that the technology also creates a lot of new work.</p>\n<p>Coverage of the report in the Dutch trade press says <a href=\"https://www.computable.nl/2026/12/10/uwv-ai-raakt-vooral-ict-starter-vraag-naar-specialist-blijft/\">ICT starters feel it most</a>, as classic entry-level tasks disappear while demand for experienced specialists holds up.</p>\n<h2>What is still unknown</h2>\n<p>The agency is open about the limits of its data. Benefit records do not show why a person applied. A rise in claims can also come from reorganisations, cost cutting or a weaker market, and the report says AI cannot fully explain the sharp rise in the financial sector.</p>\n<p>Employers who report a collective dismissal can give AI as a reason. None did so in the third quarter of 2026. The report also finds no clear proof that young people are hit harder than others, although some signals point that way.</p>\n<p>Some people are missing from the picture. Many creative workers are self-employed, and they can fall outside the benefit figures.</p>\n<h2>Tasks change more than jobs vanish</h2>\n<p>The report sees a shift in tasks as the main effect, with more value placed on specialist knowledge and on working with AI. An adviser at the agency made a similar point to <a href=\"https://www.accountant.nl/nieuws/2026/12/uwv-effecten-van-ai-worden-zichtbaar-op-arbeidsmarkt/\">a Dutch professional journal</a>: the challenge is jobs that change, and how workers can keep up.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Good decisions about AI at work need honest measurement. This report separates what the numbers show from what they cannot show, which helps workers, employers and governments to plan instead of guess.</p>\n<p>It also points to a gap. If an employer changes or ends a role because of AI, people should be able to find out, and someone should answer for the decision. That is the idea behind <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. And if the effects fall unevenly on certain groups, such as people starting out, <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>, applies as well.</p>\n<p>Useful questions to ask at work include: which tasks will AI take over, who decided that, how will results be checked, and what training is on offer? Our page on <a href=\"https://humasure.org/ai-at-work/\">AI at work</a> has more.</p>"
+}

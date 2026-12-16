@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-16-openai-proposes-us-agency-with-power-to-pause-ai",
+  "type": "news",
+  "slug": "openai-proposes-us-agency-with-power-to-pause-ai",
+  "title": "OpenAI proposes a US agency that could inspect and pause the most powerful AI",
+  "excerpt": "The company says AI should advance only as fast as people can control it. Its plan leaves key details open, and support in Washington is uncertain.",
+  "category": "Regulation",
+  "tags": [
+    "United States",
+    "global",
+    "frontier AI",
+    "AI safety law",
+    "independent evaluation",
+    "human oversight"
+  ],
+  "directives": [
+    "D1",
+    "D2",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Associated Press via KSAT: OpenAI's leaders are pushing for a new federal agency to regulate AI tech (15 December 2026)",
+      "url": "https://www.ksat.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/"
+    },
+    {
+      "title": "Government Executive / Nextgov/FCW: OpenAI proposes new federal agency for AI oversight (December 2026)",
+      "url": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/"
+    },
+    {
+      "title": "Anadolu Agency: OpenAI calls for new US federal agency to regulate advanced artificial intelligence (December 2026)",
+      "url": "https://www.aa.com.tr/en/world/openai-calls-for-new-us-federal-agency-to-regulate-advanced-artificial-intelligence/4160217"
+    }
+  ],
+  "body_html": "<p>OpenAI, the US company behind ChatGPT, has called for a new federal agency in the United States to oversee the most powerful AI systems. The agency could inspect how such systems are developed and stop a developer from going further until safety risks are dealt with.</p>\n<p>The company set out the idea on 15 December 2026, as chief executive Sam Altman and president Greg Brockman visited Washington to present it to Congress and the administration, <a href=\"https://www.ksat.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/\">the Associated Press reported</a>.</p>\n<h2>What the company proposes</h2>\n<p>According to news reports on the proposal, the agency would:</p>\n<ul><li>set limits on the capabilities of the most powerful AI systems;</li>\n<li>require developers to pass safety checks before moving beyond those limits;</li>\n<li>inspect AI development itself or through independent experts;</li>\n<li>hold back developers that fall short until the underlying risks are resolved.</li></ul>\n<p>It would have two aims: <a href=\"https://www.aa.com.tr/en/world/openai-calls-for-new-us-federal-agency-to-regulate-advanced-artificial-intelligence/4160217\">protecting people from serious harm</a> and making sure that many people benefit from AI. The company also wants <a href=\"https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/\">an international body</a> to help set common safety standards.</p>\n<p>The company's memo puts the principle in one line: \"AI should advance only as fast as people can control it.\"</p>\n<h2>How Washington has responded</h2>\n<p>There is little agreement in Congress on how to proceed, and the prospects for broad federal action are uncertain, the Associated Press reports. The White House did not immediately respond to the news agency. Speaking at the G20 summit in Florida, President Donald Trump said that some people love the idea and some do not, and he rejected any global system to restrict AI.</p>\n<p>OpenAI says it will keep working with California and other states in the meantime, and that it looks forward to working with the new Congress next year.</p>\n<h2>What is still unknown</h2>\n<ul><li><strong>Which systems would count.</strong> The reports we read give no definition or threshold for \"the most powerful AI systems\".</li>\n<li><strong>How a pause would work.</strong> It is not clear who would order it, on what evidence, or how a developer could challenge it.</li>\n<li><strong>Who would pay and who would inspect.</strong> Funding, structure and rules for choosing outside experts are not set out.</li>\n<li><strong>Whether a bill will follow.</strong> None of the reports mentions a legal text. The company says the details are for federal officials to decide.</li></ul>\n<p>This is a proposal from a company that the agency would oversee. That does not make it wrong, but it is a good reason for lawmakers to hear from independent researchers, smaller developers and the public as well.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>The proposal touches a question that matters far beyond the United States: who can say \"stop\", and does it work? <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>, is about people being able to halt a system. <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>, is about clear limits on what a system may do. Both ideas can apply to the development of AI as well as to its use.</p>\n<p>Checks also mean more when they are independent of the company being checked and when someone has to answer for the result. That is <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>.</p>\n<p>Whatever Congress decides, people can already ask makers of AI products the same things: who tested this, what are its limits, and who can stop it? See our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a>.</p>"
+}

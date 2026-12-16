@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-16-when-a-person-can-control-your-robot-remotely",
+  "type": "explainer",
+  "slug": "when-a-person-can-control-your-robot-remotely",
+  "title": "When a person far away can control your robot: what teleoperation means",
+  "excerpt": "Some robots can be guided by a human operator somewhere else. That can be useful, but you should know when it happens, what the operator can see and how to end it.",
+  "category": "Explainers",
+  "tags": [
+    "global",
+    "United Kingdom",
+    "United States",
+    "home robots",
+    "service robots",
+    "teleoperation",
+    "privacy"
+  ],
+  "directives": [
+    "D4",
+    "D5",
+    "D1",
+    "D6"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "US National Institute of Standards and Technology: Autonomy Levels for Unmanned Systems Framework, Volume I: Terminology (October 2008)",
+      "url": "https://www.nist.gov/document/nistsp1011-i-2-0pdf"
+    },
+    {
+      "title": "US Occupational Safety and Health Administration: Technical Manual, Section IV, Chapter 4, Industrial Robot Systems",
+      "url": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4"
+    },
+    {
+      "title": "UK Information Commissioner's Office: Consumer Internet of Things guidance, how to tell people what you are doing (11 June 2026)",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/online-tracking/guidance-for-consumer-internet-of-things-products-and-services/how-should-we-tell-people-what-we-re-doing/"
+    },
+    {
+      "title": "UK Information Commissioner's Office: Consumer Internet of Things guidance, security of personal information (11 June 2026)",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/online-tracking/guidance-for-consumer-internet-of-things-products-and-services/how-do-we-ensure-security-of-personal-information-in-iot/"
+    },
+    {
+      "title": "Frontiers in Robotics and AI: Human-machine telecollaboration and autonomous robots (13 April 2022)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9043527/"
+    }
+  ],
+  "body_html": "<p>A robot that moves around a home, shop or street may look as if it is working everything out alone. Sometimes a person is helping from another place. This is called teleoperation, or remote operation.</p>\n<p>It is not a trick or a fault in itself. But it changes who is in the room with you, so it is worth understanding.</p>\n<h2>A scale, not a switch</h2>\n<p>Robots are rarely just \"autonomous\" or \"controlled\". <a href=\"https://www.nist.gov/document/nistsp1011-i-2-0pdf\">A framework from the US standards agency NIST</a> describes a range of ways to operate a machine, from remote control, where a person steers almost all the time, to full autonomy within a defined task. Many machines sit in between.</p>\n<p>In practice, remote help often takes one of two forms:</p>\n<ul><li><strong>Direct control.</strong> A person moves the robot, using its cameras and other sensors to see.</li>\n<li><strong>Remote assistance.</strong> The robot does the moving, and a person steps in to approve a plan or solve a problem.</li></ul>\n<h2>Why it is used</h2>\n<p>Remote help keeps a human in the loop when a robot meets something new. A <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9043527/\">2022 research paper on delivery robots</a> describes systems in which operators need to step in only when necessary. The paper also notes limits: constant remote supervision is tiring work, and an operator can hardly feel the forces and movements that the robot does.</p>\n<h2>What the operator may see</h2>\n<p>To help, a remote operator usually needs some of what the robot senses. In a home, that could include rooms, faces and voices, including those of visitors who never agreed to anything.</p>\n<p>Data protection rules can apply. In the United Kingdom, the privacy regulator's guidance on smart consumer products says companies <a href=\"https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/online-tracking/guidance-for-consumer-internet-of-things-products-and-services/how-should-we-tell-people-what-we-re-doing/\">must tell users</a> why their data is used, how long it is kept and in what circumstances it is shared with other organisations. It suggests that lights or sounds could show when a product is on and using personal information. It also says makers <a href=\"https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/online-tracking/guidance-for-consumer-internet-of-things-products-and-services/how-do-we-ensure-security-of-personal-information-in-iot/\">must provide regular security updates</a>.</p>\n<p>The parts of the guidance we read do not set a specific rule on remote operators, so it is worth asking the maker directly. Rules differ in other countries.</p>\n<h2>Who has the final say</h2>\n<p>Two people should not be able to send a robot opposite commands at the same moment. The US workplace safety agency's <a href=\"https://www.osha.gov/otm/section-4-safety-hazards/chapter-4\">technical manual on industrial robots</a> describes a \"single point of control\": when a robot is being run from one control source, another source cannot override it.</p>\n<p>That manual is written for factories, not homes. The question behind it still travels well: if you are next to the robot and someone else is far away, whose command wins? For safety, the person beside the machine should always be able to stop it.</p>\n<h2>Questions to ask before you buy or use one</h2>\n<ol><li>Can a person ever control this robot or see through its cameras remotely? When?</li>\n<li>Will I be asked first, each time, and can I say no?</li>\n<li>How will I and my visitors know that someone is connected? Is there a light, a sound or a message?</li>\n<li>Who are the operators: the maker's own staff or another company? In which country?</li>\n<li>Are sessions recorded, how long are recordings kept and can I delete them?</li>\n<li>Does the stop button work while a remote operator is in control?</li>\n<li>What does the robot do if the connection drops?</li>\n<li>Does it still do its basic job if I turn remote access off?</li></ol>\n<p>Look for the answers in the privacy notice and the manual. If they are missing, ask in writing and keep the reply.</p>\n<h2>If you already have a robot</h2>\n<p>Check the app for settings named remote access, remote support, live view or expert help. Turn off what you do not use. Use a strong, unique password, switch on two-step sign-in and install updates. Keep the robot out of bedrooms and bathrooms if you are unsure what it shares.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>People should know whether they are dealing with a machine, a person, or a person working through a machine. That is <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>. What the operator can see falls under <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>, and protecting the connection from strangers falls under <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>. Above all, <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>, should hold no matter who is steering.</p>\n<p>Remote help can make robots safer and more useful. It works best when it is out in the open. You will find more on our page of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a>.</p>"
+}

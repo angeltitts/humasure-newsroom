@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-16-seoul-taxi-empty-driver-seat-safety-operator-on-board",
+  "type": "news",
+  "slug": "seoul-taxi-empty-driver-seat-safety-operator-on-board",
+  "title": "Seoul taxi runs with an empty driver's seat and a safety operator beside it",
+  "excerpt": "One self-driving taxi began carrying passengers in part of Seoul on 15 December 2026. The driver's seat is empty, a safety operator rides beside it, and a control centre watches.",
+  "category": "News",
+  "tags": [
+    "South Korea",
+    "Asia-Pacific",
+    "robotaxis",
+    "autonomous vehicles",
+    "remote monitoring",
+    "public transport"
+  ],
+  "directives": [
+    "D1",
+    "D2",
+    "D3",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Reuters via WTAQ: Driverless taxi begins service in Seoul as South Korea chases US, China",
+      "url": "https://wtaq.com/2026/12/14/driverless-taxi-begins-service-in-seoul-as-south-korea-chases-us-china/"
+    },
+    {
+      "title": "The Korea Times: Seoul to launch driverless taxis this week",
+      "url": "https://www.koreatimes.co.kr/southkorea/others/20261214/seoul-to-launch-driverless-taxis-this-week-bringing-autonomous-rides-closer-to-reality"
+    },
+    {
+      "title": "Seoul Economic Daily: Driverless robotaxis to hit Seoul's Sangam streets from Dec. 15",
+      "url": "https://en.sedaily.com/society/2026/12/13/driverless-robotaxis-to-hit-seouls-sangam-streets-from-dec"
+    },
+    {
+      "title": "Seoul Economic Daily: Driverless robotaxi starts carrying passengers in Seoul",
+      "url": "https://en.sedaily.com/business/2026/12/14/driverless-robotaxi-starts-carrying-passengers-in-seoul"
+    }
+  ],
+  "body_html": "<p>A self-driving taxi with an empty driver's seat <a href=\"https://wtaq.com/2026/12/14/driverless-taxi-begins-service-in-seoul-as-south-korea-chases-us-china/\">began operating in Seoul</a>, the capital of South Korea, on Tuesday 15 December 2026, Reuters reports. The service is small: one vehicle, one district and daytime hours only.</p>\n<p>It is also not yet a car without staff. A safety operator sits in the front passenger seat to handle emergencies.</p>\n<h2>How the service works</h2>\n<p>The operator is RideFlux, a South Korean self-driving start-up, working in a demonstration project run by the Seoul city government. The car is a Genesis GV80 fitted with RideFlux software. Passengers book through Shucle, an app from Hyundai Motor.</p>\n<ul>\n<li><strong>Where:</strong> Sangam, a media and business district in the west of the city. One report puts the zone at <a href=\"https://en.sedaily.com/business/2026/12/14/driverless-robotaxi-starts-carrying-passengers-in-seoul\">about 1.2 square kilometres</a>. Trips must start and end inside it.</li>\n<li><strong>When:</strong> weekdays from 10 a.m. to 5 p.m.</li>\n<li><strong>Who:</strong> up to <a href=\"https://www.koreatimes.co.kr/southkorea/others/20261214/seoul-to-launch-driverless-taxis-this-week-bringing-autonomous-rides-closer-to-reality\">three passengers</a>, all in the back seat.</li>\n<li><strong>Cost:</strong> free at first. The later fare has not been set.</li>\n</ul>\n<p>A second car is due this month and a third in the first quarter of 2027. The city plans a larger area in the second quarter of 2027, and aims to reach Gangnam and central Seoul in 2028.</p>\n<h2>The people behind the empty seat</h2>\n<p>Reports describe three layers of human oversight. The safety operator is in the car. Staff at a control centre follow the vehicle and its condition in real time. And on rainy or snowy days, <a href=\"https://en.sedaily.com/business/2026/12/14/driverless-robotaxi-starts-carrying-passengers-in-seoul\">a safety attendant moves into the driver's seat</a>, according to Seoul Economic Daily.</p>\n<p>That last point is a useful example of a limit set in advance. The car has been given conditions in which it may drive with the seat empty, and bad weather is not one of them.</p>\n<p>The Ministry of Land, Infrastructure and Transport granted a temporary operating permit, with conditions. The reports say it is the first in the country for an unmanned self-driving vehicle. Earlier South Korean services kept a test driver behind the wheel. Seoul's mayor, Oh Se-hoon, rode in the car and tried its remote monitoring on 30 November.</p>\n<p>RideFlux says it plans to empty the passenger seat too, but has given no date. Seoul Economic Daily notes that full driverless service <a href=\"https://en.sedaily.com/society/2026/12/13/driverless-robotaxis-to-hit-seouls-sangam-streets-from-dec\">will need safety checks and more driving data</a> first.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>The full conditions of the permit, and how long it lasts.</li>\n<li>Whether control centre staff can stop or steer the car, or only watch it.</li>\n<li>How a passenger can ask the car to stop.</li>\n<li>Who is responsible, and who pays, if something goes wrong.</li>\n<li>Which tests the car had to pass, and whether the results will be published.</li>\n</ul>\n<p>None of the reports we read mentions an incident involving the service. Most were written just before it opened, so there is little information yet on how it runs day to day.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>\"Driverless\" can mean several things. Here it means an empty driver's seat, not a car that no person is watching. Saying so plainly helps passengers decide whether to get in.</p>\n<p>A small zone, fixed hours and a weather rule are what <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>, looks like in practice: the machine acts alone only inside limits that people chose. <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>, raises the next question, because a passenger should know how to end the ride safely. And <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>, asks that someone clearly answers for the trip.</p>\n<p>Starting small and widening step by step is a sensible way to build trust. It works best when the public can see what was learned at each step. Anyone planning a ride, in Seoul or elsewhere, can start with our list of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a>.</p>"
+}

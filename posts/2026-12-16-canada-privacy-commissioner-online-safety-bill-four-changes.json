@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-16-canada-privacy-commissioner-online-safety-bill-four-changes",
+  "type": "news",
+  "slug": "canada-privacy-commissioner-online-safety-bill-four-changes",
+  "title": "Canada's privacy commissioner seeks four changes to online safety bill covering chatbots",
+  "excerpt": "Philippe Dufresne backs the aims of Bill C-34 but wants tighter limits on age-check data, clearer consent rules for intimate images and a wider view of the harm from synthetic content.",
+  "category": "Regulation",
+  "tags": [
+    "Canada",
+    "Americas",
+    "online safety",
+    "AI chatbots",
+    "privacy",
+    "age checks",
+    "children",
+    "deepfakes"
+  ],
+  "directives": [
+    "D5",
+    "D7",
+    "D4",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Office of the Privacy Commissioner of Canada: Statement to the Standing Committee on Canadian Heritage on Bill C-34 (8 December 2026)",
+      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261208/"
+    },
+    {
+      "title": "Office of the Privacy Commissioner of Canada: News release on Bill C-34 (8 December 2026)",
+      "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261208/"
+    },
+    {
+      "title": "PPC Land: Canada's privacy chief asks MPs for 4 changes to Safe Social Media Act (12 December 2026)",
+      "url": "https://ppc.land/canadas-privacy-chief-asks-mps-for-4-changes-to-safe-social-media-act/"
+    },
+    {
+      "title": "Torys LLP: Bill C-34, Canada proposes legislation to regulate social media, AI chatbot, and online services (12 June 2026)",
+      "url": "https://www.torys.com/our-latest-thinking/publications/2026/06/bill-c-34"
+    }
+  ],
+  "body_html": "<p>Canada's privacy commissioner has asked members of parliament to change four parts of Bill C-34, the Safe Social Media Act. The bill would set safety duties for social media and AI chatbot services.</p>\n<p>Philippe Dufresne <a href=\"https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261208/\">spoke to the House of Commons heritage committee</a> on 8 December 2026. He supports the bill's focus on protecting children online. His message was that safety and privacy have to be built together: they are, he said, <a href=\"https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261208/\">\"not a zero-sum game\"</a>.</p>\n<h2>The four changes</h2>\n<ol>\n<li><strong>Collect less for age checks.</strong> He wants safeguards from another bill, S-209, added to this one. They include limiting the information collected to what is strictly necessary to verify or estimate a person's age.</li>\n<li><strong>Close a gap on intimate images.</strong> A recording should not fall outside the rules only because the person had no reasonable expectation of privacy when it was made. The question should be whether they agreed to it being shared.</li>\n<li><strong>Ask for consent first.</strong> Services would have to explain, in the safety plans the bill requires, how they make sure intimate content is shared only with the consent of the people shown. That includes getting express consent before it goes online.</li>\n<li><strong>Look at more harms from synthetic content.</strong> When the new regulator judges whether labels on synthetic content are good enough, it should consider privacy, reputation, impersonation and fraud.</li>\n</ol>\n<h2>What the bill would ask of chatbots</h2>\n<p>The commissioner's statement does not discuss chatbots directly. But the bill he wants changed does cover them. A June <a href=\"https://www.torys.com/our-latest-thinking/publications/2026/06/bill-c-34\">summary by the law firm Torys</a> says operators of larger chatbot services would have to reduce the risk of harmful content and of specific harmful behaviour, and have emergency measures for crisis situations.</p>\n<p>According to Torys, harmful behaviour by a chatbot would include:</p>\n<ul>\n<li>posing as a human being;</li>\n<li>posing as a licensed professional, such as a doctor or lawyer, and giving advice people may rely on;</li>\n<li>using manipulative techniques to build emotional attachment that leads someone to withdraw from other people or from reality;</li>\n<li>encouraging self-harm or other serious physical harm.</li>\n</ul>\n<p>Chatbot services would also have to publish digital safety plans, so the third recommendation could affect them. <a href=\"https://ppc.land/canadas-privacy-chief-asks-mps-for-4-changes-to-safe-social-media-act/\">PPC Land, a trade publication, points out</a> that it is not explained how a service would get consent from a real person shown in an image that a chatbot generates.</p>\n<h2>Where the bill stands</h2>\n<p>Bill C-34 was introduced on 10 June 2026. PPC Land reports that it passed its second reading, a vote on the general idea, on 29 October 2026. A committee is now studying the details. It would still need final approval in the House of Commons and then the Senate.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>Whether the committee will accept any of the four changes.</li>\n<li>How many users a service needs before the duties apply. Torys says this is left to later regulations.</li>\n<li>Which ways of checking age would be acceptable.</li>\n</ul>\n<h2>Why it matters for staying in charge</h2>\n<p>Age checks can protect children, but they can also create new stores of sensitive data about everyone. Collecting only what is needed is the idea behind <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>.</p>\n<p>The bill's list of chatbot behaviour also touches <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>, because people should know when they are talking to a machine, and <a href=\"https://humasure.org/directives/#d7\">Directive 7, No manipulation</a>, because a product should not hold on to people by exploiting their feelings.</p>\n<p>You do not need to wait for a law to ask about these things. Our page of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> is a place to start.</p>"
+}

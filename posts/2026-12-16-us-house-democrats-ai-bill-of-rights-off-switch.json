@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-16-us-house-democrats-ai-bill-of-rights-off-switch",
+  "type": "news",
+  "slug": "us-house-democrats-ai-bill-of-rights-off-switch",
+  "title": "US House Democrats publish AI 'Bill of Rights' that asks for systems people can turn off",
+  "excerpt": "The ten-point framework of 16 December 2026 calls for shutdown ability, reviews before release and human decisions on major life matters. It is a statement of principles, not a law.",
+  "category": "Regulation",
+  "tags": [
+    "United States",
+    "Americas",
+    "AI law",
+    "frontier AI",
+    "human oversight",
+    "AI companions",
+    "children"
+  ],
+  "directives": [
+    "D1",
+    "D9",
+    "D8",
+    "D5"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Office of Hakeem Jeffries, US House of Representatives: AI Bill of Rights, A Framework for the Future (PDF)",
+      "url": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf"
+    },
+    {
+      "title": "Office of Hakeem Jeffries: Press release on the AI Bill of Rights (16 December 2026)",
+      "url": "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation"
+    },
+    {
+      "title": "Politico via Yahoo: House Democrats release principles for regulating AI",
+      "url": "https://www.yahoo.com/news/politics/articles/house-democrats-release-principles-regulating-173604347.html"
+    },
+    {
+      "title": "New York Daily News via Yahoo: Jeffries unveils plans for AI bill of rights",
+      "url": "https://www.yahoo.com/news/politics/articles/jeffries-unveils-plans-ai-bill-194600116.html"
+    }
+  ],
+  "body_html": "<p>Democrats in the US House of Representatives published a ten-point <a href=\"https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf\">\"AI Bill of Rights\"</a> on 16 December 2026. The first point says people have a right to AI systems that can be turned off.</p>\n<p>The document is a framework of principles. It creates no legal duties for companies, and it <a href=\"https://www.yahoo.com/news/politics/articles/house-democrats-release-principles-regulating-173604347.html\">does not endorse any specific bill</a>, Politico reports.</p>\n<h2>What it says about safety and control</h2>\n<p>On the most advanced models, the framework asks for:</p>\n<ul>\n<li><strong>An off switch.</strong> Developers must be able to safely control, slow, pause or shut down models and agents that pose unacceptable risks.</li>\n<li><strong>Review before release.</strong> A mandatory review with a time limit would take place before the most advanced models are put to use.</li>\n<li><strong>Outside checks.</strong> It calls for independent testing, audits and continuous monitoring, with some areas reviewed by qualified government officials and not only private auditors.</li>\n<li><strong>Prompt reporting.</strong> Serious security incidents would have to be disclosed immediately.</li>\n</ul>\n<h2>What it says about people</h2>\n<p>The framework says people must be told when AI is used to shape a major decision about work, housing, credit, education or health care. It adds: \"No American should ever be forced to accept a life-altering decision made by a machine alone.\"</p>\n<p>For children, it supports a ban on AI character companions for minors. For workers, it asks for training, bargaining rights and a say in how AI is introduced. Other points cover personal data, deepfakes, medical uses, data centres, education, government services and sharing the wealth that AI creates.</p>\n<h2>What happens next</h2>\n<p>The framework was presented by Hakeem Jeffries, the Democratic leader and speaker-designate of the House, with a party commission on AI set up a year ago. His office says <a href=\"https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation\">the House will vote on it as a resolution</a> early in the new Congress, the two-year term that begins in January 2027.</p>\n<p>A resolution of principles would not by itself bind companies. Turning the ideas into law would take separate bills. Those would need support from <a href=\"https://www.yahoo.com/news/politics/articles/jeffries-unveils-plans-ai-bill-194600116.html\">some Republican senators</a> to pass the Senate, and the president's signature. One of the drafters, Representative Valarie Foushee, told Politico she expects a package of bills within about the first 100 days.</p>\n<p>Several proposals already exist, including the draft SAFE AI Act and the FRONTIER Act. The framework does not choose between them.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>Who would carry out the reviews, and which models would count as advanced enough to need one.</li>\n<li>What an \"unacceptable risk\" is, and who could order a shutdown.</li>\n<li>How Republican leaders, the White House and AI companies will respond. The pages we read carried no reaction from them to the document.</li>\n</ul>\n<h2>Why it matters for staying in charge</h2>\n<p>This is one party's plan, and others will have their own views on how to govern AI. The questions it raises are practical ones that go beyond party or country.</p>\n<p>Can the system be stopped? That is <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>. Has someone independent checked it, and who answers when it causes harm? That is <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. Can a person review a decision that changes someone's life? That is part of <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>.</p>\n<p>A promise that an AI system can be switched off means most when it has been tested, with the results open to view. Whatever lawmakers decide, people can put the same points to companies today, using our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a>.</p>"
+}

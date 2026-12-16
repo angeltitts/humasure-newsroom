@@ -1,0 +1,10 @@
+India's central bank: an AI agent should be stoppable from outside the agent
+
+Voluntary guidance from the Reserve Bank of India says finance firms should limit what AI agents may do, keep a separate way to stop them, and offer customers a non-AI channel.
+
+Why it matters: D1 Always stoppable, D2 Bounded autonomy, D4 Honest identity.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Reserve Bank of India; MediaNama; Let's Data Science.
+
+#HumanInCharge #AISafety #RobotSafety #AIRegulation #India

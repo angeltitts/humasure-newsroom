@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-17-us-survey-fewer-than-half-tested-stopping-ai-agents",
+ "type": "analysis",
+ "slug": "us-survey-fewer-than-half-tested-stopping-ai-agents",
+ "title": "US survey: fewer than half of firms using AI agents have tested stopping them",
+ "excerpt": "A KPMG survey of 300 decision-makers at large US public companies finds 60% confident they could shut an AI agent down, but only 45% have tried it in a drill.",
+ "category": "Research",
+ "tags": [
+  "United States",
+  "AI agents",
+  "AI at work",
+  "kill switch",
+  "AI governance"
+ ],
+ "directives": [
+  "D1",
+  "D9",
+  "D2"
+ ],
+ "names_companies": true,
+ "incident": false,
+ "sources": [
+  {
+   "title": "KPMG: Fewer than half of public companies using AI agents have tested whether they can stop them (14 December 2026)",
+   "url": "https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html"
+  },
+  {
+   "title": "International Accounting Bulletin via Yahoo Finance: KPMG finds gaps in autonomous AI controls at US companies (15 December 2026)",
+   "url": "https://finance.yahoo.com/news/kpmg-finds-gaps-autonomous-ai-115836194.html"
+  },
+  {
+   "title": "European Commission AI Act Service Desk: Article 12, Record-keeping",
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-12"
+  }
+ ],
+ "body_html": "<p>Many large US companies believe they could stop an AI agent that misbehaves. Fewer have checked. That is the main finding of <a href=\"https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html\">a survey published by the accounting and advisory firm KPMG</a> on 14 December 2026.</p>\n<p>An AI agent is software that can take steps toward a goal, such as sending messages or changing records, with limited human input. KPMG surveyed 300 people who make decisions about AI at US public companies with more than $1 billion in annual revenue. It says 48% use agentic or autonomous AI.</p>\n<h2>Confidence and testing are different things</h2>\n<p>Among companies using agentic AI, the firm reports:</p>\n<ul><li>60% are confident they could shut down an agent that behaves unexpectedly;</li>\n<li>45% have tested that ability in a live or simulated drill;</li>\n<li>40% have not tested it, and 15% are unsure.</li></ul>\n<p>Christian Peo, KPMG's US vice chair for audit and assurance, put it briefly: \"Confidence is not a substitute for control.\"</p>\n<h2>Records and lists are patchy too</h2>\n<p>The survey also asked about the paperwork behind AI, as <a href=\"https://finance.yahoo.com/news/kpmg-finds-gaps-autonomous-ai-115836194.html\">a trade publication also reported</a>. One-third of respondents keep complete, auditable records of what their agents do, and 54% are confident they could reconstruct an agent's actions for an investigation. Some 49% keep an inventory of their AI systems and uses.</p>\n<p>Suppliers are another gap. KPMG says 83% of companies use AI software, models or platforms from third parties, while 51% assess the risks those suppliers bring.</p>\n<p>Records like these are becoming a legal matter in some places. In the European Union, <a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-12\">Article 12 of the AI Act</a> says high-risk AI systems must be technically able to record events automatically throughout their lifetime. That law does not set rules for US companies' purely domestic use, but it shows where expectations are heading for systems sold in Europe.</p>\n<h2>How to read the numbers</h2>\n<p>This is one survey, and it has limits:</p>\n<ul><li>It covers large US public companies only. It says nothing about smaller firms or other countries.</li>\n<li>The questions about agents apply only to companies that use them. If 48% of the 300 do, that is roughly 144 respondents by our arithmetic.</li>\n<li>The release does not give the survey dates, the margin of error or how people were chosen. It does not define a \"drill\" or say what counts as shutting an agent down.</li>\n<li>KPMG sells AI governance and assurance services, so it has a commercial interest in the subject.</li></ul>\n<p>The answers are also self-reported. We read KPMG's release and press coverage, not the full report.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>A stop control that has never been used is a belief, not a fact. <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a> asks for a stop that works when someone needs it, and the only way to know is to try. Fire drills exist for the same reason.</p>\n<p>Records matter just as much. Without them, nobody can say with confidence what an agent did or who should answer for it, which is the subject of <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. A list of which agents exist, and what each may do, is the starting point for <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>.</p>\n<h2>Questions any organisation can ask</h2>\n<ul><li>Who is allowed to stop this agent, and can they do it outside office hours?</li>\n<li>When did we last test the stop, and how long did it take?</li>\n<li>What happens to half-finished tasks when the agent stops?</li>\n<li>Could we show, step by step, what it did yesterday?</li></ul>\n<p>Our <a href=\"https://humasure.org/ai-at-work/\">AI at work</a> and <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> pages have more.</p>"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "2026-12-17-what-an-activity-log-tells-you-about-ai-or-a-robot",
+ "type": "explainer",
+ "slug": "what-an-activity-log-tells-you-about-ai-or-a-robot",
+ "title": "What an activity log can tell you about an AI system or robot",
+ "excerpt": "A good log shows what a system did, when, and who stepped in. Here is what makes one useful, what EU rules ask for, and what to check on your own devices.",
+ "category": "Explainers",
+ "tags": [
+  "global",
+  "European Union",
+  "Australia",
+  "activity logs",
+  "AI agents",
+  "robots"
+ ],
+ "directives": [
+  "D9",
+  "D5",
+  "D6",
+  "D1"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "European Commission AI Act Service Desk: Article 12, Record-keeping",
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-12"
+  },
+  {
+   "title": "European Commission AI Act Service Desk: Article 19, Automatically generated logs",
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-19"
+  },
+  {
+   "title": "IAPP: The EU AI Act deadline moved. The record-keeping obligation did not (9 December 2026)",
+   "url": "https://iapp.org/news/a/the-eu-ai-act-deadline-moved-the-record-keeping-obligation-did-not"
+  },
+  {
+   "title": "Machinery Regulation (EU) 2023/1230, consolidated text (copy hosted by IBF Solutions)",
+   "url": "https://www.ibf-solutions.com/fileadmin/dateidownloads/machinery-regulation-2023-1230-consolidated-version.pdf"
+  },
+  {
+   "title": "EU-OSHA: Regulation 2023/1230/EU, machinery",
+   "url": "https://osha.europa.eu/es/legislation/directive/regulation-20231230eu-machinery"
+  },
+  {
+   "title": "Australian Signals Directorate: Best practices for event logging and threat detection",
+   "url": "https://www.cyber.gov.au/business-government/detecting-responding-to-threats/event-logging/best-practices-event-logging-threat-detection"
+  }
+ ],
+ "body_html": "<p>When an AI agent changes a booking or a robot stops halfway across a room, the first question is simple: what happened? An activity log is the record that can answer it. It is a list of events, written by the system as it works, with the time of each one.</p>\n<p>Logs are not exciting. But without one, people are left with guesses and memories.</p>\n<h2>What a useful log contains</h2>\n<p>For an AI agent or a robot, a helpful record answers five questions:</p>\n<ul><li><strong>What</strong> did it do, or try to do?</li>\n<li><strong>When</strong> did it happen?</li>\n<li><strong>Who or what</strong> asked for it: a person, a schedule or another system?</li>\n<li><strong>What was allowed</strong> at that moment, and was an approval given?</li>\n<li><strong>Did a person step in,</strong> for example to stop it or correct it?</li></ul>\n<p>Security agencies give similar advice for computer systems in general. <a href=\"https://www.cyber.gov.au/business-government/detecting-responding-to-threats/event-logging/best-practices-event-logging-threat-detection\">Guidance published by the Australian Signals Directorate</a>, Australia's cyber security agency, recommends an accurate timestamp, an identifier for the device, the user where appropriate, and the command that was carried out. It also advises keeping clocks synchronised, so that records from different systems can be compared.</p>\n<h2>A log must be hard to change</h2>\n<p>A record that anyone can edit proves little. The Australian guidance says logs should be protected from unauthorised changes and deletion, and that only people with a justified need should have permission to alter them. It suggests keeping them backed up and apart from the systems they describe.</p>\n<p>The same idea applies to AI agents. If an agent can rewrite its own history, the history is not independent evidence.</p>\n<h2>What European Union rules ask for</h2>\n<p>Two EU laws deal with this directly. Under <a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-12\">Article 12 of the AI Act</a>, high-risk AI systems must be technically able to record events automatically over their lifetime. <a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-19\">Article 19</a> says providers must keep the logs they control for a suitable period of at least six months, unless other law says otherwise.</p>\n<p>These duties do not apply yet. According to <a href=\"https://iapp.org/news/a/the-eu-ai-act-deadline-moved-the-record-keeping-obligation-did-not\">an article published by a privacy professionals’ association</a>, they start on 2 December 2027 for stand-alone high-risk systems and on 2 August 2028 for AI built into regulated products.</p>\n<p>For machines, including many robots, the EU's <a href=\"https://www.ibf-solutions.com/fileadmin/dateidownloads/machinery-regulation-2023-1230-consolidated-version.pdf\">Machinery Regulation</a> <a href=\"https://osha.europa.eu/es/legislation/directive/regulation-20231230eu-machinery\">applies from 20 January 2027</a>. Its safety requirements (Annex III, section 1.2.1) call for a tracing log of interventions and of safety software versions, available for five years after an upload. Where control systems can change their own behaviour, data on safety-related decisions made by software-based safety systems must be kept for one year. These records are meant for authorities checking that a machine meets the rules, not for owners to browse.</p>\n<h2>Logs and privacy pull in two directions</h2>\n<p>A log of a home robot can also be a log of a home: when people are in, which rooms they use, what they say. More detail is not always better. A sensible design records what the machine did, keeps as little as possible about the people around it, and deletes records when they are no longer needed.</p>\n<h2>What to check on your own devices and apps</h2>\n<ul><li>Look for a page called activity, history or events. If there is none, ask the maker what is recorded.</li>\n<li>Check whether it shows actions, or only conversations.</li>\n<li>Find out how long records are kept, who can see them, and how to delete them.</li>\n<li>See whether you can download a copy. If something goes wrong, save it before you reset the device.</li>\n<li>At work, ask who reviews the logs, and how often.</li></ul>\n<h2>What a log cannot do</h2>\n<p>A log shows what was recorded, not everything that happened. It may not explain why an AI system made a choice. And it does not stop anything: it helps people understand events afterwards, while a working stop control helps them act at the time.</p>\n<h2>Why it matters for staying in charge</h2>\n<p><a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a> means someone answers for what a system does, and answering requires evidence. Protecting that evidence belongs to <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>, and limiting what it says about people belongs to <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>. Together with a stop that works (<a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>), a clear record lets people correct a system instead of guessing about it.</p>\n<p>You can add \"may I see the log?\" to our list of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a>.</p>"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-17-south-korea-police-ai-principles-people-decide",
+ "type": "news",
+ "slug": "south-korea-police-ai-principles-people-decide",
+ "title": "South Korea's police adopt AI principles: people make the final decision",
+ "excerpt": "Ten articles tell officers not to accept AI results uncritically, and require human review before decisions that seriously affect people's basic rights.",
+ "category": "Regulation",
+ "tags": [
+  "South Korea",
+  "Asia-Pacific",
+  "policing",
+  "human oversight",
+  "public services"
+ ],
+ "directives": [
+  "D9",
+  "D1",
+  "D8",
+  "D5"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "Asia Economy: National Police Agency sets AI ethics principles, with full text (16 December 2026, in Korean)",
+   "url": "https://view.asiae.co.kr/article/2026121608102929652"
+  },
+  {
+   "title": "Financial News: police set AI ethics principles (16 December 2026, in Korean)",
+   "url": "https://www.fnnews.com/news/202612152211261802"
+  },
+  {
+   "title": "Kyunghyang Shinmun: police say final responsibility for investigations lies with people (16 December 2026, in Korean)",
+   "url": "https://www.khan.co.kr/article/202612162055005/"
+  }
+ ],
+ "body_html": "<p>South Korea's National Police Agency announced a set of ethics principles for its use of artificial intelligence on 16 December 2026. The document has a preamble and ten articles, <a href=\"https://view.asiae.co.kr/article/2026121608102929652\">published in full by a Korean news outlet</a>. Its central rule is that final judgment and responsibility stay with people.</p>\n<p>The principles cover all AI used in police work, whatever the technology and however independently it operates. This article is based on Korean-language reports, which we have summarised in our own words.</p>\n<h2>What the principles say</h2>\n<ul><li><strong>People decide.</strong> Officers should not accept AI results uncritically. Decisions with a major effect on basic rights need enough human review and a final human judgment.</li>\n<li><strong>People can object.</strong> When AI is used in a decision that seriously affects someone's rights, duties or safety, the police should explain the main grounds. The person should be able to give their view or object.</li>\n<li><strong>Openness.</strong> The purpose, scope and main functions of AI systems should be disclosed, unless the law prevents it.</li>\n<li><strong>Fairness.</strong> Bias in data and algorithms should be kept to a minimum, with regular checks for unjust discrimination.</li>\n<li><strong>Privacy.</strong> Only the minimum personal data should be collected, and AI must not be used for unjust surveillance.</li>\n<li><strong>Safety and security.</strong> Risks should be identified in advance, errors checked continuously, and systems protected from attack and unauthorised access.</li>\n<li><strong>Redress.</strong> The agency should have arrangements to establish responsibility for harm caused by AI and to help the people affected.</li></ul>\n<h2>An example from an investigation</h2>\n<p><a href=\"https://www.fnnews.com/news/202612152211261802\">Reports of the announcement</a> give a practical case. If an AI system analyses information about a suspect, an officer should not simply adopt the result. The officer should weigh it against objective evidence and the facts.</p>\n<p>The question is a live one. <a href=\"https://www.khan.co.kr/article/202612162055005/\">One report</a> says the police already use AI to analyse links between crimes quickly and to help prepare evidence documents. A chatbot for public enquiries is planned, as is a patrol car whose cameras would spot weapons, fires or people who have collapsed, to support the officers on the scene.</p>\n<h2>How it was prepared</h2>\n<p>Work on the draft began last year. The agency is reported to have compared international standards, consulted outside experts and the national AI strategy committee, gathered views from ministries and carried out a human rights impact assessment. The text adapts the government's general AI ethics principles to police work, and also calls for regular staff training.</p>\n<h2>What is still unknown</h2>\n<p>All police bodies and staff are expected to follow the principles. However, the preamble describes them as values and criteria for judgment, not as detailed operating rules. The reports we read mention no penalty for breaking them and no outside body that would check compliance.</p>\n<p>They also do not say how officers should record that they reviewed an AI result, or when detailed instructions might follow. We have not seen the agency's own release, only press reports and the text they reproduce.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Police decisions can affect a person's liberty, so it matters that someone can be asked to explain them. Keeping the final judgment with a person reflects <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. Regular checks for discrimination reflect <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>, and collecting only the data that is needed reflects <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>.</p>\n<p>The hard part is practice. A person who signs off an AI result without the time or information to question it is not really deciding. Anyone whose case involves AI, with any public service, can reasonably ask three things: was AI used, who reviewed the result, and how do I object?</p>\n<p>Our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> page has more.</p>"
+}

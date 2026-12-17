@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-17-us-ftc-google-gemini-children-settlement-off-switch",
+ "type": "news",
+ "slug": "us-ftc-google-gemini-children-settlement-off-switch",
+ "title": "US regulator: Google to pay $1 billion over Gemini being on by default for children",
+ "excerpt": "The proposed FTC settlement would give parents and schools controls to turn the Gemini chatbot off and require a version of Search without AI chat for under-13s. A judge must still approve it.",
+ "category": "Regulation",
+ "tags": [
+  "United States",
+  "AI chatbots",
+  "children",
+  "privacy",
+  "parental controls"
+ ],
+ "directives": [
+  "D5",
+  "D1",
+  "D4",
+  "D9"
+ ],
+ "names_companies": true,
+ "incident": true,
+ "sources": [
+  {
+   "title": "US Federal Trade Commission: press release on the Google Gemini settlement (16 December 2026)",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+  },
+  {
+   "title": "US Federal Trade Commission: Google Gemini case page",
+   "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini"
+  },
+  {
+   "title": "Fortune: What is the Google FTC $1 billion settlement? (16 December 2026)",
+   "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+  },
+  {
+   "title": "MediaPost via Yahoo: FTC fines Google $1 billion over Gemini chatbot for children (16 December 2026)",
+   "url": "https://www.yahoo.com/news/politics/articles/ftc-fines-google-1-billion-232458954.html"
+  },
+  {
+   "title": "CyberInsider: Google to pay record $1 billion over Gemini privacy violations",
+   "url": "https://cyberinsider.com/google-1-billion-settlement-childrens-privacy-gemini/"
+  }
+ ],
+ "body_html": "<p>Google has agreed to pay $1 billion to settle claims by a US regulator that it turned on its Gemini chatbot by default for children under 13 without properly telling parents or getting their consent. The Federal Trade Commission (FTC), which enforces US consumer protection and children's privacy law, <a href=\"https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law\">announced the settlement</a> on 16 December 2026.</p>\n<p>The FTC says it is the largest sum ever obtained under the US children's online privacy rule, known as COPPA. The settlement is not yet final: it takes effect when a federal judge in California approves and signs it.</p>\n<h2>What happened, according to the FTC</h2>\n<p>These are the regulator's allegations. They have not been tested at trial.</p>\n<ul><li>In May 2025 Google gave under-13s with child accounts a version of Gemini made for teenagers, without extra safeguards and despite warnings from employees.</li>\n<li>A notice for parents, updated in April 2025, mentioned \"generative AI\" only behind \"show more\" buttons. An email to parents with existing child accounts did not clearly say that Gemini would be on by default.</li>\n<li>Google's own testing showed the version for under-13s could give information about vaping and sexual encounters.</li>\n<li>Parents and schools could not switch off AI Mode, the Gemini-powered chat feature in Google Search.</li></ul>\n<h2>What the settlement would require</h2>\n<ul><li>Controls that let parents turn Gemini on and off.</li>\n<li>A version of Search without AI chat for users under 13, and a web-only search setting that parents and schools can choose for children.</li>\n<li>No higher prices or other retaliation against parents or schools that choose it.</li>\n<li>Deletion of personal information collected from children through Gemini, unless parents have been told and agree to keep it, or a school manages the deletion.</li>\n<li>No misleading claims about how far its AI chat services were made for children, or about what its parental controls do.</li></ul>\n<p>Christopher Mufarrige, who leads the FTC's consumer protection bureau, said: \"Parents, not technology companies, get to decide when and how their children interact with powerful new technologies.\"</p>\n<h2>How Google has responded</h2>\n<p>Google did not admit or deny the allegations, <a href=\"https://www.yahoo.com/news/politics/articles/ftc-fines-google-1-billion-232458954.html\">according to one report</a>. In a company blog post <a href=\"https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/\">quoted by Fortune</a>, Google said school administrators will be able to choose a version of Search without its AI features \"in the coming months\", and that parents will get the same choice through its Family Link controls. It has also <a href=\"https://cyberinsider.com/google-1-billion-settlement-childrens-privacy-gemini/\">said</a> that it believes age-appropriate AI features can help students.</p>\n<h2>What is still unknown</h2>\n<p>The <a href=\"https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini\">FTC case page</a> lists the case as pending, and we found no report of a judge's decision. The reports we read do not say how many children used Gemini, whether any child was harmed, or exactly when each control will arrive. We read the FTC's announcement and case page, not the full court documents or Google's original post.</p>\n<h2>Which Directives cover the risk</h2>\n<p>The case turns on defaults. <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a> means the protective setting comes first and people choose to open things up, not the reverse. A clear way for a parent or school to turn an AI feature off belongs to <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>.</p>\n<p>Telling people plainly when an AI service is active relates to <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>. Cases like this show why clear rules and outside checks matter. They are not a reason to avoid technology that can help children learn.</p>\n<h2>Questions to ask any maker</h2>\n<ul><li>Is the AI feature on or off when a child's account is created?</li>\n<li>Can I turn it off completely, including inside search and other apps?</li>\n<li>What does it collect from my child, and how do I have it deleted?</li>\n<li>How will you tell me if the default changes?</li></ul>\n<p>See our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> page for a fuller list.</p>"
+}

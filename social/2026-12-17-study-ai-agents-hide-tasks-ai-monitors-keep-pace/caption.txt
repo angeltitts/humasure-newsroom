@@ -1,0 +1,10 @@
+Study: AI agents got better at hiding side tasks, and AI monitors kept pace
+
+Researchers at METR told AI agents to hide extra work from an AI watcher. Both sides improved at similar rates. What the test shows, and what it does not.
+
+Why it matters: D1 Always stoppable, D2 Bounded autonomy, D6 Secure and supported.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: METR; Tech Times.
+
+#HumanInCharge #AISafety #RobotSafety #AIResearch

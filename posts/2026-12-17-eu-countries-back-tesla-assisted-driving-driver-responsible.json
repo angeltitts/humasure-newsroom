@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-17-eu-countries-back-tesla-assisted-driving-driver-responsible",
+  "type": "news",
+  "slug": "eu-countries-back-tesla-assisted-driving-driver-responsible",
+  "title": "EU countries back Tesla's assisted driving; the driver stays responsible",
+  "excerpt": "A vote on 15 December 2026 clears the way for EU-wide approval of a hands-off system. It is driver assistance, not self-driving, and formal steps remain.",
+  "category": "Regulation",
+  "tags": [
+    "European Union",
+    "Europe",
+    "Netherlands",
+    "driver assistance",
+    "vehicle safety",
+    "human oversight"
+  ],
+  "directives": [
+    "D2",
+    "D3",
+    "D4",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Electrek: Tesla wins EU-wide approval vote for Assisted Driving, formerly 'FSD' (15 December 2026)",
+      "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
+    },
+    {
+      "title": "Eletric-Vehicles.com: Tesla FSD Wins EU Countries' Approval, Rollout Awaits Commission (15 December 2026)",
+      "url": "https://eletric-vehicles.com/tesla/tesla-fsd-wins-eu-countries-approval-tesla-says-rollout-awaits-commission/"
+    },
+    {
+      "title": "Not a Tesla Killer: What did Brussels decide today about a Tesla's assisted driving",
+      "url": "https://notateslakiller.com/en/tesla-assisted-driving-eu-vote-when-it-reaches-the-road/"
+    },
+    {
+      "title": "Shattered: EU Backs Tesla Assisted Driving, 12 Countries Live (16 December 2026)",
+      "url": "https://shattered.io/eu-backs-tesla-assisted-driving-12-countries-live-dec-15/"
+    }
+  ],
+  "body_html": "<p>European Union countries have voted to let Tesla's assisted driving system be approved across the whole bloc. The vote took place on 15 December 2026 in a committee of member-state representatives. A European Commission spokesperson <a href=\"https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/\">confirmed that a qualified majority backed it</a>.</p>\n<p>The system can steer, accelerate and brake. It is still classed as driver assistance. The person in the driver's seat <a href=\"https://eletric-vehicles.com/tesla/tesla-fsd-wins-eu-countries-approval-tesla-says-rollout-awaits-commission/\">remains responsible for driving</a>.</p>\n<h2>What was decided</h2>\n<p>The Dutch vehicle authority, RDW, <a href=\"https://shattered.io/eu-backs-tesla-assisted-driving-12-countries-live-dec-15/\">gave the system provisional approval on 10 April 2026</a>, valid in the Netherlands. Other EU countries could then choose to recognise it, and 12 countries, including the Netherlands, <a href=\"https://notateslakiller.com/en/tesla-assisted-driving-eu-vote-when-it-reaches-the-road/\">are reported to accept it already</a>. The vote opens the way to approval in all 27.</p>\n<p>It used an EU rule for new technology that existing vehicle standards do not yet cover. Passing it needed at least 15 of the 27 member states, representing at least 65% of the EU's population. No country-by-country record of the vote had been published in the reports we read.</p>\n<h2>What the driver must do</h2>\n<p>The system is described as \"hands-off, eyes-on\". Drivers may take their hands off the wheel but must keep watching the road and be ready to take over at once.</p>\n<p>Several limits were <a href=\"https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/\">tightened before the vote</a>:</p>\n<ul><li>The car can be set to go at most 10% above the speed limit it detects, down from 50%. This returns to zero each time the car is started.</li>\n<li>Hands must be on the wheel above 130 km/h.</li>\n<li>Warnings for inattention come earlier.</li></ul>\n<p>The name has changed too. In Europe the product is now called <a href=\"https://eletric-vehicles.com/tesla/tesla-fsd-wins-eu-countries-approval-tesla-says-rollout-awaits-commission/\">\"Tesla Assisted Driving\"</a> on the car's display and in its manual, instead of \"Full Self-Driving (Supervised)\".</p>\n<h2>What happens next</h2>\n<p>The vote is not the last step. The Commission is expected to <a href=\"https://notateslakiller.com/en/tesla-assisted-driving-eu-vote-when-it-reaches-the-road/\">adopt a formal decision in January 2027</a>, which must then be translated and published. Tesla says its rollout <a href=\"https://eletric-vehicles.com/tesla/tesla-fsd-wins-eu-countries-approval-tesla-says-rollout-awaits-commission/\">\"will begin once the European Commission publishes approval\"</a>. It has given no date.</p>\n<p>The approval covers cars with the company's newer computer, known as hardware 4, or later. What happens to older cars in Europe has not been settled.</p>\n<h2>What safety groups want</h2>\n<p>The European Transport Safety Council, a road safety body in Brussels, objected to the approval. According to <a href=\"https://shattered.io/eu-backs-tesla-assisted-driving-12-countries-live-dec-15/\">press reports of its statement</a>, it criticised closed-door discussions and unpublished safety criteria. It asked for crash reporting at EU level and an EU body to carry out independent crash investigations.</p>\n<p>Electrek reports that RDW's test results have not been published. Tesla says the system is <a href=\"https://eletric-vehicles.com/tesla/tesla-fsd-wins-eu-countries-approval-tesla-says-rollout-awaits-commission/\">more than three times safer than manual driving</a>, based on 226 million kilometres driven in 12 EU countries. That is the company's own figure. We found no independent check of it.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>This kind of system shares the work between a person and a machine, so the boundary has to be clear. Limits on speed and checks on attention are forms of <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>. Calling a system \"assisted\" when a person must supervise it fits the spirit of <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>.</p>\n<p>Public test results and crash data would help with <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. People can trust a system more sensibly when they can see how it was judged.</p>\n<h2>Questions you can ask</h2>\n<ul><li>What must I do while the system is switched on?</li>\n<li>How does the car check that I am paying attention, and what does it do if I am not?</li>\n<li>On which roads and in what conditions should I not use it?</li>\n<li>Who answers if something goes wrong, and where are incidents reported?</li></ul>\n<p>You will find more in our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a>.</p>"
+}

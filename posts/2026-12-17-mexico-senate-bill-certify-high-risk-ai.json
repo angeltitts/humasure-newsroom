@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-17-mexico-senate-bill-certify-high-risk-ai",
+  "type": "news",
+  "slug": "mexico-senate-bill-certify-high-risk-ai",
+  "title": "Mexico: Senate bill would require certification for high-risk AI",
+  "excerpt": "Six senators have proposed a general AI law with human supervision, a public authority and certification for high-risk systems. It is a bill, not yet law.",
+  "category": "Regulation",
+  "tags": [
+    "Mexico",
+    "Latin America",
+    "AI law",
+    "certification",
+    "human oversight",
+    "high-risk AI"
+  ],
+  "directives": [
+    "D1",
+    "D8",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Mobile Time Latinoamérica: Senado presenta iniciativa de Ley General de Inteligencia Artificial en México (15 December 2026)",
+      "url": "https://mobiletime.la/noticias/15/12/2026/ley-general-de-inteligencia-artificial/"
+    },
+    {
+      "title": "El Economista via Yahoo Noticias: Iniciativa del Senado propone certificar la IA de alto riesgo (12 December 2026)",
+      "url": "https://es-us.noticias.yahoo.com/iniciativa-senado-propone-certificar-ia-003136714.html"
+    },
+    {
+      "title": "DPL News: Senado mexicano propone Ley General de Inteligencia Artificial (14 December 2026)",
+      "url": "https://dplnews.com/senado-mexicano-propone-ley-general-de-inteligencia-artificial/"
+    },
+    {
+      "title": "Sinergia TV: Sector tecnológico pide ajustes a la iniciativa de Ley de Inteligencia Artificial (15 December 2026)",
+      "url": "https://www.sinergiatv.com/post/sector-tecnol%C3%B3gico-pide-ajustes-a-la-iniciativa-de-ley-de-inteligencia-artificial"
+    }
+  ],
+  "body_html": "<p>Mexico's Senate has begun work on a general law for artificial intelligence. Six senators <a href=\"https://mobiletime.la/noticias/15/12/2026/ley-general-de-inteligencia-artificial/\">presented the bill on 10 December 2026</a>. It would require AI systems judged to be high-risk to be registered, assessed, supervised by people and certified.</p>\n<p>It is a proposal, not a law. The bill has gone to Senate committees, which must study it and write a report before any vote. One trade publication <a href=\"https://dplnews.com/senado-mexicano-propone-ley-general-de-inteligencia-artificial/\">expects the debate to run through 2027</a>.</p>\n<h2>What counts as high-risk</h2>\n<p>The bill looks at how a system is used, not only at the technology. A new national authority would <a href=\"https://mobiletime.la/noticias/15/12/2026/ley-general-de-inteligencia-artificial/\">weigh how much the system influences a decision</a> and how serious and foreseeable the harm could be. Sensitive areas include health, education, public security, justice, employment, financial services and critical infrastructure.</p>\n<p>Operators of high-risk systems would have to assess the system's effects on people, enter it in a national register, set up human supervision and obtain certification.</p>\n<p>Some uses would be banned outright. One example is <a href=\"https://es-us.noticias.yahoo.com/iniciativa-senado-propone-certificar-ia-003136714.html\">mass biometric identification in public spaces in real time</a>, unless there is a court order and a clear legal basis.</p>\n<h2>What people could ask for</h2>\n<p>According to <a href=\"https://mobiletime.la/noticias/15/12/2026/ley-general-de-inteligencia-artificial/\">Mobile Time's account of the text</a>, people affected by a decision could:</p>\n<ul><li>find out whether AI was used, and how far a person was involved;</li>\n<li>ask for an explanation;</li>\n<li>ask for a review by someone with the power to confirm, change or correct the decision.</li></ul>\n<p>That last point matters. A review only helps if the reviewer can actually change the outcome.</p>\n<h2>Enforcement and timing</h2>\n<p>The authority could suspend a system or take it off the market if no milder measure works. The largest fines reported are <a href=\"https://mobiletime.la/noticias/15/12/2026/ley-general-de-inteligencia-artificial/\">about 37.5 million Mexican pesos</a>, for the most serious breaches, such as using a banned application.</p>\n<p>Certification would not start straight away. It would <a href=\"https://es-us.noticias.yahoo.com/iniciativa-senado-propone-certificar-ia-003136714.html\">apply only once official technical guidelines exist</a>. High-risk systems already in use would then have 540 days to be certified, or 730 days in regulated financial services.</p>\n<h2>What industry says</h2>\n<p>The internet industry association AIMX supports a law based on risk but has <a href=\"https://www.sinergiatv.com/post/sector-tecnol%C3%B3gico-pide-ajustes-a-la-iniciativa-de-ley-de-inteligencia-artificial\">asked for changes</a>. It wants foreign certificates recognised where they are equivalent, a simpler and cheaper route for small firms, and recognition of ISO/IEC 42001, the international standard for managing AI. It also warns that mandatory certification could delay projects in finance and health.</p>\n<h2>What is not yet known</h2>\n<ul><li><strong>Who would certify.</strong> The reports we read do not name a certifying body. AIMX's comments, as reported, point out that Mexico has no accredited bodies for this work yet.</li>\n<li><strong>What the tests would be.</strong> The technical guidelines have still to be written.</li>\n<li><strong>Whether operators must be able to stop a system.</strong> The reports mention human supervision, but do not describe a specific stop or override duty.</li>\n<li><strong>The final wording.</strong> Committees can change the bill. This article relies on press reports of it; we were not able to open the Senate's own document.</li></ul>\n<h2>Why it matters for people staying in charge</h2>\n<p>The bill links two ideas: a system should be checked before it affects people's lives, and a named person or body should answer for it afterwards. The second is <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. The right to a real review supports <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>.</p>\n<p>Human supervision is closest to <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>. Supervision works best when the person watching can also pause or overrule the system, so that detail is worth following as committees do their work.</p>\n<p>Wherever you live, you can already put similar points to a company that uses AI to make decisions about you. Our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> are a place to start.</p>"
+}

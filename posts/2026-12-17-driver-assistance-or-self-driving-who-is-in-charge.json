@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-17-driver-assistance-or-self-driving-who-is-in-charge",
+  "type": "explainer",
+  "slug": "driver-assistance-or-self-driving-who-is-in-charge",
+  "title": "Driver assistance or self-driving? How to tell who is in charge of the car",
+  "excerpt": "A car that steers itself is not always a self-driving car. The six levels of automation, in plain words, and what each one asks of you.",
+  "category": "Explainers",
+  "tags": [
+    "global",
+    "United Kingdom",
+    "United States",
+    "Australia",
+    "driver assistance",
+    "self-driving vehicles",
+    "road safety"
+  ],
+  "directives": [
+    "D4",
+    "D2",
+    "D1",
+    "D9"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "US National Highway Traffic Safety Administration: Automated Vehicle Safety",
+      "url": "https://www.nhtsa.gov/vehicle-safety/automated-vehicle-safety"
+    },
+    {
+      "title": "Queensland Government: Levels of automation",
+      "url": "https://qld.gov.au/transport/projects/cavi/automated-vehicles/levels-of-automation"
+    },
+    {
+      "title": "CCAM: New DCAS regulation adopted by UNECE (18 December 2024)",
+      "url": "https://www.ccam.eu/new-dcas-regulation-adopted-by-unece/"
+    },
+    {
+      "title": "UK Department for Transport: Protecting marketing terms, consultation outcome (updated 7 July 2026)",
+      "url": "https://www.gov.uk/government/consultations/automated-vehicles-protecting-marketing-terms/outcome/automated-vehicles-protecting-marketing-terms-consultation-outcome"
+    },
+    {
+      "title": "UK Department for Transport: Public understanding of vehicle automation terms (March 2026)",
+      "url": "https://assets.publishing.service.gov.uk/media/69c6444778ca1aa5a636096f/what-does-it-mean-public-understanding-of-vehicle-automation-terms.pdf"
+    }
+  ],
+  "body_html": "<p>Many new cars can steer, brake and keep their distance from the car in front. Some let you take your hands off the wheel. That does not mean the car is driving itself.</p>\n<p>The useful question is simple: while the system is on, who is the driver? If the answer is you, everything you would normally do behind the wheel still applies.</p>\n<h2>Six levels, one dividing line</h2>\n<p>Engineers and regulators around the world use a scale from 0 to 5. The <a href=\"https://www.nhtsa.gov/vehicle-safety/automated-vehicle-safety\">US road safety agency, NHTSA</a>, describes it like this:</p>\n<ul><li><strong>Level 0:</strong> you drive. The car may warn you or brake in an emergency.</li>\n<li><strong>Level 1:</strong> you drive. The car helps with steering, or with speed, but not both together.</li>\n<li><strong>Level 2:</strong> you drive. The car helps with steering and speed together.</li>\n<li><strong>Level 3:</strong> the system drives while it is on, but you must be able to take over when it asks.</li>\n<li><strong>Level 4:</strong> the system drives within a limited area. No human driver is needed there.</li>\n<li><strong>Level 5:</strong> the system could drive on any road, in all conditions.</li></ul>\n<p>The line that matters most falls between Level 2 and Level 3. Below it, the car is helping you. The <a href=\"https://qld.gov.au/transport/projects/cavi/automated-vehicles/levels-of-automation\">government of Queensland, Australia</a>, puts it plainly: at Levels 0 to 2, \"you are driving whenever these driver support features are engaged\".</p>\n<p>NHTSA says the highest level that consumers can buy today still needs a driver's full attention. Level 4 vehicles do exist, but as services such as driverless taxis in set areas.</p>\n<h2>Why \"hands-off\" can mislead</h2>\n<p>Hands-off is not the same as attention-off. A Level 2 car may allow you to lift your hands and still expect you to watch the road every second.</p>\n<p>International rules reflect this. A United Nations regulation on \"driver control assistance systems\", in force since September 2024, says the driver keeps responsibility and must keep watching the road and the system. According to <a href=\"https://www.ccam.eu/new-dcas-regulation-adopted-by-unece/\">a summary by a European automated-driving project</a>, cars must warn drivers who stop paying attention. Makers must also explain the system's limits in their advertising as well as in the manual.</p>\n<h2>The words are confusing, and that is a safety issue</h2>\n<p>Names can suggest more than a system can do. The UK government commissioned <a href=\"https://assets.publishing.service.gov.uk/media/69c6444778ca1aa5a636096f/what-does-it-mean-public-understanding-of-vehicle-automation-terms.pdf\">a survey of 2,186 adults</a>, carried out in March 2025. Around half either wrongly believed that cars able to drive themselves could already be bought in the UK, or did not know. Some of the most confident people were also more likely to be mistaken.</p>\n<p>The UK has decided to act on this. Under <a href=\"https://www.gov.uk/government/consultations/automated-vehicles-protecting-marketing-terms/outcome/automated-vehicles-protecting-marketing-terms-consultation-outcome\">new marketing rules</a>, terms such as \"self-driving\" and \"driverless\" may be used only for vehicles officially authorised or listed as able to drive themselves. The rules were expected to take effect on 7 January 2027.</p>\n<h2>How to check your own car</h2>\n<ol><li><strong>Read the manual, not only the name.</strong> Look for the words \"driver assistance\", \"supervised\" or \"you must\".</li>\n<li><strong>Find out what it asks of you.</strong> Hands on the wheel, eyes on the road, or both?</li>\n<li><strong>Learn how to take over.</strong> Know how to switch it off, and practise somewhere quiet.</li>\n<li><strong>Know its limits.</strong> Check what the maker says about bad weather, road works and faded lane markings.</li>\n<li><strong>Learn the warnings.</strong> Know what the sounds and lights mean, and what the car does if you do not respond.</li>\n<li><strong>Check after updates.</strong> Software can change how a feature behaves.</li>\n<li><strong>Check local law.</strong> Rules on hands-off driving, and on who is responsible, differ between countries.</li></ol>\n<p>If you borrow or rent a car, do the same before you set off. A feature with a familiar name may work differently in another model.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>A machine should be clear about what it is and what it can do. That is <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>. It should act alone only within tested limits, which is <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>. And you should always be able to take back control, which is <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>.</p>\n<p>Assistance features can make driving easier. They work best when everyone in the car knows who the driver is. For other products that act on their own, see our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a>.</p>"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-18-netherlands-human-approval-alone-not-enough-for-ai-tools",
+  "type": "news",
+  "slug": "netherlands-human-approval-alone-not-enough-for-ai-tools",
+  "title": "Netherlands: human approval alone is not enough to keep AI tools in check",
+  "excerpt": "The Dutch cyber security centre says organisations should also limit AI tools technically, because the action a person approves can differ from the one the tool carries out.",
+  "category": "News",
+  "tags": [
+    "Netherlands",
+    "European Union",
+    "AI agents",
+    "security",
+    "human oversight"
+  ],
+  "directives": [
+    "D2",
+    "D6",
+    "D1",
+    "D9"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Nationaal Cyber Security Centrum (Netherlands): Gebruik van AI vergroot het aanvalsoppervlak (report dated 15 December 2026, Dutch)",
+      "url": "https://www.ncsc.nl/artificial-intelligence-ai/gebruik-van-ai-vergroot-het-aanvalsoppervlak"
+    },
+    {
+      "title": "UK National Cyber Security Centre: Managing the cyber risk of agentic AI (20 August 2026)",
+      "url": "https://www.ncsc.gov.uk/blogs/managing-the-cyber-risk-of-agentic-ai"
+    },
+    {
+      "title": "UK National Cyber Security Centre: Prompt injection is not SQL injection (8 December 2025)",
+      "url": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection"
+    }
+  ],
+  "body_html": "<p>Asking a person to approve what an AI tool does is a common safeguard. The Dutch government's cyber security centre says it should not be the only one. In <a href=\"https://www.ncsc.nl/artificial-intelligence-ai/gebruik-van-ai-vergroot-het-aanvalsoppervlak\">advice accompanying a report dated 15 December 2026</a>, it tells organisations to limit AI tools technically as well.</p>\n<p>The advice comes from the Nationaal Cyber Security Centrum (NCSC), part of the Netherlands' Ministry of Justice and Security. It is guidance for organisations, not a new law.</p>\n<h2>Why approval can fall short</h2>\n<p>An approval step works only if the person sees what will really happen. The centre warns that <a href=\"https://www.ncsc.nl/artificial-intelligence-ai/gebruik-van-ai-vergroot-het-aanvalsoppervlak\">the action someone approves can differ from the action the tool then performs</a>.</p>\n<p>Its advice, translated from Dutch, is short: <a href=\"https://www.ncsc.nl/artificial-intelligence-ai/gebruik-van-ai-vergroot-het-aanvalsoppervlak\">&quot;Do not rely only on human approval, but also limit AI tools technically.&quot;</a></p>\n<p>A technical limit does not depend on anyone noticing a problem. If a tool has no permission to delete files or send payments, a mistaken click on “approve” cannot give it that power.</p>\n<h2>Three places where risk grows</h2>\n<p>The centre says the number of Dutch companies using AI has <a href=\"https://www.ncsc.nl/artificial-intelligence-ai/gebruik-van-ai-vergroot-het-aanvalsoppervlak\">more than doubled in a year</a>. It considers it very likely that growing use will keep widening the “attack surface”, meaning the points where an attacker could get in. It describes three layers: the data a tool can see, the access it holds and the actions it can take.</p>\n<p>Among the risks it lists:</p>\n<ul><li>staff using AI tools their organisation does not know about;</li><li>stolen access tokens or keys, where changing a password may not be enough to end the access;</li><li>hidden instructions in material the AI tool reads, known as indirect prompt injection.</li></ul>\n<h2>What it recommends</h2>\n<ul><li>Map all AI tools, agents and integrations, and manage their identities as you would manage user accounts.</li><li>Give each one only the rights it needs.</li><li>Check AI-generated code before using it.</li><li>Monitor how tools and sensitive data are used.</li><li>Combine human approval with technical limits.</li></ul>\n<p>It does not recommend a ban. The centre advises organisations to <a href=\"https://www.ncsc.nl/artificial-intelligence-ai/gebruik-van-ai-vergroot-het-aanvalsoppervlak\">make safe use possible</a>, because banning AI tools pushes staff towards options the organisation cannot see.</p>\n<h2>Others have reached a similar view</h2>\n<p>The United Kingdom's separate National Cyber Security Centre gave related advice in August 2026. For higher-risk uses, it recommends <a href=\"https://www.ncsc.gov.uk/blogs/managing-the-cyber-risk-of-agentic-ai\">human oversight alongside technically enforced controls</a>. It also says organisations should be able to halt an agent immediately, including by cutting its network access.</p>\n<p>In December 2025 the UK centre explained why limits matter: today's language models <a href=\"https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection\">do not reliably separate instructions from data</a>, so hidden instructions may never be fully prevented. The aim is to reduce the chance and the impact.</p>\n<h2>What we do not know</h2>\n<p>We read the Dutch centre's web page, not the full report it links to, which contains more detailed measures. The page does not say how often approved actions have differed from performed ones.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>This is not an argument for taking people out of the process. It is an argument for giving them better support. Limits set in advance are what <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>, is about. A way to halt the tool is <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>. Managing access and watching for misuse belong to <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>, and a clear record of who approved what supports <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>.</p>\n<p>If you use an AI tool that asks for your approval, three questions help:</p>\n<ul><li>Does the request show exactly what will happen, to which file, person or account?</li><li>What can the tool never do, even if I click “approve”?</li><li>Can I see afterwards what it actually did?</li></ul>\n<p>Our pages on <a href=\"https://humasure.org/security/\">security</a> and <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> have more.</p>"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-18-robot-lawnmower-children-pets-wildlife-safety-guide",
+  "type": "guide",
+  "slug": "robot-lawnmower-children-pets-wildlife-safety-guide",
+  "title": "Robot lawnmowers around children, pets and wildlife: a safety guide",
+  "excerpt": "A robot mower is a moving machine with blades that works without you beside it. What the international standard covers, why some cities ban night mowing, and simple habits that help.",
+  "category": "Explainers",
+  "tags": [
+    "global",
+    "Germany",
+    "home robots",
+    "physical safety",
+    "wildlife"
+  ],
+  "directives": [
+    "D3",
+    "D1",
+    "D2",
+    "D10"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "IEC 60335-2-107, edition 2.2: safety of robotic battery powered electrical lawnmowers (public preview)",
+      "url": "https://cdn.standards.iteh.ai/samples/22781/5a3587899c0a41f2abc7a835723a11cf/IEC-60335-2-107-2017.pdf"
+    },
+    {
+      "title": "City of Bonn: Use of robotic lawnmowers at night prohibited (November 2026)",
+      "url": "https://www.bonn.de/pressemitteilungen/november-2026/einsatz-von-maehrobotern-in-der-nacht-verboten.php?loc=en"
+    },
+    {
+      "title": "City of Chemnitz: general decree on night-time mowing (12 June 2025)",
+      "url": "https://www.chemnitz.de/en/unsere-stadt/ordnung-und-sicherheit/allgemeinverfuegungen/naechtliches-maehverbot-1"
+    },
+    {
+      "title": "City of Cologne: Nächtliches Verbot für Mähroboter in Köln (1 October 2024, German)",
+      "url": "https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/27055/index.html"
+    }
+  ],
+  "body_html": "<p>A robot lawnmower is one of the few home robots that carries blades. It is designed to work on its own, which is the point of owning one. It also means that the most useful safety decisions are made before it starts: when it runs, where it can go and who might be there.</p>\n<h2>What the international standard covers</h2>\n<p>The International Electrotechnical Commission (IEC), which writes standards for electrical products, has <a href=\"https://cdn.standards.iteh.ai/samples/22781/5a3587899c0a41f2abc7a835723a11cf/IEC-60335-2-107-2017.pdf\">a safety standard for battery-powered robotic lawnmowers</a>, IEC 60335-2-107. Its public preview shows that it deals with:</p>\n<ul><li>a manual stop, and how quickly the blades must stop turning;</li><li>sensors that respond when the mower is lifted, tilted or meets an obstruction;</li><li>tests using a probe shaped like a child's foot, both standing and kneeling;</li><li>the working area and the boundary that keeps the mower inside it;</li><li>a “disabling device”, such as a code entered on a keypad, that must be used before the mower will operate;</li><li>warnings, markings and what the instruction manual must say.</li></ul>\n<p>A standard describes what a design is tested for. It does not mean a mower can be left running among playing children. We read the public preview, not the full paid text, so we do not quote its limits or test values.</p>\n<h2>Children and pets</h2>\n<ul><li><strong>Keep them off the lawn while it runs.</strong> Sensors are a back-up, not a substitute for distance.</li><li><strong>Schedule it for when the garden is empty,</strong> and change the schedule when routines change, such as in school holidays or when guests visit.</li><li><strong>Learn the stop control first.</strong> Every adult at home should know where it is and have tried it.</li><li><strong>Use the code or lock,</strong> so that a child cannot start the mower. Keep the app on adult phones only.</li><li><strong>Clear the grass.</strong> Check for toys, cables, stones and sleeping pets before each run.</li></ul>\n<h2>Why night mowing is a problem</h2>\n<p>Small wild animals cannot read a schedule. Hedgehogs look for food at dusk and at night, and <a href=\"https://www.bonn.de/pressemitteilungen/november-2026/einsatz-von-maehrobotern-in-der-nacht-verboten.php?loc=en\">curl up instead of running away</a>, the German city of Bonn explains. Chemnitz, also in Germany, says robot mowers <a href=\"https://www.chemnitz.de/en/unsere-stadt/ordnung-und-sicherheit/allgemeinverfuegungen/naechtliches-maehverbot-1\">do not detect small animals before touching them</a>.</p>\n<p>On 16 November 2026 Bonn's city council banned robot mowers <a href=\"https://www.bonn.de/pressemitteilungen/november-2026/einsatz-von-maehrobotern-in-der-nacht-verboten.php?loc=en\">from half an hour before sunset until half an hour after sunrise</a>. <a href=\"https://www.chemnitz.de/en/unsere-stadt/ordnung-und-sicherheit/allgemeinverfuegungen/naechtliches-maehverbot-1\">Chemnitz</a> and <a href=\"https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/27055/index.html\">Cologne</a> use the same hours. Bonn says technical solutions to protect hedgehogs are not yet fully developed.</p>\n<p>Rules differ from place to place, so check with your local authority. Even where there is no rule, mowing in daylight is a simple choice that helps. Look under hedges and in long grass before you start.</p>\n<h2>Before you lift, clean or store it</h2>\n<ul><li>Stop the mower and switch it fully off, as the manual describes, before you turn it over or touch the blades.</li><li>Follow the manual on cleaning, blade changes and winter storage.</li><li>Test the stop control at the start of each season. If the blades do not stop as the manual says they should, stop using the mower and contact the maker.</li><li>Check that the boundary is still right after any change to the garden.</li><li>Install safety updates, and find out how long the maker will provide them.</li></ul>\n<h2>Questions to ask before you buy</h2>\n<ul><li>Which safety standard was it tested to, and who did the testing?</li><li>What happens when it is lifted, tilted or bumps into something?</li><li>Can I limit its hours, and will it keep to them if the internet connection is lost?</li><li>How long will spare blades, batteries and updates be available?</li></ul>\n<h2>Why it matters for people staying in charge</h2>\n<p>A robot mower shows several <a href=\"https://humasure.org/directives/\">Humasure Directives</a> at work in an ordinary garden. Blades and sensors are a matter of <a href=\"https://humasure.org/directives/#d3\">Directive 3, Physical safety</a>. The stop control is <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>. The boundary and the schedule are <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>: the machine works alone, but only where and when you decide. Care from season to season is <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a>.</p>\n<p>You can find more in our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a>.</p>"
+}

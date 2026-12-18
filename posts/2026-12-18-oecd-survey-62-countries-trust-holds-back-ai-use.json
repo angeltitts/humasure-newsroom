@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-18-oecd-survey-62-countries-trust-holds-back-ai-use",
+  "type": "news",
+  "slug": "oecd-survey-62-countries-trust-holds-back-ai-use",
+  "title": "Survey in 62 countries: privacy and bias worries hold back deeper AI use",
+  "excerpt": "Most adults in many richer countries have tried generative AI, but few rely on it daily for work. An OECD paper says trust concerns are the barrier named most often there.",
+  "category": "Research",
+  "tags": [
+    "global",
+    "OECD",
+    "trust",
+    "research",
+    "AI at work"
+  ],
+  "directives": [
+    "D5",
+    "D7",
+    "D8",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "OECD: AI adoption is widespread but still shallow (11 December 2026)",
+      "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html"
+    },
+    {
+      "title": "RePEc: abstract and publication record for OECD Artificial Intelligence Papers No. 71",
+      "url": "https://ideas.repec.org/p/oec/comaaa/71-en.html"
+    },
+    {
+      "title": "OECD Economic Outlook, Volume 2026 Issue 2: Adopting artificial intelligence",
+      "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html"
+    },
+    {
+      "title": "CEO Magazine Poland: Americans more concerned about AI than Germans and Japanese (11 December 2026)",
+      "url": "https://ceo.com.pl/en/ai-concerns-us-germany-japan-oecd-56182/"
+    }
+  ],
+  "body_html": "<p>People in many countries have tried AI, but far fewer lean on it for work that matters most. In richer countries, the reason AI users give most often for holding back is trust. That is the picture in <a href=\"https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html\">a paper published on 11 December 2026</a> by the OECD, an intergovernmental organisation that researches economic policy for its mostly high-income member countries.</p>\n<p>The paper draws on a new survey covering 62 countries. The OECD carried it out <a href=\"https://ceo.com.pl/en/ai-concerns-us-germany-japan-oecd-56182/\">with Google and the polling company Ipsos</a>, according to CEO Magazine Poland, which reports 71,652 respondents. Google sells AI products, which is worth knowing when reading the results.</p>\n<h2>Wide use, but shallow</h2>\n<ul><li>In most OECD countries, <a href=\"https://ideas.repec.org/p/oec/comaaa/71-en.html\">60% to 75% of adults</a> use generative AI, the kind that produces text, images or other content.</li><li>On average, only <a href=\"https://ideas.repec.org/p/oec/comaaa/71-en.html\">6% of adults</a> in OECD countries use it every day for work.</li><li>Only <a href=\"https://ideas.repec.org/p/oec/comaaa/71-en.html\">20% of employed respondents</a> use it for their core tasks.</li></ul>\n<h2>What holds people back</h2>\n<p>In advanced economies, concerns linked to trust, such as data privacy and bias or manipulation, are <a href=\"https://ideas.repec.org/p/oec/comaaa/71-en.html\">the most frequently reported barriers</a> to using AI more intensively. In lower-income countries, a lack of training and limited digital access matter more.</p>\n<p>That difference matters. A privacy control does little for someone with no reliable connection, and a training course does not settle a worry about where personal data goes.</p>\n<h2>Feelings differ sharply by country</h2>\n<p>Among people with an opinion, <a href=\"https://ceo.com.pl/en/ai-concerns-us-germany-japan-oecd-56182/\">59.8% in the United States</a> said their concerns about AI outweigh their optimism. The figure was 56.2% in the United Kingdom, 40.5% in Germany and 31.9% in Japan. The OECD average was 39.9%, so across the OECD as a whole optimists were ahead.</p>\n<p>Experience and attitude go together. Across OECD countries, <a href=\"https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html\">87% of daily users</a> were more excited than concerned, compared with 30% of people who do not use AI.</p>\n<p>That does not show that using AI makes people trust it. People who already feel positive may simply be more likely to use it. CEO Magazine reports that the authors say the survey cannot settle which comes first.</p>\n<h2>What we do not know</h2>\n<ul><li>We read the abstract, the OECD chapter in part and a press report, not the full paper. The country figures on concern come from the press report.</li><li>We did not find details of how people were interviewed.</li><li>The answers are self-reported, and the country figures leave out people who were undecided.</li><li>We found no result on whether people felt able to stop, correct or overrule an AI system.</li></ul>\n<h2>Why it matters for people staying in charge</h2>\n<p>Hesitation can be a reasonable response to unanswered questions. People who ask where their data goes are asking about <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>. Those who worry about being steered or treated unfairly are asking about <a href=\"https://humasure.org/directives/#d7\">Directive 7, No manipulation</a>, and <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>.</p>\n<p>For makers, the finding is useful: trust is named as a practical barrier, so clear answers about data, bias and responsibility may matter as much as new features. The survey does not test that directly.</p>\n<p>For everyone else, it is fair to want those answers before relying on AI for something important. Our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> are a place to start, and <a href=\"https://humasure.org/ai-at-work/\">AI at work</a> covers the workplace.</p>"
+}

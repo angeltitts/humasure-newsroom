@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-18-brazil-ai-bill-fast-tracked-vote-possible-21-december",
+  "type": "news",
+  "slug": "brazil-ai-bill-fast-tracked-vote-possible-21-december",
+  "title": "Brazil fast-tracks its AI bill, with a vote possible on 21 December",
+  "excerpt": "The Chamber of Deputies approved urgent handling on 16 December 2026. The Senate's version includes a right to human review. The Chamber's final text was not yet public in the sources we read.",
+  "category": "Regulation",
+  "tags": [
+    "Brazil",
+    "Latin America",
+    "AI law",
+    "human review",
+    "high-risk AI"
+  ],
+  "directives": [
+    "D9",
+    "D8",
+    "D4",
+    "D7"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Agência Câmara (Chamber of Deputies, Brazil): Plenário aprova urgência para cinco projetos de lei (16 December 2026, Portuguese)",
+      "url": "https://www.camara.leg.br/noticias/1330391-plenario-aprova-urgencia-para-cinco-projetos-de-lei-acompanhe"
+    },
+    {
+      "title": "NX1: Câmara pode votar na segunda-feira projeto que regulamenta a inteligência artificial (17 December 2026, Portuguese)",
+      "url": "https://nx1.com.br/2026/12/17/camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial/"
+    },
+    {
+      "title": "BRA 1, crediting Agência Câmara: Câmara pode votar na segunda-feira projeto que regulamenta a IA (18 December 2026, Portuguese)",
+      "url": "https://www.bra1.com.br/tecnologia/id-752296/camara_pode_votar_na_segunda_feira_projeto_que_regulamenta_a_inteligencia_artificial"
+    },
+    {
+      "title": "Antihype: Marco legal da IA tem urgência aprovada na Câmara (16 December 2026, Portuguese)",
+      "url": "https://antihype.com.br/c/ia/marco-legal-ia-camara-aprova-urgencia-pl-2338/"
+    },
+    {
+      "title": "Agência Senado (Federal Senate, Brazil): Senado aprova regulamentação da inteligência artificial (10 December 2024, Portuguese)",
+      "url": "https://www12.senado.leg.br/noticias/materias/2024/12/10/senado-aprova-regulamentacao-da-inteligencia-artificial-texto-vai-a-camara"
+    }
+  ],
+  "body_html": "<p>Brazil's main artificial intelligence bill has moved onto a faster track. On 16 December 2026 the Chamber of Deputies, the lower house of Congress, <a href=\"https://www.camara.leg.br/noticias/1330391-plenario-aprova-urgencia-para-cinco-projetos-de-lei-acompanhe\">approved urgent handling</a> for the bill, known as PL 2338/2023. A vote on the bill itself could come as soon as Monday, 21 December.</p>\n<p>Urgency does not make the bill law. It lets the full Chamber vote sooner. The request passed by <a href=\"https://antihype.com.br/c/ia/marco-legal-ia-camara-aprova-urgencia-pl-2338/\">298 votes to 154, with two abstentions</a>, according to the Brazilian technology site Antihype.</p>\n<h2>What happens next</h2>\n<p>The bill had been on the agenda for Thursday, 17 December, but a joint session of Congress ran long. Senate president Davi Alcolumbre <a href=\"https://nx1.com.br/2026/12/17/camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial/\">said the vote should move to Monday</a>, the news site NX1 reported. A report on 18 December <a href=\"https://www.bra1.com.br/tecnologia/id-752296/camara_pode_votar_na_segunda_feira_projeto_que_regulamenta_a_inteligencia_artificial\">gave the same date</a>. This is a plan, and the date has already slipped.</p>\n<p>If deputies change the text the Senate approved, <a href=\"https://antihype.com.br/c/ia/marco-legal-ia-camara-aprova-urgencia-pl-2338/\">it goes back to the Senate</a>. If they do not, it goes to the president to be signed.</p>\n<h2>What the Senate's version says</h2>\n<p>The Senate <a href=\"https://www12.senado.leg.br/noticias/materias/2024/12/10/senado-aprova-regulamentacao-da-inteligencia-artificial-texto-vai-a-camara\">passed its text on 10 December 2024</a>. According to the Senate's news agency, that version would:</p>\n<ul><li>require that people are told when they are interacting with an AI system;</li><li>give people affected by high-risk systems a right to an explanation, a right to contest a decision and a right to have a human review it;</li><li>treat uses such as hiring and dismissal, student selection, medical diagnosis and autonomous vehicles as high risk;</li><li>ban certain uses, including techniques that exploit people's vulnerabilities to cause harm, and autonomous weapons;</li><li>require AI-generated text, images, audio and video to carry an identifier;</li><li>allow fines of up to 50 million Brazilian reais, or 2% of group revenue, for each violation.</li></ul>\n<p>High-risk systems would also need human supervision by people able to step in. Where that is shown to be impossible or disproportionate, <a href=\"https://www12.senado.leg.br/noticias/materias/2024/12/10/senado-aprova-regulamentacao-da-inteligencia-artificial-texto-vai-a-camara\">effective alternative measures would be required instead</a>.</p>\n<h2>What is disputed</h2>\n<p>Seventy business and other organisations asked on 14 December for the Chamber's new text to be <a href=\"https://antihype.com.br/c/ia/marco-legal-ia-camara-aprova-urgencia-pl-2338/\">published 15 days before any vote</a>, along with a public hearing. Payment to authors and artists whose work is used to train AI is also contested. Supporters of urgency, including the deputy who filed the request, Rodrigo Gambale, say rules are needed to protect people from fraud and deepfakes.</p>\n<p>Who should enforce the law is another open point. The Senate text gives the coordinating role to the national data protection authority, the ANPD.</p>\n<h2>What is still unknown</h2>\n<ul><li><strong>The final text.</strong> As of 16 December, the bill's rapporteur, Deputy Aguinaldo Ribeiro, had not filed his report, Antihype said. The points above describe the Senate's version and may change.</li><li><strong>The vote.</strong> We found no official agenda confirming 21 December.</li><li><strong>AI agents and robots.</strong> The summaries we read mention autonomous vehicles, but do not say how the bill would treat AI agents or household robots.</li></ul>\n<h2>Why it matters for people staying in charge</h2>\n<p>A right to human review means a decision made by software does not have to be the last word. That supports <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>, and a named regulator with the power to act supports <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. Telling people they are dealing with AI is <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>, and limits on exploiting vulnerability relate to <a href=\"https://humasure.org/directives/#d7\">Directive 7, No manipulation</a>.</p>\n<p>For people in Brazil, the thing to watch is whether those rights survive in the Chamber's version, and who will be responsible for upholding them.</p>"
+}

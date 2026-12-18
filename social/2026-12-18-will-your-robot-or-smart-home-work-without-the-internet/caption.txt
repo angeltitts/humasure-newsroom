@@ -1,0 +1,10 @@
+Will your robot or smart home still work without the internet?
+
+Locks, alarms and home robots can depend on a distant server. Here is how to find out what still works offline, and how to keep control by hand.
+
+Why it matters: D1 Always stoppable, D6 Secure and supported, D3 Physical safety.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Canadian Centre for Cyber Security; ETSI EN 303 645 V2.1.1.
+
+#HumanInCharge #AISafety #RobotSafety

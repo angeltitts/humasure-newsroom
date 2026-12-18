@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-18-will-your-robot-or-smart-home-work-without-the-internet",
+  "type": "guide",
+  "slug": "will-your-robot-or-smart-home-work-without-the-internet",
+  "title": "Will your robot or smart home still work without the internet?",
+  "excerpt": "Locks, alarms and home robots can depend on a distant server. Here is how to find out what still works offline, and how to keep control by hand.",
+  "category": "Explainers",
+  "tags": [
+    "global",
+    "Canada",
+    "smart home",
+    "home robots",
+    "connected devices",
+    "outages"
+  ],
+  "directives": [
+    "D1",
+    "D6",
+    "D3",
+    "D10"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Canadian Centre for Cyber Security: Preparing for a digital disruption (ITSAP.10.009) (December 2026)",
+      "url": "https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009"
+    },
+    {
+      "title": "ETSI EN 303 645 V2.1.1: Cyber Security for Consumer Internet of Things: Baseline Requirements (June 2020)",
+      "url": "https://orrick.com/-/media/public/files/insights/2024/en_303645v020101p.pdf"
+    }
+  ],
+  "body_html": "<p>Many connected products do part of their work on a company's servers, not inside the device. When your internet connection drops, or the company's service does, some keep going, some lose features and some stop responding to the app.</p>\n<p>You can find out which kind you own in a few minutes, before it matters.</p>\n<h2>What good design looks like</h2>\n<p>ETSI, a European standards body, publishes a baseline for the security of consumer connected devices. <a href=\"https://orrick.com/-/media/public/files/insights/2024/en_303645v020101p.pdf\">Section 5.9</a> of the 2020 edition covers outages. It says devices should keep operating and stay \"locally functional\" when they lose network access, and should recover cleanly when power returns.</p>\n<p>The word is \"should\", so this is a recommendation, not a strict requirement. Do not assume a product follows it. There is a newer edition of the standard, and we have not compared its wording on this point.</p>\n<h2>Try it: the ten-minute offline test</h2>\n<p>Canada's national cyber security agency advises households to <a href=\"https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009\">turn off Wi-Fi and mobile data</a> and see what still works, including alarms and locks. Pick a calm time, stay at home and have your physical keys in your hand. Then check:</p>\n<ul><li><strong>Locks and doors.</strong> Can you get in and out without the app?</li>\n<li><strong>Alarms.</strong> Does the alarm still sound? Does it still alert anyone outside the home?</li>\n<li><strong>Heating and lights.</strong> Do the wall controls work?</li>\n<li><strong>Robots.</strong> Does the stop button on the robot itself work? Does the robot finish its task, pause or wait for a signal?</li>\n<li><strong>Passwords and manuals.</strong> Can you open them without a connection?</li></ul>\n<p>Turn everything back on and check that each device reconnects with its settings unchanged.</p>\n<p><strong>Do not run this test on medical, care or emergency-call equipment.</strong> Ask the provider what happens in an outage, and what the backup is.</p>\n<h2>Test the stop control first</h2>\n<p>For anything that moves, one answer matters more than the rest. If the only way to stop a robot is an app, and the app needs the internet, then a lost connection takes away your control.</p>\n<p>Look for a physical button or switch on the machine, try it as the manual describes, and show everyone in the home where it is. If you cannot find one, ask the maker how to stop the robot with no connection.</p>\n<h2>Keep a way to do it by hand</h2>\n<p>The Canadian guidance suggests <a href=\"https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009\">keeping physical keys</a> and instructions for running devices in manual mode. Print the instructions or save them on your phone. It also suggests keeping power banks charged, since a battery you can rely on is part of being able to use a backup.</p>\n<h2>During an outage</h2>\n<ul><li><strong>Leave settings alone.</strong> The guidance says to <a href=\"https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009\">avoid changing settings or resetting equipment</a> unless your provider tells you to.</li>\n<li><strong>Keep security on.</strong> Do not switch off protections to get back online, and be suspicious of anyone who asks you to.</li>\n<li><strong>Check who is calling.</strong> Scammers can use an outage as a cover story. Look up contact details yourself.</li></ul>\n<h2>Less connection can also be safer</h2>\n<p>Some devices do not need the internet to do their job. The same guidance recommends <a href=\"https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009\">turning off remote and internet access</a> for devices that do not need it. Check first that the device will still receive security updates, or plan how you will install them.</p>\n<h2>Questions to ask before you buy</h2>\n<ul><li>Which functions work with no internet connection?</li>\n<li>Can I stop it and control it by hand, on the device itself?</li>\n<li>What does it do if the connection drops while it is moving?</li>\n<li>What still works if your company ends the online service?</li></ul>\n<p>Our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> page has more.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p><a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a> means at any time, including when the network is down. <a href=\"https://humasure.org/directives/#d3\">Directive 3, Physical safety</a> covers what a moving machine does when it loses its signal. <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a> and <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a> cover the updates and services a device relies on. A product that stays in your hands when the connection fails is one you can be at ease with.</p>"
+}

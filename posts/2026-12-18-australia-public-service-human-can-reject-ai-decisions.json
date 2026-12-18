@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-18-australia-public-service-human-can-reject-ai-decisions",
+  "type": "news",
+  "slug": "australia-public-service-human-can-reject-ai-decisions",
+  "title": "Australia: draft public service terms let a human reject AI output",
+  "excerpt": "Provisional conditions for federal staff say AI cannot decide on pay, discipline or dismissal without an accountable person who can overrule it. They are not final.",
+  "category": "News",
+  "tags": [
+    "Australia",
+    "Asia-Pacific",
+    "AI at work",
+    "human oversight",
+    "workplace monitoring",
+    "public services"
+  ],
+  "directives": [
+    "D9",
+    "D1",
+    "D8",
+    "D5"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "PS News: APSC releases provisional common agreements, with no change to APS pay rise offer (18 December 2026)",
+      "url": "https://psnews.com.au/apsc-releases-provisional-common-agreements-with-no-change-to-aps-pay-rise-offer/190582/"
+    },
+    {
+      "title": "Politico via Yahoo News: Australian government set to concede to unions on AI protections for public servants (16 December 2026)",
+      "url": "https://www.yahoo.com/news/world/articles/australian-government-set-concede-unions-075940279.html"
+    },
+    {
+      "title": "Region Canberra: Union demands job security assurances as MYEFO looms (4 December 2026)",
+      "url": "https://region.com.au/union-demands-job-security-assurances-as-myefo-looms/1020810/"
+    }
+  ],
+  "body_html": "<p>Australia's federal government has put forward draft working conditions that would keep people in charge of AI-assisted decisions about its own staff. Under the text, reported on 18 December 2026, AI could not be used to make a decision that harms someone's employment <a href=\"https://psnews.com.au/apsc-releases-provisional-common-agreements-with-no-change-to-aps-pay-rise-offer/190582/\">without an accountable human decision-maker</a>.</p>\n<p>The conditions are provisional. They come from the Australian Public Service Commission, the agency negotiating on the government's behalf with unions and other staff representatives. Talks continue in the new year.</p>\n<h2>What the draft says about decisions</h2>\n<p>The rule covers what the text calls \"consequential decisions\". <a href=\"https://psnews.com.au/apsc-releases-provisional-common-agreements-with-no-change-to-aps-pay-rise-offer/190582/\">According to PS News</a>, a publication for public servants, these include:</p>\n<ul><li>performance;</li><li>pay;</li><li>recruitment and selection;</li><li>job classification;</li><li>disciplinary action;</li><li>ending someone's employment.</li></ul>\n<p>One sentence goes further than many workplace AI policies. It reads: <a href=\"https://psnews.com.au/apsc-releases-provisional-common-agreements-with-no-change-to-aps-pay-rise-offer/190582/\">&quot;The decision-maker must have authority to depart from, vary or reject AI-generated output.&quot;</a></p>\n<p>That addresses a familiar weakness. A person can be named as the decision-maker and still have no real power to disagree with the software. This wording says they must have it.</p>\n<h2>What it says about monitoring</h2>\n<p>Agencies would have to consult employees and their unions before bringing in new digital surveillance systems that affect staff. Monitoring would need <a href=\"https://psnews.com.au/apsc-releases-provisional-common-agreements-with-no-change-to-aps-pay-rise-offer/190582/\">a legitimate and disclosed purpose</a>. It would also have to be proportionate, use the least invasive means possible and collect only the minimum data required.</p>\n<p>The draft does not give unions everything they sought. The commission <a href=\"https://psnews.com.au/apsc-releases-provisional-common-agreements-with-no-change-to-aps-pay-rise-offer/190582/\">refused a demand</a> that the technology not be used to spy on workers. The result is limits and consultation, not a ban.</p>\n<h2>How it came about</h2>\n<p>In early December the Community and Public Sector Union, which represents many federal staff, <a href=\"https://region.com.au/union-demands-job-security-assurances-as-myefo-looms/1020810/\">asked for assurances</a> that a human would be involved in employment decisions. On 16 December, Finance Minister Katy Gallagher told Politico that the government was <a href=\"https://www.yahoo.com/news/world/articles/australian-government-set-concede-unions-075940279.html\">prepared to make concessions</a> on AI, and that the remaining disagreement was about exact wording.</p>\n<p>The union has also asked for training, and for protection for people whose jobs are affected by AI. Politico reported that the AI conditions would sit in workplace agreements <a href=\"https://www.yahoo.com/news/world/articles/australian-government-set-concede-unions-075940279.html\">for three years from February 2027</a>, if the wider deal is not held up by a dispute over pay.</p>\n<h2>What is not yet known</h2>\n<ul><li><strong>The final wording.</strong> The provisional statement is <a href=\"https://psnews.com.au/apsc-releases-provisional-common-agreements-with-no-change-to-aps-pay-rise-offer/190582/\">not the final Statement of Common Conditions</a>. The next bargaining meeting is on 28 January 2027.</li>\n<li><strong>Whether the wider deal will be agreed.</strong> Pay is still in dispute.</li>\n<li><strong>How it would be checked.</strong> The reports do not say how agencies would show that a person had really considered a decision, or how staff could challenge one.</li>\n<li><strong>The full text.</strong> We relied on press reports that quote the clauses. We did not read the commission's own document.</li></ul>\n<h2>Why it matters for people staying in charge</h2>\n<p>The draft puts a name and a power together: someone answers for the decision, and that person can say no to the machine. The first part is <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. The second is close to the idea behind <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>, because oversight means little if the person overseeing cannot change the outcome.</p>\n<p>Rules on pay, hiring and dismissal also bear on <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>, and limits on monitoring on <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>.</p>\n<p>You do not need to work for a government to ask the same question at your workplace: when AI suggests a decision about me, who can reject it? Our page on <a href=\"https://humasure.org/ai-at-work/\">AI at work</a> has more.</p>"
+}

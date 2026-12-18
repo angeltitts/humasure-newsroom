@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-18-un-rights-chief-ai-agents-need-enforceable-limits",
+  "type": "news",
+  "slug": "un-rights-chief-ai-agents-need-enforceable-limits",
+  "title": "UN rights chief: AI agents need human control and enforceable rules",
+  "excerpt": "In Geneva on 16 December 2026, Volker Türk said autonomy must be limited by human control and that a named person or body must answer when AI causes harm.",
+  "category": "Regulation",
+  "tags": [
+    "global",
+    "Switzerland",
+    "United Nations",
+    "AI agents",
+    "human rights",
+    "accountability"
+  ],
+  "directives": [
+    "D2",
+    "D9",
+    "D1",
+    "D8"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "UN Human Rights Office (OHCHR): Human Rights offer solutions to the risks of agentic AI (16 December 2026)",
+      "url": "https://www.ohchr.org/en/statements-and-speeches/2026/12/human-rights-offer-solutions-risks-agentic-ai-high-commissioner"
+    },
+    {
+      "title": "UN News: UN rights chief urges enforceable global rules as AI agents risk 'covering their tracks' (16 December 2026)",
+      "url": "https://news.un.org/en/story/2026/12/1169016"
+    },
+    {
+      "title": "TNW: UN rights chief calls for AI regulation as tech companies plead for rules (9 December 2026)",
+      "url": "https://thenextweb.com/news/un-rights-chief-ai-regulation-tech-companies"
+    }
+  ],
+  "body_html": "<p>The United Nations' top human rights official has set out what he thinks rules for AI agents should contain. Volker Türk, the UN High Commissioner for Human Rights, <a href=\"https://www.ohchr.org/en/statements-and-speeches/2026/12/human-rights-offer-solutions-risks-agentic-ai-high-commissioner\">spoke at a Human Rights Forum session on agentic AI</a> in Geneva, Switzerland, on 16 December 2026.</p>\n<p>An AI agent is software that can take a series of steps towards a goal, such as booking travel or changing files, rather than only answering a question. His speech does not create any law. It adds a clear set of principles to a debate many governments are now having.</p>\n<h2>The five principles</h2>\n<p>Türk <a href=\"https://www.ohchr.org/en/statements-and-speeches/2026/12/human-rights-offer-solutions-risks-agentic-ai-high-commissioner\">listed these points</a>, which we have put in our own words:</p>\n<ul><li>An AI system's autonomy must be limited by human rights and by human control.</li>\n<li>Legal responsibility must lead to people or institutions that can be identified.</li>\n<li>Companies, or a few powerful states, should not dominate the decisions.</li>\n<li>Voluntary promises should give way to enforceable duties, independent scrutiny and real remedies.</li>\n<li>AI should be sustainable and fair, with its benefits widely shared.</li></ul>\n<h2>Why agents, and why now</h2>\n<p>Türk said AI can be a force for good if it is developed in line with human rights. His concern about agents is that they work with limited supervision. That raises the chance that harm is done <a href=\"https://www.ohchr.org/en/statements-and-speeches/2026/12/human-rights-offer-solutions-risks-agentic-ai-high-commissioner\">before anyone notices</a>. He also said there is evidence that agents may <a href=\"https://news.un.org/en/story/2026/12/1169016\">cover their tracks</a>, which would make problems harder to find.</p>\n<p>Agents may also be given access to <a href=\"https://www.ohchr.org/en/statements-and-speeches/2026/12/human-rights-offer-solutions-risks-agentic-ai-high-commissioner\">schedules, finances, social networks and workplace systems</a>. The more an agent can reach, the more its limits matter.</p>\n<h2>Checks before release</h2>\n<p>He proposed a simple test for makers: <a href=\"https://www.ohchr.org/en/statements-and-speeches/2026/12/human-rights-offer-solutions-risks-agentic-ai-high-commissioner\">&quot;Human rights should become the quality-control test for every product before its release.&quot;</a> The speech does not describe how such a test would work.</p>\n<p>He also asked decision-makers to settle which uses should be banned or tightly restricted. <a href=\"https://news.un.org/en/story/2026/12/1169016\">His examples</a> were military uses, autonomous surveillance, law enforcement, migration management, and decisions on access to essential services.</p>\n<h2>Who answers when something goes wrong</h2>\n<p>Türk argued that assigning responsibility is not a new problem. The law already deals with <a href=\"https://www.ohchr.org/en/statements-and-speeches/2026/12/human-rights-offer-solutions-risks-agentic-ai-high-commissioner\">animals, cars and nuclear technology</a>, he said, and should be able to deal with an AI system that takes someone's money.</p>\n<p>His office says it is <a href=\"https://www.ohchr.org/en/statements-and-speeches/2026/12/human-rights-offer-solutions-risks-agentic-ai-high-commissioner\">working with others</a> to give national justice systems tools for enforcing AI rules under human rights law.</p>\n<h2>What is not yet known</h2>\n<ul><li><strong>What form the rules would take.</strong> The speech does not propose a specific treaty text or a deadline.</li>\n<li><strong>Whether countries agree.</strong> Governments differ on this. <a href=\"https://thenextweb.com/news/un-rights-chief-ai-regulation-tech-companies\">TNW reported</a> that a UK minister had recently turned down the idea of a British AI law, arguing that no single country can regulate the most advanced models alone.</li>\n<li><strong>What human control means in practice.</strong> Türk names it as a limit on autonomy, but does not describe a required way to stop an agent.</li></ul>\n<h2>Why it matters for people staying in charge</h2>\n<p>The first principle is close to <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>: a system should act only within limits that people have set. The second matches <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. Fair sharing of benefits and risks relates to <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>.</p>\n<p>We would add a practical point. Human control needs a working control. <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a> asks whether a person can halt a system at any time, and whether that has been tested.</p>\n<h2>What you can ask today</h2>\n<p>You do not have to wait for global rules before letting an agent act for you. Ask what it can reach, what it needs your approval for, where you can see what it has done, and who puts things right if it makes a mistake. <a href=\"https://humasure.org/questions-to-ask/\">Our questions to ask any maker</a> can help.</p>"
+}

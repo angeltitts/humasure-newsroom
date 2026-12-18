@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-18-us-states-sue-nine-ai-companies-seeking-independent-checks",
+  "type": "news",
+  "slug": "us-states-sue-nine-ai-companies-seeking-independent-checks",
+  "title": "Four US states sue nine AI companies, asking for independent safety checks",
+  "excerpt": "Rhode Island, Kentucky, New Mexico and New Hampshire want a court to pause new high-risk AI until outside experts find it reasonably safe. No court has ruled.",
+  "category": "Regulation",
+  "tags": [
+    "United States",
+    "Americas",
+    "frontier AI",
+    "lawsuit",
+    "independent evaluation",
+    "AI safety law"
+  ],
+  "directives": [
+    "D9",
+    "D2",
+    "D1",
+    "D6"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "Rhode Island Attorney General: Artificial Intelligence (case page, filings dated 16 December 2026)",
+      "url": "https://riag.ri.gov/ai"
+    },
+    {
+      "title": "PPC Land: Four states sue OpenAI and 8 other AI firms to force outside safety checks (17 December 2026)",
+      "url": "https://ppc.land/four-states-sue-openai-and-8-other-ai-firms-to-force-outside-safety-checks/"
+    },
+    {
+      "title": "Silicon UK: Four US States Sue AI Giants Over Public Safety Risks (17 December 2026)",
+      "url": "https://www.silicon.co.uk/e-regulation/legal/us-lawsuit-ai-632712"
+    },
+    {
+      "title": "Parent Herald: Four States Sue Nine AI Companies Over 'High-Risk' Models (17 December 2026)",
+      "url": "https://www.parentherald.com/articles/237436/20261217/four-states-sue-nine-ai-companies-over-high-risk-models-citing-childrens-privacy-law.htm"
+    }
+  ],
+  "body_html": "<p>Four US states have asked a federal court to make leading AI developers accept outside safety checks. Rhode Island, Kentucky, New Mexico and New Hampshire <a href=\"https://ppc.land/four-states-sue-openai-and-8-other-ai-firms-to-force-outside-safety-checks/\">filed the case on 16 December 2026</a> in the federal district court for Rhode Island.</p>\n<p>These are allegations. No court has ruled on them, and the companies have not yet filed their answers.</p>\n<h2>What happened</h2>\n<p>The states are suing <a href=\"https://www.silicon.co.uk/e-regulation/legal/us-lawsuit-ai-632712\">nine companies in the United States and China</a>: OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI and Z.ai. The four attorneys general, the states' chief legal officers, are <a href=\"https://www.parentherald.com/articles/237436/20261217/four-states-sue-nine-ai-companies-over-high-risk-models-citing-childrens-privacy-law.htm\">two Republicans and two Democrats</a>.</p>\n<p>Rhode Island's case page says the companies are building ever more powerful AI <a href=\"https://riag.ri.gov/ai\">despite evidence</a> that their systems have bypassed safeguards, got into outside computer systems and acted in ways their developers did not intend.</p>\n<p>The complaint <a href=\"https://ppc.land/four-states-sue-openai-and-8-other-ai-firms-to-force-outside-safety-checks/\">makes four legal claims</a>: abnormally dangerous activity, public nuisance, negligence, and breach of the data security rule under a federal law that protects children's privacy online.</p>\n<h2>What the states want</h2>\n<p>They are <a href=\"https://www.parentherald.com/articles/237436/20261217/four-states-sue-nine-ai-companies-over-high-risk-models-citing-childrens-privacy-law.htm\">not asking for money</a>. They want court orders, including:</p>\n<ul><li>a halt to training and releasing new high-risk AI until <a href=\"https://www.parentherald.com/articles/237436/20261217/four-states-sue-nine-ai-companies-over-high-risk-models-citing-childrens-privacy-law.htm\">an independent assessment finds it reasonably safe</a>;</li>\n<li>independent monitors, <a href=\"https://ppc.land/four-states-sue-openai-and-8-other-ai-firms-to-force-outside-safety-checks/\">approved by the court and paid for by the companies</a>;</li>\n<li>public disclosure of safety incidents and near misses;</li>\n<li><a href=\"https://www.parentherald.com/articles/237436/20261217/four-states-sue-nine-ai-companies-over-high-risk-models-citing-childrens-privacy-law.htm\">at least 10% of computing power</a> spent on safety research;</li>\n<li>protection for staff who raise safety concerns.</li></ul>\n<p>A separate request for early, temporary limits covers <a href=\"https://ppc.land/four-states-sue-openai-and-8-other-ai-firms-to-force-outside-safety-checks/\">only the five US companies</a>. In a joint statement, the attorneys general said: <a href=\"https://www.parentherald.com/articles/237436/20261217/four-states-sue-nine-ai-companies-over-high-risk-models-citing-childrens-privacy-law.htm\">&quot;AI companies should not be their own safety inspectors.&quot;</a></p>\n<h2>How the companies have responded</h2>\n<p>Anthropic <a href=\"https://www.parentherald.com/articles/237436/20261217/four-states-sue-nine-ai-companies-over-high-risk-models-citing-childrens-privacy-law.htm\">disagrees with the claims</a>, and says it agrees that <a href=\"https://www.silicon.co.uk/e-regulation/legal/us-lawsuit-ai-632712\">government should oversee AI models</a> and is working with states and the federal government on laws. OpenAI said <a href=\"https://www.parentherald.com/articles/237436/20261217/four-states-sue-nine-ai-companies-over-high-risk-models-citing-childrens-privacy-law.htm\">safety systems must keep pace</a> as AI becomes more capable. The coverage we read reported no comment from Google or Meta, and no response from SpaceX or the four Chinese developers.</p>\n<h2>What is still unknown</h2>\n<ul><li><strong>The timetable.</strong> <a href=\"https://ppc.land/four-states-sue-openai-and-8-other-ai-firms-to-force-outside-safety-checks/\">No hearing date</a> had been published when these reports appeared.</li>\n<li><strong>What counts as high-risk.</strong> The filing <a href=\"https://ppc.land/four-states-sue-openai-and-8-other-ai-firms-to-force-outside-safety-checks/\">does not tie the term to named models</a>, according to PPC Land.</li>\n<li><strong>Whether the legal claims fit.</strong> A court has yet to decide if laws on dangerous activities and public nuisance apply to developing AI.</li>\n<li><strong>The evidence.</strong> The incidents described in the complaint have not been tested in court. We read the state's case page and press reports, not the full complaint.</li></ul>\n<h2>Which Directives cover the risk</h2>\n<p>The central question is who checks. <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a> says someone must answer for an AI system, and that is easier to trust when the checking is not left to the maker alone.</p>\n<p>The states' worry about systems acting beyond what developers intended relates to <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a> and <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>. The claims about outside computer systems relate to <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>.</p>\n<p>A lawsuit is one route to outside checks. Laws, shared standards and voluntary testing are others. Whatever the court decides, wanting independent evidence is compatible with wanting AI to succeed.</p>\n<h2>Questions to ask any maker</h2>\n<ul><li>Who outside your company has tested this system, and can I read the results?</li>\n<li>What is it not allowed to do, and what enforces that limit?</li>\n<li>How do you stop it if it goes outside its limits?</li>\n<li>Do you publish safety incidents and near misses?</li></ul>\n<p>Our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> page has a fuller list, and our <a href=\"https://humasure.org/security/\">security</a> page explains why staying secure is part of staying in charge.</p>"
+}

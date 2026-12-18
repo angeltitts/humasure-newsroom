@@ -1,0 +1,10 @@
+US survey: fewer than half of firms using AI agents have tested stopping them
+
+A KPMG survey of 300 decision-makers at large US public companies finds 60% confident they could shut an AI agent down, but only 45% have tried it in a drill.
+
+Why it matters: D1 Always stoppable, D9 Accountable, D2 Bounded autonomy.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: KPMG; International Accounting Bulletin via Yahoo Finance; European Commission AI Act Service Desk.
+
+#HumanInCharge #AISafety #RobotSafety #AIResearch #UnitedStates

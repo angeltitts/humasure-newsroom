@@ -1,0 +1,10 @@
+What an activity log can tell you about an AI system or robot
+
+A good log shows what a system did, when, and who stepped in. Here is what makes one useful, what EU rules ask for, and what to check on your own devices.
+
+Why it matters: D9 Accountable, D5 Private by default, D6 Secure and supported.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: European Commission AI Act Service Desk; European Commission AI Act Service Desk; IAPP.
+
+#HumanInCharge #AISafety #RobotSafety

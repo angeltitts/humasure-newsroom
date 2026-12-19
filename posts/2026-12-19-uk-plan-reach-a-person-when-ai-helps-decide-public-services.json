@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-19-uk-plan-reach-a-person-when-ai-helps-decide-public-services",
+  "type": "news",
+  "slug": "uk-plan-reach-a-person-when-ai-helps-decide-public-services",
+  "title": "UK says people should be able to reach a person when AI helps decide",
+  "excerpt": "The government promises notice, an explanation and a human who can fix mistakes when AI shapes important public service decisions. How it will work is not yet clear.",
+  "category": "Regulation",
+  "tags": [
+    "United Kingdom",
+    "Europe",
+    "public services",
+    "human oversight",
+    "transparency",
+    "AI governance"
+  ],
+  "directives": [
+    "D9",
+    "D1",
+    "D4",
+    "D8"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "UK Prime Minister's Office: press release of 15 December 2026 on AI in the Plan for Britain (copy on MediaRelease)",
+      "url": "https://mediarelease.co/uk/mr03818-prime-minister-plan-for-britain-will-treat-ai-as-15122026.html"
+    },
+    {
+      "title": "THINK Digital Partners: Government sets out safeguards for AI use in public services (16 December 2026)",
+      "url": "https://www.thinkdigitalpartners.com/news/2026/12/16/government-sets-out-safeguards-for-ai-use-in-public-services/"
+    },
+    {
+      "title": "Tech Times UK: report on the published plan and human oversight of AI (18 December 2026)",
+      "url": "https://www.techtimes.co.uk/andy-burnham-ai-plan-human-oversight-1811275"
+    }
+  ],
+  "body_html": "<p>People in the United Kingdom should be told when artificial intelligence plays a real part in an important decision about them, the government says. They should also be able to reach a person who can put a mistake right.</p>\n<p>The commitments were set out in a <a href=\"https://mediarelease.co/uk/mr03818-prime-minister-plan-for-britain-will-treat-ai-as-15122026.html\">Prime Minister's Office press release</a> on 15 December 2026, ahead of a ten-year national plan that was <a href=\"https://www.techtimes.co.uk/andy-burnham-ai-plan-human-oversight-1811275\">presented to Parliament</a> on 17 December.</p>\n<h2>What the government has promised</h2>\n<p>The release makes five commitments for public services. When AI plays \"a material part\" in an important decision:</p>\n<ul><li>people should know it was used;</li>\n<li>they should get an explanation they can understand;</li>\n<li>they should be able to reach someone who can correct an error.</li></ul>\n<p>In addition, the government says it will always be able to stop a system that is doing harm, and that the public will have a right to know when things go wrong.</p>\n<p>One news report on the published plan adds that public bodies should be able to <a href=\"https://www.techtimes.co.uk/andy-burnham-ai-plan-human-oversight-1811275\">keep the service running without the AI system</a> if it has to be stopped. We found that detail in only one report.</p>\n<h2>Four wider principles</h2>\n<p>The release also lists four principles for trusted AI that the UK wants to promote at home and abroad:</p>\n<ul><li><strong>Human control.</strong> In the release's words, \"humans must be able to spot when it goes wrong and intervene.\"</li>\n<li><strong>Transparency.</strong> Developers should share what they know about risks and report incidents quickly.</li>\n<li><strong>Independent verification.</strong> Outside experts must be able to check that developers are managing the risks.</li>\n<li><strong>Protection from misuse.</strong> AI should be kept away from people who would use it to do harm.</li></ul>\n<p>The government says its latest budget added <a href=\"https://mediarelease.co/uk/mr03818-prime-minister-plan-for-britain-will-treat-ai-as-15122026.html\">£500 million</a> for testing the most advanced AI and for cyber defences that use AI. It has not given a breakdown.</p>\n<h2>What is still unknown</h2>\n<p>These are policy commitments, not a new law. A specialist public sector publication notes that the announcement <a href=\"https://www.thinkdigitalpartners.com/news/2026/12/16/government-sets-out-safeguards-for-ai-use-in-public-services/\">does not say whether requirements will be mandatory</a> for public bodies or their suppliers. A later report says the plan gives <a href=\"https://www.techtimes.co.uk/andy-burnham-ai-plan-human-oversight-1811275\">no start date and no dedicated appeals procedure</a>.</p>\n<p>Other open questions include:</p>\n<ul><li>what counts as \"a material part\" and an \"important\" decision;</li>\n<li>which public bodies are covered;</li>\n<li>who will staff the human contact point, and how quickly they must respond;</li>\n<li>who checks that a system can really be stopped.</li></ul>\n<p>We have read the press release and news reports, not the full plan, so some of these answers may be in it.</p>\n<h2>Before or after the decision?</h2>\n<p>There is a difference between a person who checks a decision before it takes effect and a person you can contact afterwards. The wording in the release describes the second. Both are useful. The first can prevent a mistake, and the second helps to repair one, provided people know that AI was involved and where to turn.</p>\n<h2>What you can ask now</h2>\n<p>Wherever you live, you can put these questions to a public service that uses AI:</p>\n<ul><li>Was AI used in this decision, and what did it do?</li>\n<li>What information about me did it use?</li>\n<li>Who can change the decision, and how do I reach them?</li>\n<li>What happens to the service if the system is switched off?</li></ul>\n<p>Our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> page has more.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>A named route to a person who can fix an error is what <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a> is about. The promise to stop harmful systems matches <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>, which means most when the service can carry on without them. Telling people that AI was used reflects <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>, and an explanation they can question supports <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>.</p>\n<p>Clear promises like these make it easier to welcome AI into everyday services. The next step is the detail: who answers, by when, and how anyone can check.</p>"
+}

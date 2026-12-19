@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-19-china-humanoid-robot-standards-guide-safety-section",
+  "type": "news",
+  "slug": "china-humanoid-robot-standards-guide-safety-section",
+  "title": "China sets out 100 humanoid robot standards by 2028, with safety in every stage",
+  "excerpt": "A guide from nine government bodies covers physical cut-offs, safe failure and controllable decisions. A line saying people can step in did not reach the final text.",
+  "category": "Regulation",
+  "tags": [
+    "China",
+    "Asia-Pacific",
+    "humanoid robots",
+    "robot safety",
+    "standards"
+  ],
+  "directives": [
+    "D1",
+    "D2",
+    "D3",
+    "D10"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Sina Finance: full text of the National Humanoid Robot Industry Standards System Guide (2026 edition), in Chinese (18 December 2026)",
+      "url": "https://finance.sina.com.cn/wm/2026-12-18/doc-inkephqs6089941.shtml"
+    },
+    {
+      "title": "Ministry of Industry and Information Technology, China: consultation draft of the guide (PDF, in Chinese)",
+      "url": "https://wap.miit.gov.cn/cms_files/filemanager/1226211233/attach/20268/5b801d5b49ad46c3b227f962ca68e825.pdf"
+    },
+    {
+      "title": "State Council of China / Xinhua: China unveils standards roadmap for humanoid robot industry (18 December 2026)",
+      "url": "https://english.www.gov.cn/news/202612/18/content_WS6b252929c6d00ca5f9a0f0af.html"
+    },
+    {
+      "title": "Xinhua: Nine departments publish humanoid robot standards guide, in Chinese (18 December 2026)",
+      "url": "https://www.news.cn/tech/20261218/cf1266e0f84c4f7eba994a9ae58e49e2/c.html"
+    }
+  ],
+  "body_html": "<p>China has published a national plan for the standards that humanoid robots should be built and tested against. The guide, made public on 18 December 2026, aims for <a href=\"https://english.www.gov.cn/news/202612/18/content_WS6b252929c6d00ca5f9a0f0af.html\">at least 100 key standards by 2028</a> and makes safety and ethics one of its six main areas.</p>\n<p>It comes from the Ministry of Industry and Information Technology and eight other government bodies, including those responsible for health, transport, civil affairs and market regulation. We compared the <a href=\"https://finance.sina.com.cn/wm/2026-12-18/doc-inkephqs6089941.shtml\">final text</a>, as reprinted in Chinese media, with the <a href=\"https://wap.miit.gov.cn/cms_files/filemanager/1226211233/attach/20268/5b801d5b49ad46c3b227f962ca68e825.pdf\">ministry's earlier consultation draft</a>.</p>\n<h2>What kind of document this is</h2>\n<p>A standard is an agreed description of how something should be made, tested or described. This guide is a map of standards to be written, not the standards themselves. It lists topics and does not say which future standards will be compulsory and which will be voluntary.</p>\n<h2>What the safety section covers</h2>\n<p>The <a href=\"https://finance.sina.com.cn/wm/2026-12-18/doc-inkephqs6089941.shtml\">final text</a> lists these topics, among others:</p>\n<ul><li><strong>The body.</strong> Sound structure, electrical safety and a physical cut-off, meaning protection built into the hardware.</li>\n<li><strong>Networks and data.</strong> Connections, cloud services, open-source code and data security.</li>\n<li><strong>The AI model.</strong> Keeping the robot's own decisions controllable, resisting attacks, spotting abnormal behaviour and auditing updates to its algorithms.</li>\n<li><strong>Behaviour.</strong> Safe movement, safe contact with people, emergency response and ways to verify all of these.</li>\n<li><strong>Use.</strong> Clear task limits, conditions for entering service, monitoring and incident handling in each setting.</li></ul>\n<p>Elsewhere, the guide calls for standards on how a robot fails safely after a fault, and on how it is scrapped at the end of its life.</p>\n<h2>What changed from the draft</h2>\n<p>Two differences stand out for people who will share space with these machines.</p>\n<p>The physical cut-off is new. It appears in the final text and not in the <a href=\"https://wap.miit.gov.cn/cms_files/filemanager/1226211233/attach/20268/5b801d5b49ad46c3b227f962ca68e825.pdf\">draft</a>.</p>\n<p>A phrase about human control is gone. The draft said behaviour standards should keep a robot's actions predictable, controllable and open to human intervention. The final entry on behaviour no longer includes those words, although the section on AI models still asks for decisions to be controllable. The draft also mentioned privacy protection in two places; the word does not appear in the final text we read, which refers to data security instead.</p>\n<p>We found no explanation for these edits. Shorter wording in a planning document does not mean the topics have been dropped, and the detail belongs in the standards still to be written.</p>\n<h2>What is still unknown</h2>\n<ul><li>Which standards come first. The government says priority goes to areas with <a href=\"https://english.www.gov.cn/news/202612/18/content_WS6b252929c6d00ca5f9a0f0af.html\">urgent industrial needs and higher risks</a>, without listing them.</li>\n<li>Whether there will be a standard for an emergency stop. Neither version uses the term.</li>\n<li>Who will check that robots meet the standards, and how the results will be made public.</li></ul>\n<p>The guide's two diagrams were images that we could not read, so they may hold further detail.</p>\n<h2>Why it matters beyond China</h2>\n<p>China says its makers produced <a href=\"https://english.www.gov.cn/news/202612/18/content_WS6b252929c6d00ca5f9a0f0af.html\">over 40,000 humanoid robots</a> in the first half of 2026 and expects more than 100,000 for the full year. The guide also calls for Chinese and foreign standards to be aligned and recognised by each other, so choices made here could shape robots sold elsewhere.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>A physical cut-off supports <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>, because it does not depend on software behaving well. Task limits and controllable decisions are the heart of <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>. Contact, movement and electrical safety belong to <a href=\"https://humasure.org/directives/#d3\">Directive 3, Physical safety</a>, and standards that run from design to scrapping reflect <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a>.</p>\n<p>Being able to step in is worth writing down plainly. As the individual standards appear, one thing to look for is whether they say who can stop the robot, how, and how that was tested. Those are also good <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a>.</p>"
+}

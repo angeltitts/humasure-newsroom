@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-19-nigeria-ghana-project-maps-ai-risks-for-teenagers",
+  "type": "news",
+  "slug": "nigeria-ghana-project-maps-ai-risks-for-teenagers",
+  "title": "Nigeria and Ghana project to map AI risks for teenagers aged 13 to 17",
+  "excerpt": "Launched in Abuja, the UNESCO-backed work aims to fill a gap: most evidence on AI and young people comes from high-income countries.",
+  "category": "Research",
+  "tags": [
+    "Nigeria",
+    "Ghana",
+    "Africa",
+    "children",
+    "online safety",
+    "AI companions",
+    "research"
+  ],
+  "directives": [
+    "D7",
+    "D5",
+    "D8",
+    "D4"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "News Agency of Nigeria: UNESCO, others map AI risks among adolescents in Nigeria, Ghana (18 December 2026)",
+      "url": "https://nannews.ng/unesco%E2%81%A0%E2%81%A0%E2%81%A0%E2%81%A0-oth/"
+    },
+    {
+      "title": "iAfrica: UNESCO-backed project to map AI risks facing teenagers in Nigeria and Ghana (18 December 2026)",
+      "url": "https://iafrica.com/unesco-backed-project-to-map-ai-risks-facing-teenagers-in-nigeria-and-ghana/"
+    }
+  ],
+  "body_html": "<p>Researchers in West Africa have started work to find out how artificial intelligence affects teenagers in Nigeria and Ghana, and which organisations have a role to play. The project was launched at a meeting in Abuja, Nigeria's capital, on Thursday 17 December 2026, <a href=\"https://nannews.ng/unesco%E2%81%A0%E2%81%A0%E2%81%A0%E2%81%A0-oth/\">the News Agency of Nigeria reported</a>.</p>\n<p>It looks at the rights, wellbeing and digital safety of <a href=\"https://iafrica.com/unesco-backed-project-to-map-ai-risks-facing-teenagers-in-nigeria-and-ghana/\">young people aged 13 to 17</a>. The International Media and Information Literacy Institute (IMILI) presented the work alongside UNESCO, the United Nations body for education, science and culture, with the UN Information Centre also involved.</p>\n<h2>A gap in the evidence</h2>\n<p>Much of what is known about AI and growing up comes from elsewhere. IMILI's director, Dr Sharon Omotoso, said research is concentrated in <a href=\"https://nannews.ng/unesco%E2%81%A0%E2%81%A0%E2%81%A0%E2%81%A0-oth/\">high-income countries</a> and says little about West Africa's languages, cultures, schools and laws.</p>\n<p>That matters in practice. A safeguard tested mainly in one language, or built around one country's school system, may not work as well somewhere else. Without local evidence, nobody can say for certain.</p>\n<h2>The risks on the list</h2>\n<p>The concerns the project names include:</p>\n<ul><li>sexual exploitation and abuse of children;</li>\n<li>harmful content;</li>\n<li>emotional dependence on AI systems;</li>\n<li>collection of young people's data and loss of privacy;</li>\n<li>harm to learning;</li>\n<li>discrimination;</li>\n<li>AI products that are not suitable for their age.</li></ul>\n<p>Speakers also pointed to benefits. The reports mention <a href=\"https://iafrica.com/unesco-backed-project-to-map-ai-risks-facing-teenagers-in-nigeria-and-ghana/\">learning, creativity and access to information</a> among the opportunities AI offers young people. The stated goal is to equip teenagers to handle both the benefits and the risks.</p>\n<h2>What happens next</h2>\n<p>This first stage is described as a country and stakeholder mapping: a picture of each country's situation and of the organisations with a role to play. According to the organisers, the findings will guide later research, including <a href=\"https://nannews.ng/unesco%E2%81%A0%E2%81%A0%E2%81%A0%E2%81%A0-oth/\">how people are sampled, how consent is given and how participants are safeguarded</a>.</p>\n<p>The work uses UNESCO's 2021 recommendation on the ethics of AI as its framework. The UN Information Centre's representative, Dr Ronald Kayanja, called for joint action: \"The time for fragmented responses is over.\"</p>\n<h2>What is still unknown</h2>\n<p>There are no findings yet, so the list above describes concerns to be studied, not measured results. The reports do not say how long the project will run, how many people it will involve, who pays for it or which organisations in Ghana are taking part. We did not find a project page from the organisers, so this story relies on two news reports of the meeting.</p>\n<h2>What families can do meanwhile</h2>\n<p>You do not need to wait for research to ask simple questions about an app or device a teenager uses:</p>\n<ul><li>Does it say clearly that it is an AI?</li>\n<li>What age is it meant for, and is that checked?</li>\n<li>What does it remember, and can you delete it?</li>\n<li>Does it make it easy to stop, or does it push to keep the conversation going?</li>\n<li>Is there a person to contact if something goes wrong?</li></ul>\n<p>Our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> page has more.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>Emotional dependence is the concern behind <a href=\"https://humasure.org/directives/#d7\">Directive 7, No manipulation</a>. Data collected from teenagers falls under <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>. Asking whether protections work equally well across languages and cultures is a question of <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>, and young people knowing when they are talking to a machine is <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>.</p>\n<p>Safety that has been checked in one place should not be assumed to hold everywhere. Local evidence helps more people, in more countries, use AI with confidence and stay in control of it.</p>"
+}

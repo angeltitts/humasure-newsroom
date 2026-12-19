@@ -1,0 +1,10 @@
+Netherlands: human approval alone is not enough to keep AI tools in check
+
+The Dutch cyber security centre says organisations should also limit AI tools technically, because the action a person approves can differ from the one the tool carries out.
+
+Why it matters: D2 Bounded autonomy, D6 Secure and supported, D1 Always stoppable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Nationaal Cyber Security Centrum (Netherlands); UK National Cyber Security Centre; UK National Cyber Security Centre.
+
+#HumanInCharge #AISafety #RobotSafety #EuropeanUnion

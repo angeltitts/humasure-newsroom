@@ -1,0 +1,10 @@
+Robot lawnmowers around children, pets and wildlife: a safety guide
+
+A robot mower is a moving machine with blades that works without you beside it. What the international standard covers, why some cities ban night mowing, and simple habits that help.
+
+Why it matters: D3 Physical safety, D1 Always stoppable, D2 Bounded autonomy.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: IEC 60335-2-107, edition 2.2; City of Bonn; City of Chemnitz.
+
+#HumanInCharge #AISafety #RobotSafety

@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-19-eu-cyber-team-ai-run-attacks-patch-in-a-day-over-holidays",
+ "type": "news",
+ "slug": "eu-cyber-team-ai-run-attacks-patch-in-a-day-over-holidays",
+ "title": "EU cyber team expects more AI-run attacks, urges one-day fixes over holidays",
+ "excerpt": "CERT-EU says attackers now use AI to carry out intrusions, not just to assist. Its advice: patch within a day and let on-call staff act without waiting for approval.",
+ "category": "News",
+ "tags": [
+  "European Union",
+  "Europe",
+  "security",
+  "AI agents",
+  "cyberattacks",
+  "software updates"
+ ],
+ "directives": [
+  "D6",
+  "D1",
+  "D9"
+ ],
+ "names_companies": true,
+ "incident": true,
+ "sources": [
+  {
+   "title": "EFE via Infobae (in Spanish): EU cybersecurity office warns of AI attacks at Christmas (16 December 2026)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/16/la-oficina-de-ciberseguridad-de-la-ue-alerta-de-ataques-con-ia-en-navidad/"
+  },
+  {
+   "title": "Ara in English: Brussels warns of cyberattacks with AI this Christmas (17 December 2026)",
+   "url": "https://en.ara.cat/economy/brussels-warns-of-cyberattacks-with-ai-this-christmas_1_5946780.html"
+  }
+ ],
+ "body_html": "<p>The team that protects the European Union's institutions from cyberattacks expects attacks carried out with artificial intelligence to keep increasing over the coming weeks. It wants organisations to be ready before staff leave for the year-end holidays.</p>\n<p>CERT-EU, the cybersecurity service for EU institutions and bodies, gave the warning on 16 December 2026, according to <a href=\"https://www.infobae.com/america/agencias/2026/12/16/la-oficina-de-ciberseguridad-de-la-ue-alerta-de-ataques-con-ia-en-navidad/\">the Spanish news agency EFE</a>.</p>\n<h2>What happened</h2>\n<p>Since October, CERT-EU has seen attackers use AI to carry out an attack rather than only to help prepare one. It says this is the first time it has seen this among the organisations it serves, and calls it a <a href=\"https://en.ara.cat/economy/brussels-warns-of-cyberattacks-with-ai-this-christmas_1_5946780.html\">fundamental change</a>.</p>\n<p>The European Commission, the EU's executive, confirmed on 19 November that it had been the target of such a campaign, detected on 22 October. It <a href=\"https://www.infobae.com/america/agencias/2026/12/16/la-oficina-de-ciberseguridad-de-la-ue-alerta-de-ataques-con-ia-en-navidad/\">has not said who was behind it</a>.</p>\n<p>CERT-EU also points to a tool called ARTEX, an open-source framework. Its original repository was taken down in October, but copies still circulate. The security company CrowdStrike has reported an ARTEX campaign against <a href=\"https://en.ara.cat/economy/brussels-warns-of-cyberattacks-with-ai-this-christmas_1_5946780.html\">about 290 organisations in almost 60 countries</a> and territories.</p>\n<p>The ways in are familiar ones: default passwords, forgotten applications that are still online, and old accounts that still work. What AI adds, CERT-EU says, is the ability to find small weaknesses and combine them.</p>\n<h2>What CERT-EU advises</h2>\n<ul>\n<li>Install fixes on systems that face the internet <a href=\"https://www.infobae.com/america/agencias/2026/12/16/la-oficina-de-ciberseguridad-de-la-ue-alerta-de-ataques-con-ia-en-navidad/\">within a day or less</a>. In April its advice was several days.</li>\n<li>Keep staff on call who have the authority to act without waiting for approval.</li>\n<li>Be ready to take a service offline for a few hours. That <a href=\"https://en.ara.cat/economy/brussels-warns-of-cyberattacks-with-ai-this-christmas_1_5946780.html\">costs much less</a> than an intrusion that stops it for weeks.</li>\n</ul>\n<p>As CERT-EU put it, \"AI agents do not take vacations.\"</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>How many EU bodies have been affected. The reports give no figure.</li>\n<li>The full extent of the activity. CERT-EU says some of it could be going unnoticed.</li>\n<li>Whether the expected increase will happen. CERT-EU calls it very likely, not certain.</li>\n</ul>\n<p>We read two press reports of the warning. CERT-EU's own post could not be opened when we tried.</p>\n<h2>What this means at home and in small organisations</h2>\n<p>The warning is addressed to large institutions, but the same basics help everyone. Turn on automatic updates. Change default passwords on routers and smart devices. Close accounts nobody uses. Before a break, decide who can disconnect something if it behaves strangely.</p>\n<h2>Which Directive covers the risk</h2>\n<p><a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a> is about products that are protected and receive fixes throughout their supported life. Two others apply as well. Being able to take a service offline quickly is <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a> in practice, and giving a named person the authority to do it is <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>.</p>\n<h2>Questions you can ask any maker</h2>\n<ul>\n<li>How quickly do you release fixes for serious security flaws, and do they install automatically?</li>\n<li>Who is on duty during holidays, and can they act straight away?</li>\n<li>Can I disconnect the product from the internet and still use it safely?</li>\n<li>How will you tell me if something goes wrong?</li>\n</ul>\n<p>More are on our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> page, and our <a href=\"https://humasure.org/security/\">security page</a> explains how security helps people stay in charge.</p>\n<p>AI is also used to find and fix weaknesses. Events like these are a reason for clear, independent standards, not a reason to fear the technology.</p>"
+}

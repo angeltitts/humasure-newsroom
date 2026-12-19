@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-19-wearable-robots-at-work-what-to-ask-before-you-put-one-on",
+ "type": "guide",
+ "slug": "wearable-robots-at-work-what-to-ask-before-you-put-one-on",
+ "title": "Wearable robots at work: what to ask before you put one on",
+ "excerpt": "Exoskeletons can take strain off the body during lifting and overhead work. Fit, training and a quick way out matter. Here is what safety bodies advise.",
+ "category": "Explainers",
+ "tags": [
+  "global",
+  "European Union",
+  "Germany",
+  "United States",
+  "workplace robots",
+  "exoskeletons",
+  "physical safety"
+ ],
+ "directives": [
+  "D3",
+  "D1",
+  "D10",
+  "D5"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "European Agency for Safety and Health at Work: The impact of using exoskeletons on occupational safety and health (2019)",
+   "url": "https://osha.europa.eu/en/publications/impact-using-exoskeletons-occupational-safety-and-health"
+  },
+  {
+   "title": "European Agency for Safety and Health at Work: discussion paper on exoskeletons (PDF)",
+   "url": "https://healthy-workplaces.osha.europa.eu/sites/hwc/files/hwc/publication/Exoskeletons%26OSH.pdf"
+  },
+  {
+   "title": "German Social Accident Insurance (DGUV/IFA): Model risk assessment for exoskeletons, version 1.1",
+   "url": "https://dguv.de/medien/ifa/en/pra/ergonomie/en_risk-assessment-for-exoskeletons-1.1.pdf"
+  },
+  {
+   "title": "Texas Division of Workers' Compensation: exoskeleton safety fact sheet HS25-016A",
+   "url": "https://tdi.texas.gov/pubs/videoresource/fsexoskel.pdf"
+  }
+ ],
+ "body_html": "<p>An exoskeleton is a device you wear to support your body while you work. It can help with lifting, reaching or holding your arms up for a long time. This guide explains what safety bodies advise, and what to ask before you wear one.</p>\n<h2>Two main kinds</h2>\n<p><strong>Passive</strong> exoskeletons have no motor. They use springs, elastic bands or counterweights to move some of the load. <strong>Active</strong>, or powered, ones add force with motors, hydraulics or air pressure, and may contain <a href=\"https://tdi.texas.gov/pubs/videoresource/fsexoskel.pdf\">batteries and sensors</a>.</p>\n<h2>What they can and cannot do</h2>\n<p>Studies show that exoskeletons can reduce strain in particular parts of the body, says a <a href=\"https://healthy-workplaces.osha.europa.eu/sites/hwc/files/hwc/publication/Exoskeletons%26OSH.pdf\">2019 discussion paper</a> from the European Agency for Safety and Health at Work (EU-OSHA). It also says the evidence was limited and the results cannot be applied to every job. There was <a href=\"https://osha.europa.eu/en/publications/impact-using-exoskeletons-occupational-safety-and-health\">uncertainty about long-term effects on health</a>. Research has continued since then.</p>\n<h2>Change the job first</h2>\n<p>The EU paper says exoskeletons should be \"the last resort\" for improving how a workplace is designed. An employer should first look at the task itself: a lifting aid, a different working height, more breaks or more people.</p>\n<h2>Risks to check</h2>\n<ul>\n<li><strong>Moved load.</strong> Force taken off one area goes somewhere else, such as the hips or legs. One study cited in the EU paper found that an upper-body device <a href=\"https://healthy-workplaces.osha.europa.eu/sites/hwc/files/hwc/publication/Exoskeletons%26OSH.pdf\">increased the load on the lower back</a>.</li>\n<li><strong>Fit.</strong> A poor fit can <a href=\"https://tdi.texas.gov/pubs/videoresource/fsexoskel.pdf\">rub the skin or irritate soft tissue</a>.</li>\n<li><strong>Balance.</strong> Restricted movement can make it harder to recover from a stumble. Slopes, ladders and stairs need special care.</li>\n<li><strong>Catching.</strong> Clothing, hair or the device itself can be <a href=\"https://dguv.de/medien/ifa/en/pra/ergonomie/en_risk-assessment-for-exoskeletons-1.1.pdf\">caught by moving parts</a> nearby.</li>\n<li><strong>Power.</strong> Batteries and sensors can fail, and cold can weaken a battery.</li>\n</ul>\n<h2>Getting out quickly</h2>\n<p>You should be able to take the device off fast in a fire, after a fall or near an electrical hazard. The EU paper calls quick removal \"essential\". A <a href=\"https://dguv.de/medien/ifa/en/pra/ergonomie/en_risk-assessment-for-exoskeletons-1.1.pdf\">draft checklist from Germany's statutory accident insurers</a> also asks whether wearers can use escape routes, manage stairs and get up again after a fall.</p>\n<p>Practise this in normal conditions, with a colleague there, before you need it.</p>\n<h2>What a good introduction looks like</h2>\n<ol>\n<li>The employer assesses the risks of the real task, in the real place.</li>\n<li>Workers <a href=\"https://dguv.de/medien/ifa/en/pra/ergonomie/en_risk-assessment-for-exoskeletons-1.1.pdf\">try the device before it is introduced</a> and their feedback counts.</li>\n<li>Each device is adjusted to the individual wearer.</li>\n<li>Every user and supervisor is trained in <a href=\"https://tdi.texas.gov/pubs/videoresource/fsexoskel.pdf\">safe operation, emergencies and the device's limits</a>.</li>\n<li>Devices are inspected before each use, cleaned between users and taken out of service if damaged.</li>\n<li>Someone is named to receive reports of discomfort or faults.</li>\n</ol>\n<h2>Do you have to wear one?</h2>\n<p>It depends on where you work and on the device. The German checklist says use should be optional unless the exoskeleton counts as personal protective equipment, the legal category that covers items such as helmets. Ask which category applies to yours, and check your local rules.</p>\n<p>Standards are still developing. The Texas fact sheet, whose reference code dates it to October 2025, says the US federal workplace safety agency has no specific standard for exoskeletons and points to voluntary standards from ASTM, a standards body.</p>\n<h2>Questions to ask</h2>\n<ul>\n<li>What task is this for, and what else was tried first?</li>\n<li>Where does the load go?</li>\n<li>How do I take it off in an emergency, and how long does it take?</li>\n<li>What happens if the power fails while I am holding something?</li>\n<li>Does it record how I move or work? Who sees that, and for how long is it kept?</li>\n<li>May I stop using it if it hurts, and whom do I tell?</li>\n</ul>\n<p>The guidance we read does not cover data from sensors, so the question about recording is our own addition. This guide is general information. If you have a health condition or pain, speak to an occupational health service or a doctor.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>A robot you wear is as close as a machine can get. <a href=\"https://humasure.org/directives/#d3\">Directive 3, Physical safety</a> covers fit, balance and load. Quick removal is the wearable version of <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>. Inspection and repair belong to <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a>, and clear limits on recorded movement to <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>.</p>\n<p>Used for the right task, with the wearer's say, these devices can make hard work easier. See also our page on <a href=\"https://humasure.org/ai-at-work/\">AI at work</a>.</p>"
+}

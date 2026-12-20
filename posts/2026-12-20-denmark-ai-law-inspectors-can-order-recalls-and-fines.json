@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-20-denmark-ai-law-inspectors-can-order-recalls-and-fines",
+  "type": "news",
+  "slug": "denmark-ai-law-inspectors-can-order-recalls-and-fines",
+  "title": "Denmark passes AI law letting inspectors test, stop and recall AI systems",
+  "excerpt": "Parliament adopted the law on 17 December 2026, reports say. It gives Danish authorities tools to enforce the EU AI Act, from information requests to temporary bans and fines.",
+  "category": "Regulation",
+  "tags": [
+    "Denmark",
+    "European Union",
+    "Europe",
+    "EU AI Act",
+    "AI law",
+    "enforcement"
+  ],
+  "directives": [
+    "D9",
+    "D1",
+    "D10"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "CASRAI: Danish parliament adopts AI law giving supervisors inspection and enforcement powers (18 December 2026)",
+      "url": "https://casrai.org/news/denmark-parliament-ai-law-enforcement-december-2026"
+    },
+    {
+      "title": "Zellert: Danish-language legal guide to bill L 3 (updated 18 December 2026)",
+      "url": "https://www.zellert.com/blog/dansk-ai-lov-lovforslag-l3"
+    },
+    {
+      "title": "Altinget: parliamentary calendar, third reading of L 3 on 17 December 2026 (in Danish)",
+      "url": "https://www.altinget.dk/digital/kalender/62701"
+    },
+    {
+      "title": "Retsinformation (Danish official legal database): L 111, the earlier version of the bill, February 2026 (in Danish)",
+      "url": "https://www.retsinformation.dk/eli/ft/202512L00111/dan/pdf"
+    }
+  ],
+  "body_html": "<p>Denmark's parliament has adopted a law that lets national authorities inspect AI systems, order fixes, ban a system temporarily and seek fines. The bill, known as L 3, was <a href=\"https://casrai.org/news/denmark-parliament-ai-law-enforcement-december-2026\">adopted on 17 December 2026</a>, according to two specialist publications. The parliamentary calendar shows its <a href=\"https://www.altinget.dk/digital/kalender/62701\">final reading</a> on that day.</p>\n<p>The EU AI Act already sets rules for AI across the European Union. Each country must decide who checks that they are followed, and what those people may do. This law is Denmark's answer.</p>\n<h2>What the authorities will be able to do</h2>\n<ul><li><strong>Ask for information</strong> <a href=\"https://casrai.org/news/denmark-parliament-ai-law-enforcement-december-2026\">needed for supervision</a>.</li>\n<li><strong>Order corrections.</strong> These range from warning users to <a href=\"https://www.zellert.com/blog/dansk-ai-lov-lovforslag-l3\">recalling a system</a>.</li>\n<li><strong>Ban a system temporarily</strong> if it is judged to be a risk, for <a href=\"https://casrai.org/news/denmark-parliament-ai-law-enforcement-december-2026\">no longer than the checks require</a>.</li>\n<li><strong>Test systems,</strong> including by obtaining them <a href=\"https://www.zellert.com/blog/dansk-ai-lov-lovforslag-l3\">without revealing who is asking</a>.</li>\n<li><strong>Enter business premises</strong> with identification and <a href=\"https://casrai.org/news/denmark-parliament-ai-law-enforcement-december-2026\">without a court order</a>, with police help if needed.</li>\n<li><strong>Tell the public</strong> about <a href=\"https://www.zellert.com/blog/dansk-ai-lov-lovforslag-l3\">AI systems that do not follow the rules</a>.</li></ul>\n<p>Fines can follow if an organization withholds information, ignores an order or a temporary ban, or blocks an inspection. Simple cases could be settled with <a href=\"https://www.zellert.com/blog/dansk-ai-lov-lovforslag-l3\">a fixed penalty notice</a> instead of a trial.</p>\n<h2>Limits on those powers</h2>\n<p>The entry power covers business premises. One legal guide says a visit would normally come <a href=\"https://www.zellert.com/blog/dansk-ai-lov-lovforslag-l3\">only after a written request for information</a>, and that a temporary ban is not meant for small or formal faults. Blocking a website or app would need a court.</p>\n<p>Decisions by the authorities <a href=\"https://casrai.org/news/denmark-parliament-ai-law-enforcement-december-2026\">cannot be appealed to another administrative body</a>.</p>\n<h2>Who is in charge of the checks</h2>\n<p>Denmark's Agency for Digital Government will be the central contact point and will coordinate the other supervisors. The responsible minister can decide <a href=\"https://casrai.org/news/denmark-parliament-ai-law-enforcement-december-2026\">which authority covers which area</a>, and can set rules on reporting serious incidents and making complaints.</p>\n<p>AI used as a safety component in critical infrastructure, such as water, heating, electricity and road traffic, must be <a href=\"https://www.zellert.com/blog/dansk-ai-lov-lovforslag-l3\">registered with the agency</a>.</p>\n<h2>A second attempt</h2>\n<p>An <a href=\"https://www.retsinformation.dk/eli/ft/202512L00111/dan/pdf\">earlier version</a>, introduced in February 2026, fell when a general election was called. The new bill was <a href=\"https://www.zellert.com/blog/dansk-ai-lov-lovforslag-l3\">introduced on 7 October 2026</a>. It replaces a narrower Danish AI law from May 2025.</p>\n<h2>What is still unknown</h2>\n<ul><li><strong>The start date.</strong> The law takes effect the day after it appears in Denmark's official gazette. It <a href=\"https://casrai.org/news/denmark-parliament-ai-law-enforcement-december-2026\">had not been published</a> there when the adoption was reported.</li>\n<li><strong>The vote.</strong> We found no count.</li>\n<li><strong>Staff and budget.</strong> The reports do not say how many inspectors there will be.</li>\n<li><strong>The final wording.</strong> We read the official text of the February version and summaries of the adopted one, not the adopted text itself.</li></ul>\n<p>The law does not apply in the Faroe Islands or Greenland.</p>\n<h2>What it means for people who use AI</h2>\n<p>If you live in Denmark, there should be a clearer place to take a complaint about an AI system once the rules on complaints are set. Elsewhere in the EU, the same AI Act applies, but the authority and its powers depend on national law.</p>\n<p>Wherever you are, you can ask a provider which authority supervises its system, and how you would be told about a recall. Our page of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> has more.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>A rule works best when someone can check it. Inspection powers give substance to <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. The ability to halt a risky system reflects the idea behind <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>, applied to a product on the market. Recalls belong to <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a>, because problems can appear long after a sale.</p>\n<p>Clear supervision also helps careful makers. It shows customers that the rules apply to everyone.</p>"
+}

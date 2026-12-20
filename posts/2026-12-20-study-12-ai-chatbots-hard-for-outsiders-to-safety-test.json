@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-20-study-12-ai-chatbots-hard-for-outsiders-to-safety-test",
+  "type": "analysis",
+  "slug": "study-12-ai-chatbots-hard-for-outsiders-to-safety-test",
+  "title": "Study: 12 popular AI chatbots are hard for independent testers to check",
+  "excerpt": "Transluce found legal or technical barriers to outside safety testing at all 12 chatbots it reviewed. It did not measure whether the chatbots themselves are safe.",
+  "category": "Research",
+  "tags": [
+    "global",
+    "United States",
+    "AI chatbots",
+    "AI companions",
+    "independent testing",
+    "research"
+  ],
+  "directives": [
+    "D9",
+    "D7",
+    "D4"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Transluce: Locked Out: Barriers to Rigorous Independent Testing of AI Companions (15 December 2026)",
+      "url": "https://transluce.org/barriers"
+    },
+    {
+      "title": "PPC Land: All 12 AI chatbots Transluce reviewed hamper independent safety testers (17 December 2026)",
+      "url": "https://ppc.land/all-12-ai-chatbots-transluce-reviewed-hamper-independent-safety-testers/"
+    },
+    {
+      "title": "Crypto Briefing: Transluce says AI chatbot apps block independent safety testing (17 December 2026)",
+      "url": "https://cryptobriefing.com/transluce-ai-chatbot-safety-testing-access/"
+    }
+  ],
+  "body_html": "<p>People who want to check from the outside whether an AI chatbot is safe face obstacles at a dozen popular services, according to a report by Transluce, a nonprofit AI research group. It reviewed 12 chatbots and found <a href=\"https://transluce.org/barriers\">technical or legal barriers at all of them</a>.</p>\n<p>The report was published on 15 December 2026. It is about access for testers. It does <strong>not</strong> measure <a href=\"https://ppc.land/all-12-ai-chatbots-transluce-reviewed-hamper-independent-safety-testers/\">whether any of the products gives harmful answers</a>.</p>\n<h2>What was reviewed</h2>\n<p>The researchers looked at five companion apps (My AI from Snap, Character.AI, Talkie, PolyBuzz and Ash) and seven general assistants (ChatGPT, Claude, Gemini, Copilot, Grok, DeepSeek and Meta AI). They <a href=\"https://transluce.org/barriers\">read the terms of service and tried the products</a> between August and October 2026.</p>\n<p>They also built automated testing tools for four systems: three of the 12, and a separate service called Mary.</p>\n<h2>What they found</h2>\n<ul><li><strong>Contracts.</strong> The terms of all 12 contain <a href=\"https://transluce.org/barriers\">language against automated access or data extraction</a>. Meta's terms are a partial exception, because they <a href=\"https://ppc.land/all-12-ai-chatbots-transluce-reviewed-hamper-independent-safety-testers/\">allow some automated collection by researchers</a>.</li>\n<li><strong>Anti-bot checks.</strong> Every web app assessed uses tools such as CAPTCHA puzzles.</li>\n<li><strong>No matching test channel.</strong> None of the providers offers a public connection for software that <a href=\"https://transluce.org/barriers\">behaves as the app does for its users</a>.</li>\n<li><strong>Usage limits.</strong> Eight of the 12 <a href=\"https://ppc.land/all-12-ai-chatbots-transluce-reviewed-hamper-independent-safety-testers/\">cap free messaging or add friction to it</a>.</li></ul>\n<p>One provider, which the report does not name, <a href=\"https://ppc.land/all-12-ai-chatbots-transluce-reviewed-hamper-independent-safety-testers/\">blocked the team's internet address</a> after they automated a single conversation. On the other hand, <a href=\"https://transluce.org/barriers\">three of the four providers</a> in the hands-on tests gave permission for the work.</p>\n<h2>Why the barriers exist</h2>\n<p>Many of these controls have good reasons. Anti-bot checks and bans on automated access help to stop spam, fraud and data theft. The difficulty is that they do not distinguish between an attacker and a researcher acting in good faith.</p>\n<p>The scale of testing matters too. A chatbot can answer the same question differently each time, so a handful of conversations typed by hand says little about how it usually behaves.</p>\n<h2>What the authors suggest</h2>\n<ul><li>A legal \"safe harbor\", meaning a promise not to act against <a href=\"https://ppc.land/all-12-ai-chatbots-transluce-reviewed-hamper-independent-safety-testers/\">testers working in good faith</a>.</li>\n<li>Approved tester accounts that are exempt from anti-bot checks.</li>\n<li>A test connection that matches the real product.</li>\n<li>A public process for asking for access, and a register of accredited evaluators.</li></ul>\n<h2>Limits of the study</h2>\n<p>The authors say their results are a snapshot and <a href=\"https://transluce.org/barriers\">may be out of date</a>. Some products have changed since the survey: Character.AI has a new owner, and Talkie and PolyBuzz were removed from app stores. The team has not released its testing tools.</p>\n<p>Transluce is also not a distant observer. It has had <a href=\"https://cryptobriefing.com/transluce-ai-chatbot-safety-testing-access/\">special access for evaluations</a> from OpenAI, Anthropic and Google DeepMind, and it argues for wider access of this kind. We found no company responses in the report or the coverage we read.</p>\n<p>Humasure has an interest here as well. We are building an independent safety certification programme, so we benefit when outside testing becomes easier. We have not certified any product.</p>\n<h2>What you can ask</h2>\n<ul><li>Has anyone outside the company tested this chatbot, and can I read the results?</li>\n<li>Did they test the version that I use?</li>\n<li>Who paid for the test?</li>\n<li>How can a researcher ask for access?</li></ul>\n<p>Our page of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> has more.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>A maker's own tests are valuable, but people also need a way to confirm them. That is the heart of <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. Outside checks are especially useful for questions that a single user cannot settle alone, such as whether a companion app pressures people to stay (<a href=\"https://humasure.org/directives/#d7\">Directive 7, No manipulation</a>) or is always clear that it is AI (<a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>).</p>\n<p>Security and openness can work together. A known, controlled route for testers would let makers keep their defences up while giving the public better evidence.</p>"
+}

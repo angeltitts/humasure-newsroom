@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-20-buying-a-second-hand-robot-or-smart-device",
+  "type": "guide",
+  "slug": "buying-a-second-hand-robot-or-smart-device",
+  "title": "Buying a second-hand robot or smart device: what to check first",
+  "excerpt": "A used robot or smart device can be a good buy. Check for recalls, updates, the original charger and the last owner's account before you pay, then reset it before you use it.",
+  "category": "Explainers",
+  "tags": [
+    "global",
+    "United Kingdom",
+    "Australia",
+    "home robots",
+    "smart home",
+    "product safety",
+    "second-hand"
+  ],
+  "directives": [
+    "D10",
+    "D6",
+    "D5",
+    "D3"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "UK National Cyber Security Centre: Buying, selling and donating second-hand devices",
+      "url": "https://www.ncsc.gov.uk/guidance/buying-selling-second-hand-devices"
+    },
+    {
+      "title": "UK Office for Product Safety and Standards: Consumer products: buying second-hand goods",
+      "url": "https://www.gov.uk/guidance/consumer-products-buying-second-hand-goods"
+    },
+    {
+      "title": "Isle of Man Cyber Security Centre: Second-hand device security",
+      "url": "https://csc.gov.im/advice-guidance/second-hand-devices/"
+    },
+    {
+      "title": "Electrical Equipment Safety System (Australia and New Zealand): Safety tips for lithium-ion battery-powered equipment (PDF, March 2026)",
+      "url": "https://www.eess.gov.au/wp-content/uploads/2026/05/General-Safety-tips-for-Lithium-ion-battery-powered-equipment-v1.0-EESS-Template-new.pdf"
+    },
+    {
+      "title": "UK Office for Product Safety and Standards: Buy safe, be safe (battery fires)",
+      "url": "https://www.gov.uk/guidance/buy-safe-be-safe-avoid-e-bike-and-e-scooter-fires"
+    }
+  ],
+  "body_html": "<p>Buying a used robot vacuum, camera or smart speaker can save money and keep a working product in use. It also means taking on a history you cannot see: past repairs, an old battery, and perhaps someone else's account.</p>\n<p>These checks take a few minutes. They draw on public guidance from the United Kingdom, the Isle of Man, Australia and New Zealand, and most of them apply anywhere.</p>\n<h2>Before you pay</h2>\n<h3>1. Look for a recall</h3>\n<p>Note the exact model and search your country's product recall list. The UK's product safety office advises buyers to <a href=\"https://www.gov.uk/guidance/consumer-products-buying-second-hand-goods\">check that an item has not been recalled</a>. A recalled product can still turn up in a private sale, and the seller may not know.</p>\n<h3>2. Check that it still gets updates</h3>\n<p>The UK's National Cyber Security Centre advises against buying phones that are <a href=\"https://www.ncsc.gov.uk/guidance/buying-selling-second-hand-devices\">no longer supported by the manufacturer</a>, or soon will not be, because they stop receiving security fixes. The same logic applies to anything with a camera, a microphone, wheels or an internet connection. Look for the support end date on the maker's website.</p>\n<h3>3. Ask for the original charger</h3>\n<p>Australian and New Zealand safety officials are direct on this point. If the seller does not include the charger that the manufacturer supplied, <a href=\"https://www.eess.gov.au/wp-content/uploads/2026/05/General-Safety-tips-for-Lithium-ion-battery-powered-equipment-v1.0-EESS-Template-new.pdf\">do not buy the second-hand battery-powered product</a>. The battery may already have been damaged by the wrong charger.</p>\n<h3>4. Inspect it in person if you can</h3>\n<ul><li>Look for swelling, cracks, corrosion or <a href=\"https://www.eess.gov.au/wp-content/uploads/2026/05/General-Safety-tips-for-Lithium-ion-battery-powered-equipment-v1.0-EESS-Template-new.pdf\">damaged cables and connectors</a>.</li>\n<li>Ask whether it has been <a href=\"https://www.gov.uk/guidance/consumer-products-buying-second-hand-goods\">modified</a>, including any battery swap.</li>\n<li>Check that the instructions are included or available online.</li>\n<li>For a robot, ask to see it start, stop and respond to its stop button or off switch.</li></ul>\n<h3>5. Ask the seller to remove their account</h3>\n<p>Many connected products are tied to an online account as well as to the device in your hand. A reset clears the device, but do not assume that it also removes that link. It depends on the product.</p>\n<p>The simplest approach is to ask the seller to remove the device from their app while you are both present. Then check that you can add it to your own. If you cannot, do not complete the purchase.</p>\n<h2>Before you use it</h2>\n<ul><li><strong>Do a factory reset,</strong> even if the seller says they have done one. It <a href=\"https://csc.gov.im/advice-guidance/second-hand-devices/\">removes the previous owner's data</a>. Steps differ by model, so follow the maker's instructions.</li>\n<li><strong>Install all updates</strong> and <a href=\"https://www.ncsc.gov.uk/guidance/buying-selling-second-hand-devices\">turn on automatic updates</a>.</li>\n<li><strong>Set your own password</strong> and, where offered, two-step sign-in.</li>\n<li><strong>Check who has access.</strong> Look for shared users, guest codes and linked accounts you do not recognise.</li>\n<li><strong>Go through the privacy settings</strong> for the camera, microphone, maps and recordings.</li>\n<li><strong>Delete old maps.</strong> A robot that remembers another home's layout needs a fresh one, and new no-go areas.</li></ul>\n<h2>The first few days</h2>\n<p>Stay nearby the first time a used robot runs, and keep children and pets away until you know how it behaves. Charge it where you can see it. <a href=\"https://www.gov.uk/guidance/buy-safe-be-safe-avoid-e-bike-and-e-scooter-fires\">Stop using a battery or charger at once</a> if it overheats or changes shape, or if you notice hissing, a strange smell or smoke.</p>\n<h2>When to walk away</h2>\n<ul><li>The model has been recalled and there is no proof of a repair.</li>\n<li>The maker no longer provides security updates.</li>\n<li>The original charger is missing.</li>\n<li>The device is still locked to someone else's account.</li>\n<li>The stop button or off switch does not work every time.</li></ul>\n<p>If you find a safety fault after buying, stop using the product and report it to the maker and to your national product safety authority. Your rights in a private sale may differ from those in a shop, so check the rules where you live.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>A product does not stop needing care when it changes hands. That is the idea behind <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a>. Updates belong to <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>, a clean handover protects both owners under <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>, and a sound battery and a working stop control are part of <a href=\"https://humasure.org/directives/#d3\">Directive 3, Physical safety</a>.</p>\n<p>Once the last owner's access is gone and yours is set up, you are the person in charge of it. For more to ask a seller or a maker, see our page of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a>, or read about <a href=\"https://humasure.org/security/\">security and staying in charge</a>.</p>"
+}

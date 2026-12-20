@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-20-us-texas-driverless-cybercab-crash-police-investigating",
+  "type": "news",
+  "slug": "us-texas-driverless-cybercab-crash-police-investigating",
+  "title": "Driverless Cybercab hits barrier in Texas; police ask Tesla for video",
+  "excerpt": "No one was hurt in the 15 December crash near Austin. Police say the empty vehicle took evasive action; the US regulator is gathering information.",
+  "category": "News",
+  "tags": [
+    "United States",
+    "Texas",
+    "robotaxi",
+    "self-driving",
+    "incident"
+  ],
+  "directives": [
+    "D2",
+    "D3",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "TechCrunch: Tesla Cybercab crash in Texas comes amid robotaxi expansion (17 December 2026)",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion"
+    },
+    {
+      "title": "CBS Austin: Tesla Robotaxi app blocks rides in Round Rock and Pflugerville after Cybercab crash (18 December 2026)",
+      "url": "https://cbsaustin.com/news/local/tesla-robotaxi-app-blocks-rides-in-round-rock-and-pflugerville-after-cybercab-crash"
+    },
+    {
+      "title": "Quartz: Tesla robotaxi Cybercab crash near Austin (18 December 2026)",
+      "url": "https://qz.com/tesla-robotaxi-cybercab-crash-austin-roads-121826"
+    }
+  ],
+  "body_html": "<p>A Tesla Cybercab, a two-seat self-driving vehicle with no steering wheel or pedals, crashed into a roadside barrier in Round Rock, Texas, in the United States, on 15 December 2026. No passengers were aboard and no one was hurt. The local police are investigating, and the US road safety regulator says it is gathering information.</p>\n<h2>What happened, according to official sources</h2>\n<p>The Round Rock Police Department told <a href=\"https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion\">TechCrunch</a> that officers responded to a single-vehicle crash involving a Cybercab on westbound RM 620, a road north of Austin. Its preliminary finding, as reported by TechCrunch and <a href=\"https://cbsaustin.com/news/local/tesla-robotaxi-app-blocks-rides-in-round-rock-and-pflugerville-after-cybercab-crash\">CBS Austin</a>, is that the vehicle was taking evasive action to avoid a possible collision. A police spokesperson said: \"The circumstances surrounding the crash remain under investigation, and RRPD has requested video footage from Tesla for further review.\" No citations were issued, and the police expect to give an update in the coming week, <a href=\"https://cbsaustin.com/news/local/tesla-robotaxi-app-blocks-rides-in-round-rock-and-pflugerville-after-cybercab-crash\">CBS Austin reports</a>.</p>\n<p>The National Highway Traffic Safety Administration (NHTSA), the US federal road safety regulator, told <a href=\"https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion\">TechCrunch</a> it is aware of the crash and in contact with Tesla. It said it has not opened a formal investigation.</p>\n<h2>What changed afterwards</h2>\n<p>Tesla had expanded its robotaxi service to suburbs north of Austin in early December. After the crash, the company's app showed rides to Round Rock and nearby Pflugerville as \"service blocked,\" <a href=\"https://cbsaustin.com/news/local/tesla-robotaxi-app-blocks-rides-in-round-rock-and-pflugerville-after-cybercab-crash\">CBS Austin found</a>. <a href=\"https://qz.com/tesla-robotaxi-cybercab-crash-austin-roads-121826\">Quartz</a> and TechCrunch report that an independent tracker shows no Cybercab activity in Round Rock, while service continues in central Austin. Tesla has not said publicly whether this change is linked to the crash. It did not respond to requests for comment from TechCrunch or Quartz.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>What the vehicle was avoiding, and whether another car was involved.</li>\n<li>How fast it was going and what its systems detected.</li>\n<li>Whether Tesla has handed over the video the police asked for.</li>\n<li>Whether there was any remote supervision at the time.</li>\n<li>When service in the suburbs will resume, and whether NHTSA will take further steps.</li>\n</ul>\n<p>We will not speculate about the cause. The police investigation is the place for that.</p>\n<h2>Which Directives cover this risk</h2>\n<p>A vehicle with no steering wheel has no one inside who can take over. That makes two things central. The first is <a href=\"https://humasure.org/directives/#d2\">Directive 2, bounded autonomy</a>: a clear, tested limit on where and in what conditions the vehicle may drive on its own. The second is <a href=\"https://humasure.org/directives/#d3\">Directive 3, physical safety</a>: what the vehicle does when something unexpected happens. <a href=\"https://humasure.org/directives/#d9\">Directive 9, accountable</a>, covers the record of what happened. The police request for video shows why that record matters.</p>\n<h2>Questions anyone can ask</h2>\n<p>Incidents like this are a reason independent standards exist, not a reason to fear the technology. For any self-driving service, you can ask: where exactly is it allowed to drive on its own, and who decided? What does it do when it cannot avoid a hazard safely? Who can stop it remotely, and how fast? Who keeps the recordings, and who can see them after a crash? Who answers to the public when something goes wrong? More questions are on our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> page.</p>"
+}

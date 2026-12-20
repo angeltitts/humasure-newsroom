@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-20-canada-prepare-for-digital-disruption-test-devices-offline",
+  "type": "news",
+  "slug": "canada-prepare-for-digital-disruption-test-devices-offline",
+  "title": "Canada asks households to plan for digital outages and test devices offline",
+  "excerpt": "Canada's cyber agency says AI is making attacks faster. Its new checklist asks people to keep cash and paper records and check smart devices work by hand.",
+  "category": "News",
+  "tags": [
+    "Canada",
+    "North America",
+    "cybersecurity",
+    "smart home",
+    "connected devices",
+    "resilience"
+  ],
+  "directives": [
+    "D1",
+    "D6",
+    "D3",
+    "D4"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Canadian Centre for Cyber Security: Preparing for a digital disruption (ITSAP.10.009), updated 15 December 2026",
+      "url": "https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009"
+    },
+    {
+      "title": "Canadian Centre for Cyber Security: Digital disruption checklist",
+      "url": "https://www.cyber.gc.ca/en/node/8609"
+    },
+    {
+      "title": "CP24 / The Canadian Press: Ottawa wants Canadians to prepare for digital disruptions — here's a checklist (15 December 2026)",
+      "url": "https://www.cp24.com/news/canada/2026/12/15/ottawa-wants-canadians-to-prepare-for-digital-disruptions-heres-a-checklist/"
+    }
+  ],
+  "body_html": "<p>Canada's national cybersecurity agency is asking households to prepare for days when phones, payments, apps or smart-home devices stop working. In December 2026, the Canadian Centre for Cyber Security updated its guidance <a href=\"https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009\">Preparing for a digital disruption (ITSAP.10.009)</a> and published a <a href=\"https://www.cyber.gc.ca/en/node/8609\">household checklist</a> to go with it. Canadian media <a href=\"https://www.cp24.com/news/canada/2026/12/15/ottawa-wants-canadians-to-prepare-for-digital-disruptions-heres-a-checklist/\">reported the checklist</a> on 15 December.</p>\n<p>The Cyber Centre is part of the Communications Security Establishment, a federal government agency.</p>\n<h2>Why now</h2>\n<p>The agency says digital disruptions \"will probably become more frequent, more widespread, and more difficult to manage.\" It points to artificial intelligence as one reason: it says AI speeds up the threat and makes attacks faster, more scalable and more convincing. It also notes that one failure can spread through connected services, and that fixes rushed out under pressure can cause problems of their own. The guidance is a warning to prepare. It does not describe a specific attack.</p>\n<h2>Four steps</h2>\n<ol>\n<li><strong>Know what you depend on:</strong> communications, payments, navigation, cloud storage, health apps and smart-home systems.</li>\n<li><strong>Plan how to manage without them:</strong> printed phone numbers and records, paper maps, more than one way to pay, some cash in small bills, and charged power banks.</li>\n<li><strong>Test before you need it.</strong> The agency's advice: \"Turn off Wi-Fi and mobile data and test whether important apps and devices still work without Internet.\" That includes offline maps, password managers and the manual controls of smart-home devices.</li>\n<li><strong>Update the plan</strong> as your devices and services change.</li>\n</ol>\n<p>The checklist also asks households to keep supplies for at least 72 hours and to plan ahead for people who rely on powered medical devices, refrigerated medicine or home care.</p>\n<h2>Staying safe during and after</h2>\n<p>The guidance expects false information during an outage, some of it made with AI. It suggests a family \"safe word\" to check urgent requests for money or personal details. If a payment fails, people should not repeat it straight away but check with their bank through official channels. They should not change settings or reset equipment unless their provider says so, and they should keep security features switched on. In the agency's words: \"Do not weaken your security to get back online.\"</p>\n<p>Once a provider confirms that services are safely back, the guidance suggests changing important passwords, turning on multi-factor authentication and watching accounts for unusual activity for several weeks.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Being able to work a device by hand, with a physical key or a manual mode, is a direct form of human control. It is the everyday side of <a href=\"https://humasure.org/directives/#d1\">Directive 1, always stoppable</a>, and <a href=\"https://humasure.org/directives/#d3\">Directive 3, physical safety</a>. The advice to keep devices updated and protected reflects <a href=\"https://humasure.org/directives/#d6\">Directive 6, secure and supported</a>. The warning about convincing fakes links to <a href=\"https://humasure.org/directives/#d4\">Directive 4, honest identity</a>.</p>\n<p>The checklist is written for Canada, but most of it works anywhere. For questions you can ask a maker before you buy a connected device or robot, see Humasure's <a href=\"https://humasure.org/security/\">security page</a>.</p>"
+}

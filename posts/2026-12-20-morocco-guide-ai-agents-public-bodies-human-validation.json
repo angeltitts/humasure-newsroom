@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-20-morocco-guide-ai-agents-public-bodies-human-validation",
+  "type": "news",
+  "slug": "morocco-guide-ai-agents-public-bodies-human-validation",
+  "title": "Morocco guide: sort data first, limit AI agents, a person approves decisions",
+  "excerpt": "Morocco's cybersecurity authority has issued good-practice advice for public bodies: no consumer AI for sensitive data, and limits on agents that act on their own.",
+  "category": "Regulation",
+  "tags": [
+    "Morocco",
+    "Africa",
+    "Middle East and North Africa",
+    "AI agents",
+    "cybersecurity",
+    "public sector"
+  ],
+  "directives": [
+    "D2",
+    "D9",
+    "D5",
+    "D6"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "SNRTnews: Intelligence artificielle : la DGSSI pose les garde-fous d'un usage sécurisé (14 December 2026, in French)",
+      "url": "https://snrtnews.com/fr/article/intelligence-artificielle-la-dgssi-pose-les-garde-fous-dun-usage-securise-164126"
+    },
+    {
+      "title": "Finances News Hebdo: Intelligence artificielle : la DGSSI trace les contours d'un usage maîtrisé (15 December 2026, in French)",
+      "url": "https://fnh.ma/articles/intelligence-artificielle-la-dgssi-trace-les-contours-d-un-usage-maitrise"
+    },
+    {
+      "title": "CEA Digital Law: Morocco: the DGSSI issues a guide on the secure use of AI (17 December 2026)",
+      "url": "https://ceadigilaw.org/en/blog/morocco-the-dgssi-issues-a-guide-on-the-secure-use-of-ai/"
+    }
+  ],
+  "body_html": "<p>Morocco's national cybersecurity authority has published a good-practice guide on using artificial intelligence safely in public bodies. Its central idea is simple: before anyone uses an AI tool, they should know how sensitive the information is, what kind of service will handle it, and how much the AI is allowed to do on its own.</p>\n<p>The guide comes from the Directorate General of Information Systems Security (DGSSI), the government body responsible for cybersecurity in Morocco. Moroccan media reported its first version in mid-December 2026; <a href=\"https://fnh.ma/articles/intelligence-artificielle-la-dgssi-trace-les-contours-d-un-usage-maitrise\">one report</a> gives the publication date as 10 December. It is aimed at public administrations and at operators of \"vital infrastructure\", such as energy or transport, that fall under Morocco's cybersecurity law, <a href=\"https://ceadigilaw.org/en/blog/morocco-the-dgssi-issues-a-guide-on-the-secure-use-of-ai/\">Law No. 05-20</a>.</p>\n<h2>Recommendations, not new law</h2>\n<p>The guide is advice, not a binding rule. <a href=\"https://snrtnews.com/fr/article/intelligence-artificielle-la-dgssi-pose-les-garde-fous-dun-usage-securise-164126\">According to a report on the guide</a>, each body is asked to adapt it to its own situation, and it does not replace existing laws. A self-assessment of 71 questions comes with it, but the report notes that this is not an audit or a certification.</p>\n<h2>The risks it names</h2>\n<p>One detailed summary of the guide lists six main risks:</p>\n<ul>\n<li>information shared with an AI service being kept or reused by the provider;</li>\n<li>answers that are wrong or invented;</li>\n<li>hidden instructions planted in documents, emails or web pages to steer an AI (\"prompt injection\");</li>\n<li>AI agents with too much autonomy;</li>\n<li>a provider failing, or too much dependence on one;</li>\n<li>staff using AI tools nobody has approved, sometimes called \"shadow AI\".</li>\n</ul>\n<h2>Sort the information, then decide</h2>\n<p>The guide sorts information into four levels: public, internal, protected and sensitive. It sorts AI solutions into four kinds, from consumer services anyone can sign up for to systems an organisation runs itself. Each combination is then marked as allowed, allowed with conditions, or not allowed. <a href=\"https://snrtnews.com/fr/article/intelligence-artificielle-la-dgssi-pose-les-garde-fous-dun-usage-securise-164126\">The guidance says</a> that consumer AI services should not be used for internal, protected or sensitive information. <a href=\"https://fnh.ma/articles/intelligence-artificielle-la-dgssi-trace-les-contours-d-un-usage-maitrise\">Another report</a> adds that consumer assistants do not necessarily offer the guarantees needed for confidential material.</p>\n<h2>Limits on AI agents</h2>\n<p>AI agents are tools that can take actions, not just write text. The guide distinguishes four levels of autonomy, from help with drafting up to carrying out actions on systems without a person checking each step. Agents that act without routine human checks need extra security, <a href=\"https://snrtnews.com/fr/article/intelligence-artificielle-la-dgssi-pose-les-garde-fous-dun-usage-securise-164126\">according to published summaries</a>, and should not run critical processes in vital infrastructure unless this is expressly approved after a risk analysis. <a href=\"https://ceadigilaw.org/en/blog/morocco-the-dgssi-issues-a-guide-on-the-secure-use-of-ai/\">One legal analysis</a> summarises the approach as least privilege plus human validation of sensitive actions.</p>\n<p>For staff, the message is that AI is an assistant, not an authority. Facts, figures and legal references should be checked. Official documents and decisions with legal, financial or practical effects should be approved by an authorised person. Organisations are asked to keep an inventory of AI uses, approve new ones in advance, train staff, check suppliers and set up ways to detect and handle AI-related incidents.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>The guide links two ideas Humasure also puts side by side: keep autonomy bounded (<a href=\"https://humasure.org/directives/#d2\">Directive 2</a>) and keep a named person answerable for decisions (<a href=\"https://humasure.org/directives/#d9\">Directive 9</a>). Its rules on where data may go match <a href=\"https://humasure.org/directives/#d5\">Directive 5, private by default</a>, and its attention to hidden instructions and supplier failure reflects <a href=\"https://humasure.org/directives/#d6\">Directive 6, secure and supported</a>. As Humasure puts it: \"A hacked robot is one nobody is in charge of.\" More on that is on our <a href=\"https://humasure.org/security/\">security page</a>.</p>\n<p>What is not yet known: the full text was not available to us, so details here come from three published summaries that differ slightly. It is also too early to know how widely public bodies will use the guide.</p>"
+}

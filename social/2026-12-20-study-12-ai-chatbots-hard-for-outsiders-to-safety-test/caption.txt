@@ -1,0 +1,10 @@
+Study: 12 popular AI chatbots are hard for independent testers to check
+
+Transluce found legal or technical barriers to outside safety testing at all 12 chatbots it reviewed. It did not measure whether the chatbots themselves are safe.
+
+Why it matters: D9 Accountable, D7 No manipulation, D4 Honest identity.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Transluce; PPC Land; Crypto Briefing.
+
+#HumanInCharge #AISafety #RobotSafety #AIResearch

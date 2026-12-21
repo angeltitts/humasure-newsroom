@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-21-govee-smart-home-flaw-remote-control-fixed",
+  "type": "news",
+  "slug": "govee-smart-home-flaw-remote-control-fixed",
+  "title": "Govee fixes flaw that let a researcher control smart home devices remotely",
+  "excerpt": "A researcher showed a shared secret in Govee's app could open accounts and switch on devices, including a kettle. Govee says it found no sign of misuse; more fixes follow by March 2027.",
+  "category": "News",
+  "tags": [
+    "global",
+    "Spain",
+    "security",
+    "smart home",
+    "connected devices",
+    "incident"
+  ],
+  "directives": [
+    "D6",
+    "D3",
+    "D5",
+    "D10"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "Malwarebytes: A not-so-secret key exposed every Govee smart device on the planet (18 December 2026)",
+      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet"
+    },
+    {
+      "title": "Security Affairs: Christmas smart lights could have exposed 14.7 million Govee users to hackers (18 December 2026)",
+      "url": "https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html"
+    },
+    {
+      "title": "AppleInsider: Govee's security flaw shows the risks of putting everyday appliances online (17 December 2026)",
+      "url": "https://appleinsider.com/articles/26/12/17/govees-security-flaw-shows-the-risks-of-putting-everyday-appliances-online"
+    },
+    {
+      "title": "Gadget Review: Govee app exposed 399,000 home coordinates; fixes run to 2027 (17 December 2026)",
+      "url": "https://www.gadgetreview.com/govee-app-exposed-399000-home-coordinates-fixes-run-to-2027"
+    }
+  ],
+  "body_html": "<p>Govee, a maker of smart lights, plugs, kettles, heaters and garden water timers sold around the world, has fixed a security flaw that let an outside researcher sign in to other people's accounts and control their devices. The findings were made public in the week of 17 December 2026. Govee says it has found no evidence that anyone exploited the flaw or accessed customer data without permission. Further fixes are due by the end of March 2027.</p>\n<h2>What happened</h2>\n<p>Security researcher Sammy Azdoufal, who is based in Barcelona, Spain, found that the Govee Home app relied on a secret value built into the app itself to check that a login session was genuine, <a href=\"https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet\">Malwarebytes</a> reports. Because that value was the same for everyone and could be found by examining the app, it could be used to create sessions for other accounts. Reports describe the technical details slightly differently, but agree on the effect.</p>\n<p>In tests arranged with journalists who agreed to take part, the researcher switched devices on and off from afar, including outdoor lights, a water timer and a kettle with no water in it, according to <a href=\"https://appleinsider.com/articles/26/12/17/govees-security-flaw-shows-the-risks-of-putting-everyday-appliances-online\">AppleInsider</a> and <a href=\"https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html\">Security Affairs</a>. The kettle's built-in protection stopped it boiling dry, Malwarebytes reports. The researcher could also see location data the app stores to run sunrise and sunset schedules.</p>\n<p>By the researcher's own analysis, the flaw could have reached about 37 million devices across more than 600 product types and around 14.7 million email addresses, with home coordinates stored for about 399,000 accounts, <a href=\"https://www.gadgetreview.com/govee-app-exposed-399000-home-coordinates-fixes-run-to-2027\">Gadget Review</a> reports. These are estimates of what was exposed, not counts of accounts anyone actually entered.</p>\n<h2>The company's response</h2>\n<p>Govee fixed the root cause within three days of being told and most of the critical issues within about another nine days, Malwarebytes reports. In a statement quoted by Malwarebytes, Govee said: \"We take these findings seriously.\" It called the shared key an oversight in its development process. Two vulnerability records, CVE-2026-127225 and CVE-2026-127226, have been published. The researcher has said the fixes appear to close the flaw, but cannot undo any changes made to an account before they arrived.</p>\n<h2>What is still unknown</h2>\n<p>Humasure has not found a security notice from Govee on its own website; the company's statements are reported by news outlets. It is not public exactly which remaining issues are due to be fixed by March 2027, how long location data is kept, or whether customers can remove it while keeping scheduled automations. Govee says it has no evidence of misuse, and no independent body has reported any.</p>\n<h2>Which Directive covers this risk</h2>\n<p>When a connected appliance can heat, switch or water things, a security flaw is also a physical safety question. <a href=\"https://humasure.org/directives/#d6\">D6 Secure and supported</a> asks that devices are protected against takeover and fixed quickly when something is found. <a href=\"https://humasure.org/directives/#d3\">D3 Physical safety</a> asks that built-in protections, like a kettle's dry-boil cut-off, work even when a remote command is wrong. <a href=\"https://humasure.org/directives/#d5\">D5 Private by default</a> covers location data, and <a href=\"https://humasure.org/directives/#d10\">D10 Safe for its whole life</a> covers support over the years a device stays in a home. Humasure often says that a hacked robot is one nobody is in charge of; the same is true of a hacked kettle or heater.</p>\n<h2>What you can do and ask</h2>\n<p>Security writers suggest updating the app and device software, checking the account's sharing list and removing anyone unfamiliar, deleting automations you do not recognise, using a unique password with two-step sign-in, and not leaving kettles, heaters or water timers running unattended.</p>\n<p>Questions anyone can ask a maker of connected devices: how are accounts protected, how fast are flaws fixed, will the appliance stay safe if someone sends it the wrong command, and where is my location data kept? More at <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> and <a href=\"https://humasure.org/security/\">security</a>.</p>"
+}

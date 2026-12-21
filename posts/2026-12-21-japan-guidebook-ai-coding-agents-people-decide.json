@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-21-japan-guidebook-ai-coding-agents-people-decide",
+  "type": "news",
+  "slug": "japan-guidebook-ai-coding-agents-people-decide",
+  "title": "Japan's guide for AI-built government systems: people set tests and decide",
+  "excerpt": "Japan's Digital Agency says AI coding tools must work in a sandbox, may not change agreed tests, and must hand back to a person after two failed fixes.",
+  "category": "Regulation",
+  "tags": [
+    "Japan",
+    "Asia-Pacific",
+    "AI agents",
+    "AI coding",
+    "public sector",
+    "human oversight"
+  ],
+  "directives": [
+    "D1",
+    "D2",
+    "D6",
+    "D9"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Digital Agency (Japan): AI-Driven Development Practical Guidebook published (press release, 17 December 2026, Japanese)",
+      "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79"
+    },
+    {
+      "title": "TechnoEdge: Digital Agency AI-Driven Development Practical Guidebook, confirmed tests are not to be touched by AI (17 December 2026, Japanese)",
+      "url": "https://www.techno-edge.net/article/2026/12/17/6049.html"
+    },
+    {
+      "title": "BOXIL Magazine: Digital Agency publishes guidance on AI-driven development, setting conditions for AI use in contracted work (Japanese)",
+      "url": "https://boxil.jp/mag/a12896/"
+    }
+  ],
+  "body_html": "<p>Japan's Digital Agency, the government department that runs the country's digital services, published an \"AI-Driven Development Practical Guidebook\" on 17 December 2026. It sets out how civil servants and the companies they hire should use AI tools, including AI coding agents that write and run software on their own, when building government information systems.</p>\n<p>The guidebook (document DS-930) is part of the agency's series of standard guidelines for digital government. It is a reference, not a law: according to <a href=\"https://boxil.jp/mag/a12896/\">one Japanese report</a>, it does not bind contractors directly, so government buyers are expected to write its conditions into contracts and tender documents. The agency says engineers outside government can use it too.</p>\n<h2>Four principles, and people make the final call</h2>\n<p>The agency's <a href=\"https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79\">announcement</a> lists four basic principles: safety first, human-centred, quality-oriented and continuous improvement. Reports on the guidebook say a person must check AI-written code and proposals and decide whether to adopt, change or reject them, and that responsibility stays with people. \"The AI generated it\" is not accepted as a reason for a defect going unchecked.</p>\n<h2>AI may not move the goalposts</h2>\n<p>One rule deals with a familiar weakness of AI coding tools: making a program look correct by changing the test rather than fixing the program. Under the guidebook, people set the expected results of tests from the requirements, and, as <a href=\"https://www.techno-edge.net/article/2026/12/17/6049.html\">a Japanese technology news site</a> summarises it, tests that have been agreed are not changed by the AI that writes the code. A program's own output may not be used as its expected result, and an AI's assessment alone cannot pass a quality check.</p>\n<p>There is also a stop rule. If two attempts using the same approach to fix a problem fail, the AI does not try a third time; a person decides what happens next, the same report says.</p>\n<h2>Limits on what the tools can reach</h2>\n<p>The guidebook gives example settings for AI coding tools. They keep the tool inside a sandbox (a closed-off working area), turn off modes that skip all confirmations, and block access to stored passwords and to outside networks. Business work may not be done through staff's personal AI accounts or keys; approved tools must be managed by the organisation, must not train on what is typed in, and must have known data storage and retention, according to the reports.</p>\n<p>Information is sorted before use: public material may be entered, personal data and unpublished designs only into tools approved for confidential work, and specially designated secrets never. Anything not yet classified stays out until it is.</p>\n<p>For web applications built by talking to an AI and then put online, three checks must pass before release: sign-in is in place, each user's data is kept separate, and there is no unintended route for data to leak. If one fails, the release stops.</p>\n<h2>Contractors still answer for the work</h2>\n<p>Companies building systems for the government remain fully responsible under their contracts when they use AI, and the guidebook says this should be written into the contract. Contractors must say which tools, inputs and checks they will use and get approval first, and they may not let AI run on the government's real data before that approval. At the end of a contract, accounts and access keys are revoked and AI conversation histories deleted, according to reports. Records of AI use can be kept per task rather than per prompt.</p>\n<p>The agency says checklists for before work starts, before release and for incidents will follow as separate attachments. This summary relies on the agency's announcement and two Japanese news reports; Humasure has not yet read the full guidebook.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>The guidebook turns several ideas behind the <a href=\"https://humasure.org/directives/\">Humasure Directives</a> into everyday working rules. A fixed point where an AI must stop and hand back to a person reflects <a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a>. Sandboxes, blocked credentials and no access to real data without approval are <a href=\"https://humasure.org/directives/#d2\">D2 Bounded autonomy</a> and <a href=\"https://humasure.org/directives/#d6\">D6 Secure and supported</a>. And keeping contractors responsible for AI-made work, with people setting the tests, is <a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>: someone answers for it.</p>\n<p>The guide is written for government software, but the questions travel. Anyone using an AI agent at work can ask: who decides when it stops, what can it reach, and who answers if it gets something wrong? More on this at <a href=\"https://humasure.org/ai-at-work/\">AI at work</a>.</p>"
+}

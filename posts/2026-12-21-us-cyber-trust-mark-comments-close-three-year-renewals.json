@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-21-us-cyber-trust-mark-comments-close-three-year-renewals",
+  "type": "news",
+  "slug": "us-cyber-trust-mark-comments-close-three-year-renewals",
+  "title": "US Cyber Trust Mark: comments close 23 December on three-year security renewals",
+  "excerpt": "The US communications regulator proposes that smart devices carrying its cyber label be rechecked every three years, with a public registry showing support dates and sensors.",
+  "category": "Regulation",
+  "tags": [
+    "United States",
+    "security",
+    "Cyber Trust Mark",
+    "connected devices",
+    "labels"
+  ],
+  "directives": [
+    "D6",
+    "D10",
+    "D5",
+    "D9"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Federal Register: Cybersecurity Labeling for Internet of Things (FCC, PS Docket No. 23-239, DA 26-1162), public inspection copy",
+      "url": "https://public-inspection.federalregister.gov/2026-23812.pdf"
+    },
+    {
+      "title": "Nextgov/FCW: FCC weighs three-year security renewals for Cyber Trust Mark products",
+      "url": "https://www.nextgov.com/cybersecurity/2026/11/fcc-weighs-three-year-security-renewals-cyber-trust-mark-products/417404/"
+    },
+    {
+      "title": "Cybersecurity Dive: FCC to propose regulations for Cyber Trust Mark IoT labeling program",
+      "url": "https://www.cybersecuritydive.com/news/fcc-cyber-trust-mark-internet-of-things-regulation-proposal/875328/"
+    },
+    {
+      "title": "Cooley: FCC Advances US Cyber Trust Mark Program, Labeling and Certification Requirements",
+      "url": "https://www.cooley.com/news/insight/2026/2026-11-10-fcc-advances-us-cyber-trust-mark-program"
+    }
+  ],
+  "body_html": "<p>The public comment period on how the United States' voluntary security label for smart devices, the U.S. Cyber Trust Mark, should work in practice closes on <strong>23 December 2026</strong>. The proposals come from the Federal Communications Commission (FCC), the US regulator for communications and radio devices. Its Public Safety and Homeland Security Bureau released them on 27 October 2026, and they were published in the Federal Register, the US government's official journal, on 23 November 2026. Reply comments are due 45 days after publication, which falls on 7 January 2027.</p>\n<p>The Cyber Trust Mark is meant to help people pick connected products, such as cameras, smart speakers and other home devices, that meet a set of security requirements. No product carries the mark yet: the FCC still has to finalise these rules before the programme can operate.</p>\n<h2>Security checks that expire</h2>\n<p>The biggest proposal is that a product's certification would not last forever. A committee of stakeholders had recommended renewal every five years. The bureau disagreed, writing: \"we propose to adopt a three-year renewal cycle\". According to Nextgov, the bureau argued that a five-year period \"does not adequately align\" with how fast security risks change.</p>\n<p>At renewal, a product would be tested against any new or revised requirements and against at least 70% of the remaining ones, according to the notice. Makers would need to apply well before the certificate runs out, or the certification would lapse.</p>\n<h2>Checks after products go on sale</h2>\n<p>The notice also proposes post-market surveillance: independent bodies would pick a share of certified products and test them again after they reach shops. Cybersecurity Dive reports a further \"ad-hoc\" option, under which devices could be collected and tested after a major cyberattack involving hacked products. The FCC also asks whether baby monitors, home security cameras and products marketed to children should face more frequent checks, and how to stop counterfeit labels.</p>\n<h2>What buyers would see</h2>\n<ul>\n<li><strong>A label with a QR code</strong> linking to a government-hosted registry, with smaller label options for small products.</li>\n<li><strong>A support period</strong>, shown as a date until which the maker promises security updates.</li>\n<li><strong>Sensor disclosure</strong>: whether the product can collect video, audio or location data.</li>\n<li><strong>A clear warning</strong> in the registry if a product's certification has lapsed or been revoked.</li>\n<li>Information in English and Spanish, with attention to accessibility.</li>\n</ul>\n<h2>What is still unknown</h2>\n<p>The technical security requirements themselves will come in a separate notice. The FCC has not said when the final rules will be adopted or when labelled products will reach shops; the FCC commissioner overseeing the rollout has said she hopes it will be within a year, according to Nextgov and Cooley. It is also not yet clear which product categories, such as home robots or AI-enabled devices, will be covered first.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>A security label is only useful if it stays true. Rechecking products after sale and after renewal periods reflects <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>, and <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a>. Showing which sensors a device has supports <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>, and a public registry that shows lapsed certificates supports <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. A hacked device is one nobody is in charge of; Humasure's <a href=\"https://humasure.org/security/\">security page</a> explains why security is part of staying in control.</p>\n<p>The proceeding is PS Docket No. 23-239, and the notice is document DA 26-1162.</p>"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-21-home-cameras-and-baby-monitors-keep-them-private",
+  "type": "guide",
+  "slug": "home-cameras-and-baby-monitors-keep-them-private",
+  "title": "Home cameras and baby monitors: how to keep them private and in your control",
+  "excerpt": "Connected cameras see into the most private parts of a home. Official advice from four countries on passwords, remote access, updates and filming the neighbours.",
+  "category": "Explainers",
+  "tags": [
+    "global",
+    "United Kingdom",
+    "Ireland",
+    "Canada",
+    "Australia",
+    "security",
+    "privacy",
+    "connected devices",
+    "home"
+  ],
+  "directives": [
+    "D5",
+    "D6",
+    "D1",
+    "D10"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "UK National Cyber Security Centre: 'Smart' security cameras: using them safely in your home",
+      "url": "https://www.ncsc.gov.uk/sites/default/files/pdfs/publication/smart-security-cameras-using-them-safely-in-your-home.pdf"
+    },
+    {
+      "title": "UK National Cyber Security Centre: Smart devices: using them safely in your home",
+      "url": "https://ncsc.gov.uk/guidance/smart-devices-in-the-home"
+    },
+    {
+      "title": "Government of Canada, Get Cyber Safe: Cyber security tips for your baby gear",
+      "url": "https://www.getcybersafe.gc.ca/en/blogs/cyber-security-tips-your-baby-gear"
+    },
+    {
+      "title": "Australian Signals Directorate: Internet of Things devices",
+      "url": "https://www.cyber.gov.au/protect-yourself/securing-your-devices/how-secure-your-devices/internet-things-devices"
+    },
+    {
+      "title": "UK Information Commissioner's Office: Domestic CCTV systems",
+      "url": "https://ico.org.uk/for-the-public/domestic-cctv-systems/"
+    },
+    {
+      "title": "Ireland Data Protection Commission: Guidance on the use of domestic CCTV",
+      "url": "https://www.dataprotection.ie/en/dpc-guidance/guidance-use-domestic-cctv"
+    }
+  ],
+  "body_html": "<p>Security cameras, video doorbells and baby monitors are bought to make a home feel safer. Because they see and sometimes hear inside it, they also need the most care. Government cyber security and privacy agencies in the United Kingdom, Ireland, Canada and Australia give similar, practical advice. This guide brings it together.</p>\n<h2>Before you buy</h2>\n<ul>\n<li><strong>Ask whether you need a connected one.</strong> Canada's Get Cyber Safe programme notes that baby monitors using radio signals, rather than Wi-Fi and the internet, are considered very secure. Australia's Signals Directorate puts it simply: \"Devices that are not connected to the internet are much less likely to be compromised.\"</li>\n<li><strong>Check how long it will get security updates.</strong> The UK National Cyber Security Centre (NCSC) suggests treating the support date as a \"use by\" date for the device.</li>\n<li><strong>Check that you can change the password</strong> and what data the device collects, as Australia's guidance advises.</li>\n</ul>\n<h2>The first hour after setting it up</h2>\n<ol>\n<li><strong>Change any default password</strong> to a strong one. The NCSC suggests three random words. Default or easy-to-guess passwords are the main way strangers reach live camera feeds, according to its camera guidance.</li>\n<li><strong>Turn on two-step verification</strong> for the camera's account if it is offered.</li>\n<li><strong>Turn on automatic updates</strong>, or check for new software regularly.</li>\n<li><strong>Decide whether you need to watch from outside the home.</strong> If not, switch off remote viewing. The NCSC notes this may also stop alerts and links to voice assistants, so it is a trade-off to choose deliberately.</li>\n<li><strong>Turn off features you do not use</strong>, such as a microphone, and put the device on a separate guest Wi-Fi network if your router offers one, as Australian and Canadian guidance recommends.</li>\n<li><strong>Read the privacy settings</strong> in the app and give it only the access it needs.</li>\n</ol>\n<h2>If you film beyond your own walls</h2>\n<p>A doorbell or outdoor camera can easily capture the street or a neighbour's garden. In the UK, the Information Commissioner's Office (ICO) says this is not in itself illegal, but data protection law then applies. It advises telling people you are recording, pointing cameras away from others or using privacy masking, deleting footage regularly, and, in most circumstances, sharing or deleting recordings of people who ask. Ireland's Data Protection Commission says a home camera should only operate to capture images within the owner's own property, and warns against posting footage online; give it to the police instead. Rules differ between countries, so check your own privacy regulator's guidance.</p>\n<h2>If something seems wrong</h2>\n<p>If you think someone else has taken control of a device, the NCSC advises resetting it using the maker's instructions and then setting new passwords. Before you sell or give a camera away, do a factory reset, remove it from your account and take out any memory card, as Australian guidance recommends. To report a security flaw, look for a \"report a security issue\" page on the maker's website; for a safety problem, contact the seller and your national product safety authority. More guides are on <a href=\"https://humasure.org/news/\">Humasure News</a>.</p>\n<h2>Why this matters for staying in charge</h2>\n<p>A camera should show its footage to you and the people you choose, and nobody else. That is the idea behind <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>, and <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>. Being able to switch off remote access or a microphone reflects <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>, and a clear support date reflects <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a>. A hacked camera is one nobody is in charge of. Before buying, Humasure's <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> and <a href=\"https://humasure.org/security/\">security page</a> can help.</p>"
+}

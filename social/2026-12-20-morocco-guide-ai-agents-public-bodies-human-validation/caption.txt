@@ -1,0 +1,10 @@
+Morocco guide: sort data first, limit AI agents, a person approves decisions
+
+Morocco's cybersecurity authority has issued good-practice advice for public bodies: no consumer AI for sensitive data, and limits on agents that act on their own.
+
+Why it matters: D2 Bounded autonomy, D9 Accountable, D5 Private by default.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: SNRTnews; Finances News Hebdo; CEA Digital Law.
+
+#HumanInCharge #AISafety #RobotSafety #AIRegulation

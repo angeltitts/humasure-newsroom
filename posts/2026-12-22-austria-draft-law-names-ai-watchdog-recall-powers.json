@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-22-austria-draft-law-names-ai-watchdog-recall-powers",
+ "type": "news",
+ "slug": "austria-draft-law-names-ai-watchdog-recall-powers",
+ "title": "Austria drafts law naming its AI watchdog, with powers to restrict and recall AI",
+ "excerpt": "Austria's draft AI Implementation Act, sent out for review on 16 December 2026, sets up an AI market surveillance authority and a single place for people to report problems.",
+ "category": "Regulation",
+ "tags": [
+  "Austria",
+  "European Union",
+  "Europe",
+  "EU AI Act",
+  "AI law",
+  "enforcement"
+ ],
+ "directives": [
+  "D9",
+  "D1",
+  "D10",
+  "D4"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "Austrian Federal Chancellery: Neue KI-Aufsicht bei der RTR (16 December 2026, in German)",
+   "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/12/neue-ki-aufsicht-bei-der-rtr.html"
+  },
+  {
+   "title": "OTS: Federal Chancellery press release OTS0091, 16 December 2026 (in German)",
+   "url": "https://www.ots.at/presseaussendung/OTS_20261216_OTS0091/neue-ki-aufsicht-bei-der-rtr-klare-regeln-fuer-deepfakes-und-chatbots"
+  },
+  {
+   "title": "ITWelt.at: KI-Radar AT #04, a law for AI supervision goes into review (17 December 2026, in German)",
+   "url": "https://itwelt.at/news/ki-radar-at-04-ein-gesetz-fuer-die-ki-aufsicht-geht-in-begutachtung/"
+  },
+  {
+   "title": "Wirtschaftsjournal: Neue KI-Aufsicht, what companies in Austria face from 2027 (17 December 2026, in German)",
+   "url": "https://wirtschaftsjournal.com/neue-ki-aufsicht-das-droht-firmen-in-oesterreich-ab/"
+  }
+ ],
+ "body_html": "<p>Austria's government has published a draft law that decides who will check AI systems in the country and what they may do when something is wrong. The draft, called the KI-Durchführungsgesetz (roughly, the AI Implementation Act), <a href=\"https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/12/neue-ki-aufsicht-bei-der-rtr.html\">went out for public review on 16 December 2026</a>, the Federal Chancellery said.</p>\n<p>The EU AI Act sets common rules for AI across the European Union, but each member state must name the authorities that enforce them. Denmark adopted its own enforcement law this month; Austria is now at the draft stage.</p>\n<h2>A new AI market surveillance authority</h2>\n<p>The draft creates an AI market surveillance authority inside RTR, Austria's regulator for broadcasting and telecoms. It builds on RTR's existing AI service centre, which already answers questions about the AI Act. The government says advice and supervision will be <a href=\"https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/12/neue-ki-aufsicht-bei-der-rtr.html\">kept organisationally separate</a>.</p>\n<p>The new authority would directly oversee high-risk AI used in critical infrastructure such as electricity, gas and water supply, AI that assesses emergency calls, and AI in radio equipment such as Wi-Fi and Bluetooth devices, <a href=\"https://itwelt.at/news/ki-radar-at-04-ein-gesetz-fuer-die-ki-aufsicht-geht-in-begutachtung/\">ITWelt.at reports</a>.</p>\n<h2>Who checks what</h2>\n<p>Existing regulators keep their own fields, the <a href=\"https://www.ots.at/presseaussendung/OTS_20261216_OTS0091/neue-ki-aufsicht-bei-der-rtr-klare-regeln-fuer-deepfakes-und-chatbots\">press release says</a>:</p>\n<ul>\n<li><strong>Medical devices:</strong> the Federal Office for Safety in Health Care (BASG).</li>\n<li><strong>Banks, insurers and financial markets:</strong> the Financial Market Authority (FMA).</li>\n<li><strong>Data protection and fundamental rights,</strong> such as biometric recognition and AI in education or recruitment: the Data Protection Authority, which would also be the penalty authority for AI practices the AI Act bans outright.</li>\n<li><strong>Media,</strong> including labelling AI-generated content: the media regulator KommAustria.</li>\n<li><strong>Toys, machinery, lifts and ropeways:</strong> the market surveillance authorities that already cover those products.</li>\n</ul>\n<h2>Powers to fix, restrict and recall</h2>\n<p>Under the draft, authorities could order a defect to be fixed, restrict how an AI system is used, or have a product withdrawn from the market or recalled. For the most serious breaches, fines could reach <a href=\"https://wirtschaftsjournal.com/neue-ki-aufsicht-das-droht-firmen-in-oesterreich-ab/\">EUR 35 million or 7% of worldwide annual turnover</a>, in line with the maximums in the EU AI Act. Where no specialist authority is responsible, district administrative authorities would handle cases.</p>\n<h2>One door for the public</h2>\n<p>People who suspect an AI system breaks the rules would be able to contact RTR, which would pass the complaint to the right authority. RTR would also coordinate Austria's work with other EU regulators.</p>\n<p>The government's estimate is about EUR 4.3 million in 2027, rising to about EUR 9.8 million a year from 2031, and roughly 54 full-time staff. The law is meant to take effect on 1 April 2027, with some parts on 1 July 2027. The AI Act's rules for high-risk AI apply from 2 December 2027, and from 2 August 2028 for certain products, the <a href=\"https://itwelt.at/news/ki-radar-at-04-ein-gesetz-fuer-die-ki-aufsicht-geht-in-begutachtung/\">reports note</a>.</p>\n<h2>What is still unknown</h2>\n<p>The announcement promises clear rules for deepfakes and chatbots, but the published summaries do not describe a new national labelling duty beyond the AI Act's own rules. The deadline for comments in the review was not stated in the pages we read, and the draft may change before parliament votes on it.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Rules only protect people if someone can check them and act. A named authority with power to stop or recall a system supports <a href=\"https://humasure.org/directives/#d9\">accountability (D9)</a> and the ability to <a href=\"https://humasure.org/directives/#d1\">stop a system that is not safe (D1)</a>. Recall powers matter for <a href=\"https://humasure.org/directives/#d10\">safety across a product's whole life (D10)</a>, and a single place to report problems helps people act when something seems wrong.</p>"
+}

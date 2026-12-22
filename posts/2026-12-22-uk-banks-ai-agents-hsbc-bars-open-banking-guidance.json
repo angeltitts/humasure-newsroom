@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-22-uk-banks-ai-agents-hsbc-bars-open-banking-guidance",
+ "type": "news",
+ "slug": "uk-banks-ai-agents-hsbc-bars-open-banking-guidance",
+ "title": "UK banking and AI agents: one bank says no, industry body issues voluntary guidance",
+ "excerpt": "HSBC said on 16 December 2026 it does not allow third-party AI agents into customer accounts. Two days later, Open Banking Limited published interim guidance on identifying and controlling agents.",
+ "category": "News",
+ "tags": [
+  "United Kingdom",
+  "AI agents",
+  "banking",
+  "payments",
+  "security",
+  "human oversight"
+ ],
+ "directives": [
+  "D4",
+  "D2",
+  "D1",
+  "D9",
+  "D6"
+ ],
+ "names_companies": true,
+ "incident": false,
+ "sources": [
+  {
+   "title": "Open Banking Limited: Supporting the use of AI agents in Open Banking (18 December 2026)",
+   "url": "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking/"
+  },
+  {
+   "title": "HSBC: Keep your online banking safe, do not share login details with third-party agents (16 December 2026)",
+   "url": "https://www.hsbc.com/ai-agents"
+  },
+  {
+   "title": "i10X News: Open Banking AI agents get UK interim headers with no liability fix (18 December 2026)",
+   "url": "https://i10x.ai/news/open-banking-ai-agents-uk-interim-headers-liability-gap"
+  },
+  {
+   "title": "Let's Data Science: HSBC bars third-party AI agents from customer accounts (17 December 2026)",
+   "url": "https://letsdatascience.com/news/hsbc-bars-third-party-ai-agents-from-customer-accounts-541ea195"
+  }
+ ],
+ "body_html": "<p>Two moves in the United Kingdom last week show how banks are deciding whether AI agents (software that can act on a person's behalf, such as making a payment) should be allowed near customer accounts.</p>\n<h2>A bank says not yet</h2>\n<p>On 16 December 2026, HSBC <a href=\"https://www.hsbc.com/ai-agents\">said it does not permit third-party AI agents</a> to access its customers' accounts or carry out transactions in its digital banking. The bank listed payments, transfers, changes to security controls, personal information and delegated authority among the areas covered.</p>\n<p>HSBC said any change \"would only be considered once the associated risks can be safely managed\", and gave no timeline. It advised customers not to share banking details, passwords or one-time passcodes with third parties, including AI agents or their developers.</p>\n<h2>Voluntary guidance for the wider system</h2>\n<p>On 18 December 2026, Open Banking Limited, the body that runs the UK's open banking standards (the shared rules that let authorised apps connect to bank accounts with a customer's consent), <a href=\"https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking/\">published voluntary, interim guidance</a> for firms thinking about using AI agents. It covers four areas: identifying agents, transparency, security and customer control.</p>\n<p>The body says the guidance does not create new obligations or change existing rules, responsibilities or liability. It says it will keep working with firms and regulators on where current arrangements may need to change.</p>\n<p>According to a <a href=\"https://i10x.ai/news/open-banking-ai-agents-uk-interim-headers-liability-gap\">summary by i10X News</a>, the technical guidance suggests firms send a label naming the AI tool in use when an agent connects, and an optional identifier for each customer's agent connection. It also says firms should enforce spending limits outside the AI model itself, keep audit trails, and let customers switch off one agent without cancelling their whole open banking consent. We could not open the full technical document to confirm these details.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>Who pays if an agent makes a payment the customer allowed on paper but did not intend. The guidance leaves liability unchanged, and the <a href=\"https://i10x.ai/news/open-banking-ai-agents-uk-interim-headers-liability-gap\">i10X summary</a> flags this as unresolved.</li>\n<li>Whether other UK banks will follow HSBC's approach or adopt the guidance. Reports on this were not confirmed.</li>\n<li>What, if anything, regulators will require. The guidance is voluntary.</li>\n</ul>\n<h2>Why it matters for staying in charge</h2>\n<p>An agent that can move money needs clear limits. Being able to tell an agent from a person supports <a href=\"https://humasure.org/directives/#d4\">honest identity (D4)</a>. Spending limits set outside the AI support <a href=\"https://humasure.org/directives/#d2\">bounded autonomy (D2)</a>, and being able to switch off one agent quickly supports <a href=\"https://humasure.org/directives/#d1\">always stoppable (D1)</a>. The open liability question goes to the heart of <a href=\"https://humasure.org/directives/#d9\">accountability (D9)</a>: someone has to answer when something goes wrong.</p>\n<p>Before you connect any AI tool to your money, it helps to ask its maker a few <a href=\"https://humasure.org/questions-to-ask/\">plain questions</a>, and to read our notes on <a href=\"https://humasure.org/security/\">security</a>.</p>"
+}

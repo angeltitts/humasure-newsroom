@@ -1,0 +1,10 @@
+Japan's guide for AI-built government systems: people set tests and decide
+
+Japan's Digital Agency says AI coding tools must work in a sandbox, may not change agreed tests, and must hand back to a person after two failed fixes.
+
+Why it matters: D1 Always stoppable, D2 Bounded autonomy, D6 Secure and supported.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Digital Agency (Japan); TechnoEdge; BOXIL Magazine.
+
+#HumanInCharge #AISafety #RobotSafety #AIRegulation #Japan

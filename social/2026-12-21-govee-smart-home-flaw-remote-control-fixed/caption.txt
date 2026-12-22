@@ -1,0 +1,10 @@
+Govee fixes flaw that let a researcher control smart home devices remotely
+
+A researcher showed a shared secret in Govee's app could open accounts and switch on devices, including a kettle. Govee says it found no sign of misuse; more fixes follow by March 2027.
+
+Why it matters: D6 Secure and supported, D3 Physical safety, D5 Private by default.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Malwarebytes; Security Affairs; AppleInsider.
+
+#HumanInCharge #AISafety #RobotSafety

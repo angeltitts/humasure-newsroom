@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-22-netherlands-children-rights-check-on-ai-toys",
+  "type": "news",
+  "slug": "netherlands-children-rights-check-on-ai-toys",
+  "title": "Netherlands orders a children's rights check on AI toys, results due mid-2027",
+  "excerpt": "The Dutch government has started a children's rights impact assessment of toys with built-in chatbots. Results are expected in the second quarter of 2027, and the cabinet is studying which laws could apply.",
+  "category": "News",
+  "tags": [
+    "Netherlands",
+    "European Union",
+    "Europe",
+    "AI toys",
+    "children",
+    "AI chatbots"
+  ],
+  "directives": [
+    "D7",
+    "D3",
+    "D5",
+    "D4"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Rijksoverheid (Government of the Netherlands): Staatssecretaris start onderzoek naar risico's AI-speelgoed voor kinderen (16 December 2026, Dutch)",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/staatssecretaris-aerdts-start-onderzoek-naar-risicos-ai-speelgoed-voor-kinderen"
+    },
+    {
+      "title": "Security.NL: Kabinet start onderzoek naar risico's van AI-speelgoed voor kinderen (16 December 2026, Dutch)",
+      "url": "https://www.security.nl/posting/966053/Kabinet+start+onderzoek+naar+risico's+van+AI-speelgoed+voor+kinderen?channel=rss"
+    },
+    {
+      "title": "TPO: AI-speelgoed: kabinet onderzoekt risico's voor kinderen (16 December 2026, Dutch)",
+      "url": "https://tpo.nl/2026/12/16/kabinet-onderzoekt-ai-speelgoed-kinderrechten/"
+    }
+  ],
+  "body_html": "<p>The Dutch government is to examine how toys with built-in AI chatbots affect children. On 16 December 2026 the State Secretary for Digital Economy and Sovereignty <a href=\"https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/staatssecretaris-aerdts-start-onderzoek-naar-risicos-ai-speelgoed-voor-kinderen\">announced a children's rights impact assessment</a> of AI toys, to start shortly. Results are expected in the second quarter of 2027.</p>\n<p>\"I want to know exactly what risks children face from AI toys, so that we can protect them well,\" the State Secretary said, in our translation of the government's statement.</p>\n<h2>What prompted the study</h2>\n<p>The government points to recent research in the United States which found that AI toys can make sexually suggestive remarks and can push children towards dangerous acts or ideas. These are talking plush toys and dolls that connect to a chatbot and hold conversations with a child.</p>\n<p>The Netherlands has used the same kind of assessment before, on social media apps popular with children, <a href=\"https://www.security.nl/posting/966053/Kabinet+start+onderzoek+naar+risico's+van+AI-speelgoed+voor+kinderen?channel=rss\">Security.NL reported</a>. A children's rights impact assessment judges whether a product is safe for children and how it affects their rights. It can be carried out by a government or by companies themselves.</p>\n<h2>Is a law coming?</h2>\n<p>Not yet. The government says the cabinet is examining which legislation would best address the risks of AI toys, and that the results of the assessment can feed into future laws and rules. No ban, sales restriction or bill has been announced.</p>\n<p>According to <a href=\"https://tpo.nl/2026/12/16/kabinet-onderzoekt-ai-speelgoed-kinderrechten/\">TPO</a>, a majority in the Dutch lower house wants to restrict such toys, with some members favouring a ban and others a change in the law. TPO also notes that the European Union's new toy safety rules mostly apply only from 1 August 2030, so they will not cover the gap soon.</p>\n<h2>What is still unknown</h2>\n<p>The government has not said who will carry out the assessment, how many toys will be examined or what it will cost. Its statement does not mention privacy or data security, although recordings of children's conversations are a common concern with connected toys. It gives no advice to parents in the meantime.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>A toy that talks back is a connected device with an AI system inside, used by people who cannot judge what it says. Several of the 10 Humasure Directives apply. A toy should not steer a child towards harm or keep them hooked (<a href=\"https://humasure.org/directives/#d7\">D7, No manipulation</a>), should be safe to handle and play with (<a href=\"https://humasure.org/directives/#d3\">D3, Physical safety</a>), should not collect a child's voice and words by default (<a href=\"https://humasure.org/directives/#d5\">D5, Private by default</a>) and should be clear that it is a machine (<a href=\"https://humasure.org/directives/#d4\">D4, Honest identity</a>).</p>\n<p>Checking a product's effect on children before it is widely sold is the kind of independent testing that lets families trust new technology. Parents thinking about a talking toy can use our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a>, including where recordings go and whether the chatbot can be switched off while the toy still works.</p>"
+}

@@ -1,0 +1,10 @@
+What is a safety case for AI or a robot, and what can it not promise?
+
+A safety case is a written argument, backed by evidence, that a system is safe for a given use. Here is how it works, where it comes from, and what it means for staying in charge.
+
+Why it matters: D2 Bounded autonomy, D9 Accountable, D1 Always stoppable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: UK AI Security Institute; UK AI Security Institute; UK AI Security Institute.
+
+#HumanInCharge #AISafety #RobotSafety

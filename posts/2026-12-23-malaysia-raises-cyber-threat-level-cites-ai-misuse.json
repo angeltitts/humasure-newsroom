@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-23-malaysia-raises-cyber-threat-level-cites-ai-misuse",
+  "type": "news",
+  "slug": "malaysia-raises-cyber-threat-level-cites-ai-misuse",
+  "title": "Malaysia raises its national cyber threat level from 24 December, citing AI misuse",
+  "excerpt": "Malaysia's cyber threat level rises from 24 December 2026. Operators of critical systems must check for weaknesses, be ready to shut down risky systems and report AI-related attack signs.",
+  "category": "News",
+  "tags": [
+    "Malaysia",
+    "Asia-Pacific",
+    "Southeast Asia",
+    "security",
+    "AI-enabled attacks",
+    "critical infrastructure",
+    "incident reporting"
+  ],
+  "directives": [
+    "D6",
+    "D1",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "The Star: National cyber threat level raised to 'Caution' effective Dec 24 (18 December 2026)",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/18/national-cyber-threat-level-raised-to-039caution039-effective-dec-24"
+    },
+    {
+      "title": "Malay Mail: As Malaysia raises cyber threat level from Dec 24, Nacsa orders 12 precautionary measures (21 December 2026)",
+      "url": "https://malaymail.com/news/malaysia/2026/12/21/as-malaysia-raises-cyber-threat-level-from-dec-24-nacsa-orders-12-precautionary-measures/248015"
+    },
+    {
+      "title": "Malaysiakini (Bernama): Nacsa orders 12 preparedness measures amid rising cyber threats (21 December 2026)",
+      "url": "https://www.malaysiakini.com/news/916936-nacsa-orders-12-preparedness-measures-amid-rising-cyber-threats"
+    },
+    {
+      "title": "The Star: Higher cyberthreat level demands more comprehensive preparedness, says Nacsa (20 December 2026)",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/20/higher-cyberthreat-level-demands-more-comprehensive-preparedness-says-nacsa"
+    }
+  ],
+  "body_html": "<p>Malaysia is raising its National Cyber Threat Level from \"moderate\" to a higher level from Thursday 24 December 2026. The National Security Council announced the change on 18 December 2026 after a special government meeting, and said the country's cyber security situation \"remains under control\", <a href=\"https://www.thestar.com.my/news/nation/2026/12/18/national-cyber-threat-level-raised-to-039caution039-effective-dec-24\">The Star reported</a>.</p>\n<p>English-language reports name the new level differently: The Star calls it \"Caution\", while <a href=\"https://malaymail.com/news/malaysia/2026/12/21/as-malaysia-raises-cyber-threat-level-from-dec-24-nacsa-orders-12-precautionary-measures/248015\">Malay Mail</a> and <a href=\"https://www.malaysiakini.com/news/916936-nacsa-orders-12-preparedness-measures-amid-rising-cyber-threats\">Malaysiakini</a>, carrying the national news agency Bernama, call it \"alert\". No end date has been announced.</p>\n<h2>Why: AI is speeding up attacks</h2>\n<p>The National Cyber Security Agency (Nacsa) pointed to growing threats, including the misuse of artificial intelligence, which it said has made cyberattacks \"faster, more sophisticated and larger in scale\", according to Malay Mail. It also cited more frequent exploitation of serious weaknesses in widely used systems and applications.</p>\n<h2>What critical operators must do</h2>\n<p>Nacsa ordered operators of Malaysia's national critical information infrastructure, the systems that essential services depend on, to carry out 12 precautionary measures. The full list has not been published in the reports we read. Those reported include:</p>\n<ul>\n<li>regular security and vulnerability checks, and fixing the weaknesses found;</li>\n<li>temporarily shutting down high-risk systems where necessary;</li>\n<li>reporting every cyber security incident to Nacsa promptly;</li>\n<li>making sure technical and response teams have enough people and resources, especially over the year-end holidays;</li>\n<li>strengthening preparedness in four areas: technology, workforce, processes and support from senior management.</li>\n</ul>\n<p>Nearly 500 representatives of critical sectors and state security councils attended a briefing on 21 December 2026. According to <a href=\"https://www.thestar.com.my/news/nation/2026/12/20/higher-cyberthreat-level-demands-more-comprehensive-preparedness-says-nacsa\">The Star</a>, critical operators must now include suspected AI-related attack indicators in their weekly reports, and security and integrity take priority over restoring services quickly.</p>\n<h2>Government systems and AI defences</h2>\n<p>The government has set aside an initial RM20.7 million (Malaysian ringgit) for Nacsa to run vulnerability assessments and penetration tests, meaning controlled simulated attacks, on 207 federal agencies, The Star reported. Nacsa will also build up what officials call sovereign AI-based cyber resilience, including a cyber security AI laboratory, and the armed forces and police will be strengthened against AI threats.</p>\n<h2>What is not yet known</h2>\n<ul>\n<li>What exactly the new level means, and what would bring it back down.</li>\n<li>The complete list of 12 measures, and whether any apply beyond critical operators.</li>\n<li>Which digital services, if any, will be paused. The Star reported that temporary suspensions of some digital services may be needed.</li>\n</ul>\n<h2>Why it matters for people staying in charge</h2>\n<p>Two of the measures go to the heart of being in charge of technology. The willingness to switch off a risky system, and to put integrity ahead of speed, is the same principle as <a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a>: a system you cannot safely pause is not fully under your control. Prompt incident reporting, now including signs that AI was used in an attack, supports <a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>.</p>\n<p>The wider point is <a href=\"https://humasure.org/directives/#d6\">D6 Secure and supported</a>. As AI helps attackers move faster, the systems people rely on, from public services to connected devices and robots, need regular checks and quick fixes. A hacked system is one nobody is in charge of. Read more at <a href=\"https://humasure.org/security/\">humasure.org/security</a>.</p>"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-23-eu-machinery-standards-list-protection-against-tampering",
+  "type": "news",
+  "slug": "eu-machinery-standards-list-protection-against-tampering",
+  "title": "EU lists about 800 machinery safety standards weeks before new robot rules apply",
+  "excerpt": "The European Commission has adopted a list of around 800 standards for its new Machinery Regulation, which applies from 20 January 2027. A new standard covers tampering with safety functions.",
+  "category": "Regulation",
+  "tags": [
+    "European Union",
+    "Europe",
+    "Machinery Regulation",
+    "standards",
+    "industrial robots",
+    "security",
+    "product safety"
+  ],
+  "directives": [
+    "D3",
+    "D6",
+    "D10",
+    "D1"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Robotics & Automation News: EU adopts around 800 harmonized machinery standards ahead of new regulations (23 December 2026)",
+      "url": "https://roboticsandautomationnews.com/2026/12/23/eu-adopts-around-800-harmonized-machinery-standards-ahead-of-new-regulations/109371/"
+    },
+    {
+      "title": "Agriland: EU machinery standards aim to cut costs for manufacturers in 2027 (18 December 2026)",
+      "url": "https://www.agriland.ie/farming-news/eu-machinery-standards-aim-to-cut-costs-for-manufacturers-in-2027/"
+    },
+    {
+      "title": "Genorma: EN 50742:2026 Safety of machinery – Protection against corruption",
+      "url": "https://genorma.com/en/standards/en-50742-2026"
+    },
+    {
+      "title": "IBF Solutions: New standard prEN 50742 – protection against corruption",
+      "url": "https://www.ibf-solutions.com/en/seminars-and-news/news/new-standard-pren-50742-protection-against-corruption"
+    }
+  ],
+  "body_html": "<p>The European Commission has adopted a list of around 800 harmonised standards for the European Union's new Machinery Regulation, according to <a href=\"https://www.agriland.ie/farming-news/eu-machinery-standards-aim-to-cut-costs-for-manufacturers-in-2027/\">Agriland</a> and <a href=\"https://roboticsandautomationnews.com/2026/12/23/eu-adopts-around-800-harmonized-machinery-standards-ahead-of-new-regulations/109371/\">Robotics &amp; Automation News</a>. The regulation, Regulation (EU) 2023/1230, replaces the older Machinery Directive on 20 January 2027. It covers machines such as industrial robots, automated production equipment and farm machinery sold in the EU.</p>\n<p>Robotics &amp; Automation News reports that the decision was adopted on 16 December 2026 and is due to be published in the EU's Official Journal on 31 December 2026. We could not open the Commission's own announcement, so the final list and its exact contents are best checked in the Official Journal once it appears.</p>\n<h2>What a \"harmonised standard\" does</h2>\n<p>A harmonised standard is a detailed technical document, written by European standards bodies, that the Commission formally links to a law. A maker that follows one gets what EU law calls a \"presumption of conformity\": the product is assumed to meet the legal safety requirements that the standard covers.</p>\n<p>Two limits matter. Using the standards is voluntary, so a maker can show compliance in other ways. And, as Robotics &amp; Automation News notes, the presumption only applies to the requirements each standard actually covers. Agriland describes the aim as making compliance with the new regulation \"easier and less costly\".</p>\n<p>Machines placed on the market under the old directive before 20 January 2027 can still be made available afterwards, according to Agriland.</p>\n<h2>A new standard on tampering with safety functions</h2>\n<p>One standard drew particular attention: EN 50742:2026, \"Safety of machinery – Protection against corruption\", from CENELEC, one of the European standards bodies. Here \"corruption\" means accidental or deliberate interference, not bribery. The standard covers hardware with interfaces that send signals or data, and the software and data that can affect how safely a machine behaves, across its life from development to decommissioning, according to the <a href=\"https://genorma.com/en/standards/en-50742-2026\">standards catalogue Genorma</a>.</p>\n<p>A technical summary by the consultancy <a href=\"https://www.ibf-solutions.com/en/seminars-and-news/news/new-standard-pren-50742-protection-against-corruption\">IBF Solutions</a> says the standard asks makers to identify critical parts, analyse threats and set a security level from SRSL0 to SRSL3. Measures include access control, protecting the integrity of communications, secure start-up and secure software updates, and logging. It applies to all interfaces, including remote access and cloud connections. IBF stresses its narrow focus: \"Its aim is not to define general IT security.\"</p>\n<p>Robotics &amp; Automation News gives a practical example of the risk: remote maintenance or a software update that changes a machine's safety settings. The standard links to the Machinery Regulation's requirement that connecting a device to a machine, or connecting remotely, must not create a dangerous situation.</p>\n<h2>What is still unclear</h2>\n<ul>\n<li>Which robot-specific standards are on the final list, and whether any carry restrictions. Our sources do not say.</li>\n<li>Whether EN 50742:2026 itself is among the listed standards, or will be added later.</li>\n<li>The exact publication date of EN 50742: sources give dates in November and December 2026.</li>\n</ul>\n<h2>Why it matters for people staying in charge</h2>\n<p>Standards turn general legal duties into concrete tests. For robots and automated machines, that means clearer answers to everyday questions: does it stop safely, and can a remote connection or update quietly change how it protects the people around it?</p>\n<p>The tampering standard connects physical safety (<a href=\"https://humasure.org/directives/#d3\">D3 Physical safety</a>) with security (<a href=\"https://humasure.org/directives/#d6\">D6 Secure and supported</a>). Its focus on updates and maintenance over a machine's whole working life echoes <a href=\"https://humasure.org/directives/#d10\">D10 Safe for its whole life</a>, and protecting safety functions from interference supports <a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a>. As Humasure puts it, a hacked robot is one nobody is in charge of. More on security and staying in charge: <a href=\"https://humasure.org/security/\">humasure.org/security</a>.</p>"
+}

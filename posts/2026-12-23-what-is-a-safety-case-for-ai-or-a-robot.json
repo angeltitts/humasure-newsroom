@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-23-what-is-a-safety-case-for-ai-or-a-robot",
+  "type": "explainer",
+  "slug": "what-is-a-safety-case-for-ai-or-a-robot",
+  "title": "What is a safety case for AI or a robot, and what can it not promise?",
+  "excerpt": "A safety case is a written argument, backed by evidence, that a system is safe for a given use. Here is how it works, where it comes from, and what it means for staying in charge.",
+  "category": "Explainers",
+  "tags": [
+    "global",
+    "United Kingdom",
+    "safety cases",
+    "standards",
+    "AI agents",
+    "robots",
+    "testing"
+  ],
+  "directives": [
+    "D2",
+    "D9",
+    "D1",
+    "D10"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "UK AI Security Institute: Safety cases at AISI (23 August 2024)",
+      "url": "https://www.aisi.gov.uk/work/safety-cases-at-aisi"
+    },
+    {
+      "title": "UK AI Security Institute: Safety case template for 'inability' arguments (14 November 2024)",
+      "url": "https://aisi.gov.uk/work/safety-case-template-for-inability-arguments"
+    },
+    {
+      "title": "UK AI Security Institute: Safety cases, a scalable approach to frontier AI safety (10 February 2025)",
+      "url": "https://www.aisi.gov.uk/publications/safety-cases-a-scalable-approach-to-frontier-ai-safety"
+    },
+    {
+      "title": "UL Standards & Engagement: UL 4600, Standard for Safety for the Evaluation of Autonomous Products",
+      "url": "https://ul.org/UL4600"
+    }
+  ],
+  "body_html": "<p>When people ask whether an AI system or a robot is safe, the honest answer is rarely a simple yes. A better question is: safe for what, where, and on what evidence? A <strong>safety case</strong> is a way of answering that question in writing. The idea is old in engineering and is now being adapted for AI.</p>\n<h2>The short definition</h2>\n<p>The UK AI Security Institute, a government research body, describes a safety case as \"<a href=\"https://aisi.gov.uk/work/safety-case-template-for-inability-arguments\">clear, assessable arguments that show that a system is safe in a given context</a>\". It borrows a longer definition from UK defence standards: a structured argument, supported by a body of evidence, that a system is safe for a particular use in a particular environment.</p>\n<p>A safety case usually has three layers:</p>\n<ul>\n<li><strong>Claims:</strong> what is being asserted, for example \"this robot will not move faster than walking pace near people\".</li>\n<li><strong>Arguments:</strong> why the claim should be believed, for example \"speed is capped in hardware and the cap was tested\".</li>\n<li><strong>Evidence:</strong> the test results, design records, inspections and monitoring data that back the argument up.</li>\n</ul>\n<h2>Where the idea comes from</h2>\n<p>According to the <a href=\"https://aisi.gov.uk/work/safety-case-template-for-inability-arguments\">AI Security Institute</a>, safety cases are already used in the automotive industry (including self-driving vehicles), civil aviation, defence, nuclear power, petrochemicals, rail and healthcare. For machines that move on their own, the <a href=\"https://ul.org/UL4600\">UL 4600 standard</a> from UL Standards &amp; Engagement uses this approach: it sets out the topics a safety case must cover, such as risk analysis, testing, data, interaction with people and the product's whole life, rather than fixing a single pass mark. It applies to autonomous products such as self-driving vehicles and machines used in mining, farming and maintenance.</p>\n<h2>How safety cases are used for AI</h2>\n<p>For advanced AI models, researchers at the <a href=\"https://www.aisi.gov.uk/work/safety-cases-at-aisi\">AI Security Institute</a> describe several kinds of argument:</p>\n<ul>\n<li><strong>\"It can't\":</strong> tests show the system is not capable enough to cause a particular harm. The institute has published a <a href=\"https://aisi.gov.uk/work/safety-case-template-for-inability-arguments\">template</a> for this kind of argument for cyber risks.</li>\n<li><strong>\"We can stop it\":</strong> even if the system could cause harm, safeguards, monitoring and containment would catch and stop it, and red teams have tried and failed to get around them.</li>\n<li><strong>\"The organisation is sound\":</strong> evidence about safety culture, staff training and how decisions are made.</li>\n</ul>\n<p>The point is that a safety case is tied to a <em>context</em>. A model or robot that has a safety case for a closed laboratory does not automatically have one for the open internet, a factory floor or a family home. Using a system outside the setting its safety case covers means the argument no longer holds.</p>\n<h2>What a safety case cannot promise</h2>\n<ul>\n<li><strong>It is an argument, not a guarantee.</strong> Its strength depends on the quality of the evidence and on whether anyone checks it.</li>\n<li><strong>Tests can miss things.</strong> The AI Security Institute notes that confidence should fall as test results get closer to unsafe levels, and that a system might perform worse on tests than it really can.</li>\n<li><strong>The science is young for AI.</strong> The institute says it is \"not yet possible to build full safety cases\" for some risks, such as losing control of an advanced system, and calls its own work a starting point.</li>\n<li><strong>It must be kept up to date.</strong> Software updates, new uses and new findings can each weaken an existing case.</li>\n</ul>\n<h2>Why it matters for staying in charge</h2>\n<p>A safety case links several of the <a href=\"https://humasure.org/directives/\">10 Humasure Directives</a>. It sets out the limits a system is approved to work within (<a href=\"https://humasure.org/directives/#d2\">D2 Bounded autonomy</a>), names who stands behind the argument (<a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>), often rests on showing it can be stopped (<a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a>), and needs revisiting as the product changes over its life (<a href=\"https://humasure.org/directives/#d10\">D10 Safe for its whole life</a>).</p>\n<p>For anyone buying or using an AI system or robot, useful questions are: for what uses and settings has its safety been argued? Who checked that argument, and were they independent of the maker? And what happens when it is used outside those limits? More questions like these are on our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> page.</p>"
+}

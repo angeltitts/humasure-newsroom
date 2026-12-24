@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-24-china-national-standard-id-code-for-every-robot",
+  "type": "news",
+  "slug": "china-national-standard-id-code-for-every-robot",
+  "title": "China publishes a national standard giving each robot a unique ID code",
+  "excerpt": "A recommended standard released on 17 December 2026 sets a 20-character code for robots, applying from 1 February 2027, to make each machine traceable through its life.",
+  "category": "Regulation",
+  "tags": [
+    "China",
+    "Asia-Pacific",
+    "robots",
+    "standards",
+    "traceability",
+    "industrial robots",
+    "service robots"
+  ],
+  "directives": [
+    "D9",
+    "D10",
+    "D6"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "21st Century Business Herald (21jingji): Chinese robots to get a 'digital ID card' (17 December 2026, Chinese)",
+      "url": "https://www.21jingji.com/article/20261217/herald/01e08c6a89096744732df29057a42c95.html"
+    },
+    {
+      "title": "Huxiu: Robots are getting ID cards (19 December 2026, Chinese, commentary)",
+      "url": "https://www.huxiu.com/article/4914895.html"
+    },
+    {
+      "title": "Ifeng Tech: MIIT seeks comments on interim measures for robot identification codes (7 November 2026, Chinese)",
+      "url": "https://tech.ifeng.com/c/8xqsfvSTidK"
+    }
+  ],
+  "body_html": "<p>China's State Administration for Market Regulation and its Standardization Administration have approved a national standard that gives robots a unique identification code, according to reports in the Chinese business press. The standard, GB/T 48541-2026 <em>Robot Product Identification Code</em>, was released on 17 December 2026 and applies from 1 February 2027.</p>\n<p>It is a recommended standard. In China, standards numbered \"GB/T\" are voluntary, unlike mandatory \"GB\" standards. However, they can become binding in practice when a government rule refers to them, and a draft rule that does exactly that is under discussion (see below).</p>\n<h2>What the code is</h2>\n<p>According to the <a href=\"https://www.21jingji.com/article/20261217/herald/01e08c6a89096744732df29057a42c95.html\">21st Century Business Herald</a>, the code has 20 characters: five identify the manufacturer, seven describe the product, six give a serial number, and two are used for an extension digit and a check digit.</p>\n<p><a href=\"https://www.huxiu.com/article/4914895.html\">Huxiu</a> reports that the code must exist in three matching forms: stored digitally in permanent memory or a secure chip, printed so a person can read it, and in a machine-readable form such as a scannable code. It should appear on the robot itself, its packaging and its documents. We have not seen the text of the standard, so these details come from press reports.</p>\n<h2>Why: tracing each machine</h2>\n<p>The stated aim is traceability. The Business Herald says the code is meant to make product information checkable and quality responsibility traceable, and to let maintenance staff link delivery lists, repair orders and equipment records to the same machine. If a batch of parts turns out to be faulty, a code on every unit could make it quicker to find the robots affected, the newspaper notes.</p>\n<h2>A draft rule would make it routine</h2>\n<p>Separately, China's Ministry of Industry and Information Technology published draft interim measures on robot identification codes for comment on 6 November 2026, with comments closing on 5 December, <a href=\"https://tech.ifeng.com/c/8xqsfvSTidK\">Ifeng Tech reported</a>. As described, the draft would require each complete industrial, service or special-purpose robot made in China to receive a code before leaving the factory, following the new national standard. Makers would register codes on a service platform where users can look up the manufacturer and product details, and would also register robots already sold. Ifeng says the draft extends an earlier scheme for humanoid robots to all types.</p>\n<p>A final version of these measures had not been published in the sources we reviewed. It is also not yet clear how the codes will be used for repairs, resale and scrapping in practice, or what information will be visible to the public.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Knowing exactly which machine you have is a basic step toward accountability. It lets owners, repairers and regulators connect a problem to a specific robot, its maker and its update history, and supports recalls and safe disposal. An ID code does not make a robot safe on its own, but it makes it easier to find out who answers for it. This connects to <a href=\"https://humasure.org/directives/#d9\">D9, Accountable</a>, <a href=\"https://humasure.org/directives/#d10\">D10, Safe for its whole life</a>, and <a href=\"https://humasure.org/directives/#d6\">D6, Secure and supported</a> in the <a href=\"https://humasure.org/directives/\">Humasure Directives</a>.</p>"
+}

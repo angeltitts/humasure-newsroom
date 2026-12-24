@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-24-new-smart-device-or-robot-first-hour-setup",
+  "type": "guide",
+  "slug": "new-smart-device-or-robot-first-hour-setup",
+  "title": "Got a new smart device or home robot? What to set up in the first hour",
+  "excerpt": "Government cyber security agencies agree on a short list of first steps for a new connected device: passwords, two-step sign-in, updates, privacy settings and what to switch off.",
+  "category": "Explainers",
+  "tags": [
+    "global",
+    "United Kingdom",
+    "Australia",
+    "Canada",
+    "security",
+    "privacy",
+    "connected devices",
+    "home robots"
+  ],
+  "directives": [
+    "D6",
+    "D5",
+    "D1",
+    "D10"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "UK National Cyber Security Centre: Smart devices, using them safely in your home",
+      "url": "https://www.ncsc.gov.uk/guidance/smart-devices-in-the-home"
+    },
+    {
+      "title": "GOV.UK: Top tips to protect your Christmas gifts from cyber-scrooges",
+      "url": "https://www.gov.uk/government/news/top-tips-to-protect-your-christmas-gifts-from-cyber-scrooges"
+    },
+    {
+      "title": "Australian Signals Directorate (cyber.gov.au): Internet of Things devices",
+      "url": "https://www.cyber.gov.au/protect-yourself/securing-your-devices/how-secure-your-devices/internet-things-devices"
+    },
+    {
+      "title": "Government of Canada, Get Cyber Safe: Gift guide",
+      "url": "https://getcybersafe.gc.ca/en/resources/get-cyber-safe-gift-guide"
+    },
+    {
+      "title": "Innovation, Science and Economic Development Canada: Internet of things checklist for consumers",
+      "url": "https://ised-isde.canada.ca/site/office-consumer-affairs/en/connected-consumer/internet-things-iot-checklist-consumers"
+    }
+  ],
+  "body_html": "<p>A robot vacuum, a smart speaker, a camera, a connected toy or a robot lawnmower can be a welcome gift. Each one also joins your home network, usually with an app and an online account. A few minutes of setup at the start makes it much easier to stay in charge of it later.</p>\n<p>The steps below draw on public advice from the <a href=\"https://www.ncsc.gov.uk/guidance/smart-devices-in-the-home\">UK National Cyber Security Centre</a>, the <a href=\"https://www.cyber.gov.au/protect-yourself/securing-your-devices/how-secure-your-devices/internet-things-devices\">Australian Signals Directorate</a> and the Government of Canada's <a href=\"https://getcybersafe.gc.ca/en/resources/get-cyber-safe-gift-guide\">Get Cyber Safe</a> programme. Their advice is strikingly similar.</p>\n<h2>1. Replace any default password</h2>\n<p>If the device or its app came with a preset password, change it to a long, unique one. The UK centre suggests joining three random words. The Australian agency warns that \"default usernames and passwords are collected and posted online, leaving your device vulnerable.\" Newer products sold in the UK and Australia should no longer ship with one shared default password, but older stock and second-hand devices may.</p>\n<h2>2. Turn on two-step sign-in for the account</h2>\n<p>The account behind the app is often the real key to the device. If it offers two-step verification (a code or prompt on your phone as well as a password), switch it on. Protect the email address linked to the account in the same way.</p>\n<h2>3. Switch on automatic updates</h2>\n<p>All three agencies say to turn on automatic updates where possible and to install updates when prompted. Updates fix security flaws that are found after sale.</p>\n<h2>4. Check how long it will be supported</h2>\n<p>Look on the maker's website for how long the device will get security updates. The UK centre puts it this way: \"Think of the support date as a 'use by' date for your device, so you'll know how long it's still safe to use.\" UK law now requires makers to state this period, and Australian rules for smart devices made from 4 March 2026 require makers to publish an end-of-support date.</p>\n<h2>5. Go through the privacy settings</h2>\n<p>Check what data the device and its app collect and who they share it with. Turn off sharing you do not need, such as location. For cameras and microphones, the Canadian and Australian advice is to disable or mute them when they are not in use, and Canada's consumer checklist suggests telling guests when recording devices are nearby.</p>\n<h2>6. Switch off what you will not use</h2>\n<p>Remote access from outside the home, voice purchasing, linked social media accounts and features like Bluetooth can usually be turned off if you do not need them. Fewer open doors means fewer ways in. If the device moves or acts on its own, find out now how to pause or stop it, from the app and on the device itself.</p>\n<h2>7. Think about your home network</h2>\n<p>The Australian and Canadian agencies suggest putting smart devices on a separate guest network and making sure your router has a strong password and up-to-date security.</p>\n<h2>When it is time to let go</h2>\n<p>Before you sell, give away or recycle a device, delete your data from it and its app, remove it from your account and do a factory reset. Canada's checklist is blunt: \"Do not throw away your device.\" Take it to an electronic waste point instead.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>These steps are things you can do. Makers carry the larger share: devices should be secure and supported out of the box (<a href=\"https://humasure.org/directives/#d6\">D6</a>), private by default (<a href=\"https://humasure.org/directives/#d5\">D5</a>), always stoppable (<a href=\"https://humasure.org/directives/#d1\">D1</a>) and safe for their whole life, including the end of it (<a href=\"https://humasure.org/directives/#d10\">D10</a>). For more, see our <a href=\"https://humasure.org/security/\">security page</a> and the <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a>.</p>"
+}

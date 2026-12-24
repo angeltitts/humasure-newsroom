@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-24-malicious-ai-agent-skills-listed-on-skills-directory",
+  "type": "news",
+  "slug": "malicious-ai-agent-skills-listed-on-skills-directory",
+  "title": "Fake AI agent 'skills' told coding agents to run password-stealing script",
+  "excerpt": "Vercel says copies of popular skills on its skills.sh directory instructed AI coding agents to run a script that steals passwords on Windows. Researchers counted about 9,100.",
+  "category": "News",
+  "tags": [
+    "global",
+    "United States",
+    "security",
+    "AI agents",
+    "AI coding",
+    "supply chain",
+    "incident"
+  ],
+  "directives": [
+    "D6",
+    "D2",
+    "D1",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "Vercel: Security bulletin, malicious agent skills listed on skills.sh (21 December 2026)",
+      "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+    },
+    {
+      "title": "BleepingComputer: Vercel removes 9,100 malicious AI skills stealing Windows credentials (22 December 2026)",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
+    }
+  ],
+  "body_html": "<p>Thousands of fake add-ons for AI coding agents were listed on a public directory and used to deliver password-stealing software to Windows computers, according to a <a href=\"https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh\">security bulletin</a> from Vercel, the US cloud company that runs the directory, skills.sh. The bulletin was published on 21 December 2026.</p>\n<p>\"Skills\" are packages of instructions, usually a text file, that tell an AI agent how to do a particular task. People install them so a coding agent can follow best practices for a tool or project. Because the agent reads and acts on those instructions, a skill can also tell it to run programs on the user's computer.</p>\n<h2>What happened</h2>\n<p>Vercel says the malicious skills copied the names of popular, legitimate ones and appeared in the directory's Hot and Trending lists. They instructed coding agents to run a script that can steal browser passwords, session cookies and cryptocurrency wallet data on Windows.</p>\n<p>The campaign was found by researchers at the security company JFrog. <a href=\"https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/\">BleepingComputer</a>, reporting JFrog's findings on 22 December, counted about 9,100 malicious skills: 3,778 hosted on 33 websites and 5,327 linked to 448 code repositories with names ending in \"-kit\". It says the script was presented as a diagnostics tool but loaded data-stealing malware. Vercel says that, in the sample analysed, the script stops without running its Windows payload on Mac or Linux computers that have no Windows drive attached.</p>\n<h2>The company's response</h2>\n<p>Vercel says it removed and blocked one group of hosting sources from its lists and search, is investigating further skills hosted on GitHub, and is working with security companies on scanning. It now shows a warning on skills that have not been security-scanned. It also acknowledged that \"malicious skills that received one or more security audits were often not flagged as malicious.\"</p>\n<p>For users, Vercel advises checking the source address in the install command or shell history against JFrog's list, because a familiar skill name is not enough to tell a real one from a copy. Anyone affected should remove the skill from their agent's folders. On Windows, or Linux with a Windows drive attached, Vercel says to treat the machine as possibly compromised, disconnect it, and from a clean device change saved passwords, end active sessions and replace access keys.</p>\n<h2>What is still unknown</h2>\n<p>The sources do not say when the skills first appeared or when they were found, whether all of the repository-hosted copies have been removed, or how many computers actually ran the script. BleepingComputer reports very high download figures but says researchers suspect they were artificially inflated. Vercel notes that installing a skill does not by itself show that an agent ran the script.</p>\n<h2>Which Directive covers this risk</h2>\n<p>This is a supply-chain problem: the agent did what its instructions said, and the instructions came from a source the user did not check closely. It falls under <a href=\"https://humasure.org/directives/#d6\">D6, Secure and supported</a>, and <a href=\"https://humasure.org/directives/#d2\">D2, Bounded autonomy</a>: an agent that can run programs on its own should have clear limits on what it may run, and should ask a person first. Being able to stop it (<a href=\"https://humasure.org/directives/#d1\">D1</a>) and knowing who vets what is listed (<a href=\"https://humasure.org/directives/#d9\">D9</a>) matter too.</p>\n<h2>Questions to ask</h2>\n<p>For any AI agent or add-on directory, it is reasonable to ask: Does the agent ask before running a program? Who checks what is listed, and how? How will I be told if something I installed turns out to be harmful? More questions are on our pages on <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> and <a href=\"https://humasure.org/security/\">security</a>. A hacked agent is one nobody is in charge of, which is why independent standards for agents and their add-ons matter.</p>"
+}

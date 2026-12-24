@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-24-wales-ai-framework-public-bodies-stay-accountable",
+  "type": "news",
+  "slug": "wales-ai-framework-public-bodies-stay-accountable",
+  "title": "Wales sets out how public bodies should govern AI, with people kept accountable",
+  "excerpt": "A new framework for Welsh public services says the organisation stays answerable for AI it uses or buys, and that a person must be able to review, challenge and step in.",
+  "category": "Regulation",
+  "tags": [
+    "United Kingdom",
+    "Wales",
+    "Europe",
+    "public services",
+    "human oversight",
+    "AI governance"
+  ],
+  "directives": [
+    "D9",
+    "D1",
+    "D2",
+    "D4"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Welsh Government: National AI Governance Framework for Wales (news story, 14 December 2026)",
+      "url": "https://www.gov.wales/node/80880"
+    },
+    {
+      "title": "Welsh Government: National AI Governance Framework for Wales (PDF)",
+      "url": "https://www.gov.wales/sites/default/files/publications/2026-12/national-ai-governance-framework-for-wales_0.pdf"
+    },
+    {
+      "title": "Local Government Lawyer: Welsh Government publishes AI governance framework for public services",
+      "url": "https://localgovernmentlawyer.co.uk/information-law/398-information-law-news/102578-welsh-government-publishes-ai-governance-framework-for-public-services"
+    }
+  ],
+  "body_html": "<p>The Welsh Government published a <a href=\"https://www.gov.wales/node/80880\">National AI Governance Framework for Wales</a> on 14 December 2026. It is guidance for public bodies, and for public and voluntary-sector service organisations, that are considering, testing, buying, building or using artificial intelligence. Wales is one of the four nations of the United Kingdom and runs many of its own public services, including health, schools and local government.</p>\n<p>The framework was written by the Office for AI inside the Welsh Government, working with organisations across Wales. The government calls it a first version that will change as people use it.</p>\n<h2>Voluntary, but with clear expectations</h2>\n<p>The framework is not a law. The <a href=\"https://www.gov.wales/sites/default/files/publications/2026-12/national-ai-governance-framework-for-wales_0.pdf\">document itself</a> says its use \"is optional but strongly recommended\", and <a href=\"https://localgovernmentlawyer.co.uk/information-law/398-information-law-news/102578-welsh-government-publishes-ai-governance-framework-for-public-services\">Local Government Lawyer</a> also reports that it is not statutory. Inside the text, \"must\" marks duties that already come from law or other binding rules, and \"should\" marks what the government recommends.</p>\n<h2>Who answers for the AI</h2>\n<p>The clearest message is about accountability. According to the framework, the organisation responsible for a service stays accountable for its use of AI, and buying a system from a supplier or contracting out a service does not move that responsibility elsewhere. Where AI supports a decision, accountability stays with the person and organisation who would otherwise have made that decision.</p>\n<p>Each use of AI is expected to have a named owner, and organisations are expected to have someone who leads on AI governance. The government's announcement asks public bodies to \"put clear accountability, proportionate assurance and appropriate human oversight in place\".</p>\n<h2>A person who can step in</h2>\n<p>The framework defines human oversight as arrangements through which a person can understand, review, challenge and intervene in a process that AI supports. That goes beyond having someone nominally \"in the loop\": the point is that the person has the information and the authority to change the outcome.</p>\n<h2>Risk levels and telling the public</h2>\n<p>Uses of AI are sorted into four risk levels: standard, enhanced, significant and critical. The framework says a safeguard should only lower a system's risk level once it is actually in place and working, not when it is merely planned.</p>\n<p>It also covers transparency, including the UK's Algorithmic Transparency Recording Standard, a template for publishing what an algorithmic tool does and how it is used. Local Government Lawyer reports that publishing such a record will remain optional in Wales.</p>\n<p>Other parts deal with checks on suppliers, services in both Welsh and English, and involving staff and recognised trade unions early when AI affects their work. We have not reviewed every chapter of the 128-page document, and the government has not announced how uptake will be measured.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>When AI helps a public service decide something about you, the questions that matter are simple: who is responsible, can a person look at it again, and will you be told. The Welsh framework answers the first clearly and sets expectations on the other two, though without legal force. It matches several of the <a href=\"https://humasure.org/directives/\">Humasure Directives</a>: <a href=\"https://humasure.org/directives/#d9\">D9, Accountable</a>; <a href=\"https://humasure.org/directives/#d1\">D1, Always stoppable</a>, through a person who can intervene; <a href=\"https://humasure.org/directives/#d2\">D2, Bounded autonomy</a>, through risk levels; and <a href=\"https://humasure.org/directives/#d4\">D4, Honest identity</a>, through transparency about when AI is used.</p>"
+}

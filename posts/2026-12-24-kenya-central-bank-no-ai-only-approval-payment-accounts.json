@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-24-kenya-central-bank-no-ai-only-approval-payment-accounts",
+  "type": "news",
+  "slug": "kenya-central-bank-no-ai-only-approval-payment-accounts",
+  "title": "Kenya's central bank: AI alone cannot approve payment customers or merchants",
+  "excerpt": "A new Central Bank of Kenya directive bars payment providers from opening accounts on an AI decision alone, and requires people to review rejected or disputed cases.",
+  "category": "Regulation",
+  "tags": [
+    "Kenya",
+    "Africa",
+    "financial services",
+    "human oversight",
+    "deepfakes",
+    "digital payments"
+  ],
+  "directives": [
+    "D9",
+    "D8",
+    "D6",
+    "D5"
+  ],
+  "names_companies": true,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Kenyan Wall Street: CBK tightens digital payment and AI verification rules (14 December 2026)",
+      "url": "https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules"
+    },
+    {
+      "title": "TechAfrica News: Kenya's Central Bank puts limits on AI-only customer and merchant onboarding (21 December 2026)",
+      "url": "https://techafricanews.com/2026/12/21/kenyas-central-bank-puts-limits-on-ai-only-customer-and-merchant-onboarding/"
+    },
+    {
+      "title": "Tech-ish: CBK says AI alone can't decide who gets a mobile money account (23 December 2026)",
+      "url": "https://tech-ish.com/2026/12/23/cbk-ai-mobile-money-account/"
+    },
+    {
+      "title": "Central Bank of Kenya: Regulatory Directive to Payment Service Providers on Customer and Merchant Onboarding (PDF)",
+      "url": "https://centralbank.go.ke/wp-content/uploads/page/Regulatory-Directive-to-Payment-Service-Providers-on-Customer-and-Merchant-Onboarding.pdf"
+    }
+  ],
+  "body_html": "<p>The Central Bank of Kenya (CBK), the country's central bank and payments regulator, has told licensed payment service providers that they may not take on a customer or merchant on the basis of an artificial intelligence decision alone. The rule is part of a regulatory directive on customer and merchant onboarding, dated December 2026 and issued under Kenya's National Payment System Act, 2011, according to <a href=\"https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules\">Kenyan Wall Street</a> and <a href=\"https://techafricanews.com/2026/12/21/kenyas-central-bank-puts-limits-on-ai-only-customer-and-merchant-onboarding/\">TechAfrica News</a>.</p>\n<p>Payment service providers include mobile money services, which many people in Kenya use every day to send and receive money and to get paid as traders.</p>\n<h2>What the directive says about AI</h2>\n<p>As quoted by Kenyan Wall Street, the directive states: \"A PSP shall not establish or maintain a customer or merchant relationship solely based on an AI-generated decision.\"</p>\n<p>The reports describe these further requirements:</p>\n<ul>\n<li><strong>People review the hard cases.</strong> AI used in onboarding must be under human oversight, including review of complex, high-risk, rejected or disputed applications.</li>\n<li><strong>Independent testing.</strong> AI systems must be independently validated before use and checked again from time to time.</li>\n<li><strong>Deepfake checks.</strong> Remote face or fingerprint checks must be able to detect deepfakes and manipulated images. A biometric match alone cannot approve someone whose \"liveness\" check failed.</li>\n<li><strong>A choice for customers.</strong> People must consent to biometric checks, and those who decline must be offered another way to prove who they are.</li>\n<li><strong>Quick reporting.</strong> Providers must tell the CBK within 24 hours about material fraud, data breaches and disruptions affecting onboarding, identity checks or payments.</li>\n</ul>\n<p>The directive also sets four levels of identity checks by risk, and requires merchant money to be paid only into a verified account in the merchant's own name, the reports say. <a href=\"https://tech-ish.com/2026/12/23/cbk-ai-mobile-money-account/\">Tech-ish</a> reports that AI can still be used for identity checks, fraud detection and risk scoring, as long as people oversee it.</p>\n<h2>What is still unknown</h2>\n<p>We could not open the directive itself, so the details above rest on the published reports. None of them gives a start date or compliance deadline. TechAfrica News notes that the directive sets no number for when a case must go to a person, and no accuracy level for deepfake detection.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>Being refused an account can shut someone out of daily economic life. A rule that a person must look at rejected and disputed cases speaks to <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>, and <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>: there is someone to answer, and a way to challenge the result.</p>\n<p>The deepfake checks and 24-hour reporting relate to <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>, and the right to decline biometrics to <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>. The directive does not ban AI. Its approach, AI to help and a person to decide the difficult cases, is one many regulators are now taking. People can ask any provider the questions on our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> page, including who reviews a decision they disagree with.</p>"
+}

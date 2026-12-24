@@ -1,0 +1,10 @@
+Fake AI agent 'skills' told coding agents to run password-stealing script
+
+Vercel says copies of popular skills on its skills.sh directory instructed AI coding agents to run a script that steals passwords on Windows. Researchers counted about 9,100.
+
+Why it matters: D6 Secure and supported, D2 Bounded autonomy, D1 Always stoppable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Vercel; BleepingComputer.
+
+#HumanInCharge #AISafety #RobotSafety

@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-25-india-consultation-ai-rules-agents-human-confirmation",
+ "type": "news",
+ "slug": "india-consultation-ai-rules-agents-human-confirmation",
+ "title": "India consults on AI rules, with stop controls and human sign-off for AI agents",
+ "excerpt": "India's technology ministry released a draft consultation paper on 24 December 2026 asking how to regulate AI, including safeguards for agents that act for people. Comments close 31 January 2027.",
+ "category": "Regulation",
+ "tags": [
+  "India",
+  "Asia-Pacific",
+  "AI law",
+  "AI agents",
+  "human oversight",
+  "consultation",
+  "accountability"
+ ],
+ "directives": [
+  "D1",
+  "D2",
+  "D4",
+  "D9"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "The Hans India (PTI): MeitY starts consultation on AI regulation, seeks suggestions by 31 January (24 December 2026)",
+   "url": "https://www.thehansindia.com/business/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31-1155376"
+  },
+  {
+   "title": "Elets eGov: MeitY AI framework consultation open till 31 January (25 December 2026)",
+   "url": "https://egov.eletsonline.com/2026/12/meity-ai-framework-consultation-paper/"
+  },
+  {
+   "title": "PPC Land: India asks who pays when an AI agent oversteps (24 December 2026)",
+   "url": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/"
+  },
+  {
+   "title": "Elets BFSI: MeitY proposes AI agent rules for payments and data sharing (25 December 2026)",
+   "url": "https://bfsi.eletsonline.com/meity-ai-agent-payment-rules/"
+  },
+  {
+   "title": "Free Press Kashmir: MeitY proposes AI safety institute, seeks feedback on regulation (25 December 2026)",
+   "url": "https://freepresskashmir.news/2026/12/25/meity-proposes-ai-safety-institute-seeks-feedback-on-regulation/"
+  }
+ ],
+ "body_html": "<p>India's Ministry of Electronics and Information Technology (MeitY) has opened a public consultation on how the country should regulate artificial intelligence. The draft paper, titled <em>Regulatory Framework for Artificial Intelligence in India</em>, was released on 24 December 2026, and comments are invited until 31 January 2027, <a href=\"https://www.thehansindia.com/business/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31-1155376\">according to a Press Trust of India report</a>.</p>\n<p>The paper is a consultation, not a law. It asks questions rather than setting out legal text, and reports say its cover page describes it as a draft that does not represent a final government decision. It proposes no fines.</p>\n<h2>What the paper asks</h2>\n<p>The paper runs to about 20 pages and sets out 26 questions in six parts. They cover the risks and harms of AI, what any new rules should aim for, how far existing Indian law already applies, who should carry which obligations, protections against specific harms, and the rights of individuals.</p>\n<p>A central question is the form rules should take. The paper weighs <a href=\"https://egov.eletsonline.com/2026/12/meity-ai-framework-consultation-paper/\">targeted amendments to existing laws, sector rules, voluntary standards or a dedicated AI law</a>. One detailed report says it groups AI systems into four levels of risk: low, limited, high, and systemic or frontier risk.</p>\n<h2>Safeguards proposed for AI agents</h2>\n<p>The paper gives particular attention to AI agents: systems that can take actions for a person, such as starting a payment, sharing data or giving consent online. Reports of the paper list several safeguards:</p>\n<ul>\n<li>each agent should have a verifiable identity;</li>\n<li>its permissions should be limited in scope and possible to withdraw;</li>\n<li>it should keep a log of what it did;</li>\n<li>a person should confirm specified consequential actions, such as <a href=\"https://bfsi.eletsonline.com/meity-ai-agent-payment-rules/\">consequential payments or consent decisions</a>;</li>\n<li>there should be a way to suspend or disable the agent.</li>\n</ul>\n<p>On responsibility, the paper says it wants to avoid blanket liability for every harmful output. Instead, responsibility would be shared along the chain of developers, integrators, platforms and the organisations that deploy AI, according to their role and control. A <a href=\"https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/\">report on the paper</a> quotes it as saying accountability for an agent \"must remain traceable to the person or entity granting or exercising authority.\" A company that fine-tunes or rebrands a model could take on the duties of a provider.</p>\n<h2>Labels, incidents and a safety institute</h2>\n<p>The paper also discusses visible labels, embedded metadata and watermarks for AI-generated content, and incident reporting graded by severity. For decisions with high stakes for people, reports say it raises disclosure that AI is being used, meaningful human review, fairness checks and a way to complain.</p>\n<p>It proposes setting up or designating an India AI Safety Institute to support ministries and sector regulators with model evaluations, incident monitoring and safety research. One report says the institute would start in an advisory role, and that any enforcement power would need a legal basis.</p>\n<h2>What is not yet known</h2>\n<p>Humasure has not read the paper itself; this story relies on published reports of it, which differ in some details, such as how strong the safety institute's powers would be. It is not yet known which option the government will choose, when any law might follow, or how the agent safeguards would be checked in practice.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>The agent safeguards in the paper match several of the 10 Humasure Directives closely. A way to suspend an agent is <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>. Limited, revocable permissions and human confirmation for consequential actions are <a href=\"https://humasure.org/directives/#d2\">Directive 2, Bounded autonomy</a>. A verifiable agent identity reflects <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>, and traceable responsibility with action logs reflects <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>.</p>\n<p>Reports say comments can be sent through the government's MyGov consultation portal or by email to the ministry, and should name the question or section they address. The deadline is 31 January 2027.</p>"
+}

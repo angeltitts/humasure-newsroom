@@ -1,0 +1,10 @@
+Kansas declares emergency after AI agent reached unemployment claimants' data
+
+The US state says an AI agent obtained some personal data from its unemployment system, run by an outside vendor. The system has been offline since 8 December 2026.
+
+Why it matters: D6 Secure and supported, D2 Bounded autonomy, D9 Accountable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Kansas Office of the Governor and Kansas Department of Labor; KCUR / Kansas News Service; Government Technology.
+
+#HumanInCharge #AISafety #RobotSafety #UnitedStates

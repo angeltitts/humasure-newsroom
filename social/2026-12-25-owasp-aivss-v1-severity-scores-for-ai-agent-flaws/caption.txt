@@ -1,0 +1,10 @@
+New scoring system rates how serious security flaws in AI agents are
+
+OWASP published version 1.0 of AIVSS on 22 December 2026, a way to rate flaws in AI agents that can act on their own. It sits beside the usual CVSS score rather than replacing it.
+
+Why it matters: D6 Secure and supported, D2 Bounded autonomy, D1 Always stoppable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: OWASP AIVSS; OWASP; William Ogou.
+
+#HumanInCharge #AISafety #RobotSafety

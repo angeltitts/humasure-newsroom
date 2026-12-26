@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-26-china-xpeng-opens-robotaxi-rides-to-public-guangzhou",
+ "type": "news",
+ "slug": "china-xpeng-opens-robotaxi-rides-to-public-guangzhou",
+ "title": "China: XPeng opens its robotaxi rides to the public in parts of Guangzhou",
+ "excerpt": "Chinese carmaker XPeng opened its self-driving taxi service to the public in Guangzhou on 22 December 2026. What is known about how it runs, and what has not been said.",
+ "category": "News",
+ "tags": [
+  "China",
+  "Asia-Pacific",
+  "robotaxis",
+  "autonomous vehicles",
+  "safety driver",
+  "public transport"
+ ],
+ "directives": [
+  "D3",
+  "D1",
+  "D2",
+  "D9"
+ ],
+ "names_companies": true,
+ "incident": false,
+ "sources": [
+  {
+   "title": "TechNode: XPeng opens L4 robotaxi service to the public in Guangzhou (22 December 2026)",
+   "url": "https://technode.com/2026/12/22/xpeng-opens-l4-robotaxi-service-to-the-public-in-guangzhou/"
+  },
+  {
+   "title": "China Daily: XPeng first Chinese automaker to launch self-developed robotaxi service (23 December 2026)",
+   "url": "https://global.chinadaily.com.cn/a/202612/23/WS6b2b6f8fe4b03ebf851a3fe0.html"
+  },
+  {
+   "title": "CnEVPost: XPeng opens robotaxi service to public (22 December 2026)",
+   "url": "https://cnevpost.com/2026/12/22/xpeng-opens-robotaxi-service-to-public/"
+  }
+ ],
+ "body_html": "<p>XPeng, a Chinese electric-car maker, opened its self-driving taxi service to members of the public in Guangzhou, a large city in southern China, on Tuesday 22 December 2026, <a href=\"https://technode.com/2026/12/22/xpeng-opens-l4-robotaxi-service-to-the-public-in-guangzhou/\">TechNode</a> and <a href=\"https://cnevpost.com/2026/12/22/xpeng-opens-robotaxi-service-to-public/\">CnEVPost</a> report. Riders book through a mini-program inside WeChat, a popular Chinese messaging app.</p>\n<p>Until now the service, called YOYO, was open only to testers. Reports say more than 5,000 people took part in internal testing from July 2026 and completed more than 10,000 rides.</p>\n<h2>What is known</h2>\n<ul>\n<li><strong>Where:</strong> at first, parts of Guangzhou's Tianhe and Huangpu districts, according to TechNode, with coverage to grow step by step.</li>\n<li><strong>Permission:</strong> XPeng received approval in October 2026 for \"Level 4\" demonstration operations in Guangzhou. Level 4 is an engineering term for a car that can drive itself without a human taking over, but only within a defined area and set conditions. TechNode reports that this approval was for operations \"with a safety driver behind the wheel\". CnEVPost dates it to 26 October and says XPeng first received a road-testing permit in the city in January 2026.</li>\n<li><strong>The car:</strong> a version of XPeng's GX sport-utility vehicle that relies on cameras rather than laser sensors (lidar) or detailed pre-made maps, <a href=\"https://global.chinadaily.com.cn/a/202612/23/WS6b2b6f8fe4b03ebf851a3fe0.html\">China Daily</a> and CnEVPost report. A purpose-built robotaxi is planned for 2027.</li>\n</ul>\n<h2>What has not been said</h2>\n<p>The reports we read do not say whether every public ride still has a safety driver on board, how many vehicles are in service, what hours it runs, what fares cost, or how a passenger can stop a ride or reach a person if something goes wrong. None of them names the government body that issued the permits or quotes an official statement. We have not found these details in a public source, so we do not assume them.</p>\n<p>XPeng has also said it wants to use what it learns in Guangzhou to supply vehicles and software to mobility companies in other countries, China Daily reports.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>Robotaxis are moving from tests to paying passengers in several countries, often in small steps: one district, limited hours, a trained person still on board. That gradual approach is sensible. It also means the questions that matter most to riders and other road users are about the details, which are exactly what is missing here.</p>\n<p>Several of the 10 Humasure Directives apply. <a href=\"https://humasure.org/directives/#d3\">D3, Physical safety</a>, asks for evidence that a vehicle is safe around people. <a href=\"https://humasure.org/directives/#d1\">D1, Always stoppable</a>, means a passenger or a remote team must be able to bring the car to a safe stop. <a href=\"https://humasure.org/directives/#d2\">D2, Bounded autonomy</a>, is reflected in the limited service area. <a href=\"https://humasure.org/directives/#d9\">D9, Accountable</a>, means it should be clear who answers if something goes wrong: the maker, the operator or the permit holder.</p>\n<p>If a robotaxi service starts in your city, you can ask: Is a safety driver or remote supervisor watching? How do I stop the ride? Who do I contact after a problem, and who is responsible? Our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> can help.</p>"
+}

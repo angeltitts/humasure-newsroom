@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-26-us-kansas-emergency-ai-agent-accessed-unemployment-data",
+  "type": "news",
+  "slug": "us-kansas-emergency-ai-agent-accessed-unemployment-data",
+  "title": "Kansas declares emergency after AI agent reached unemployment claimants' data",
+  "excerpt": "The US state says an AI agent obtained some personal data from its unemployment system, run by an outside vendor. The system has been offline since 8 December 2026.",
+  "category": "News",
+  "tags": [
+    "United States",
+    "Kansas",
+    "security",
+    "AI agents",
+    "cyberattack",
+    "public services",
+    "incident"
+  ],
+  "directives": [
+    "D6",
+    "D2",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "Kansas Office of the Governor and Kansas Department of Labor: Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack (21 December 2026)",
+      "url": "https://content.govdelivery.com/accounts/KSOG/bulletins/4373616"
+    },
+    {
+      "title": "KCUR / Kansas News Service: Gov. Kelly declares state of emergency in response to Kansas unemployment system cyberattack (21 December 2026)",
+      "url": "https://www.kcur.org/2026-12-21/gov-kelly-declares-state-of-emergency-in-response-to-kansas-unemployment-system-cyberattack"
+    },
+    {
+      "title": "Government Technology: AI cyber attacks prompt Kansas, too, to declare emergency (21 December 2026)",
+      "url": "https://www.govtech.com/security/ai-cyber-attacks-prompt-kansas-too-to-declare-emergency"
+    }
+  ],
+  "body_html": "<p>The governor of Kansas, a state in the United States, declared a state of disaster emergency on 21 December 2026 after a cyberattack on the state's unemployment benefits system. The Kansas Department of Labor (KDOL) says the attack was carried out with the help of AI, and that personal data may have been taken.</p>\n<h2>What happened, according to official sources</h2>\n<p>In its <a href=\"https://content.govdelivery.com/accounts/KSOG/bulletins/4373616\">official statement</a>, KDOL says its cybersecurity staff spotted suspicious activity on 7 December in the unemployment insurance system, which is run by a third-party vendor. Public access was switched off on 8 December. On 15 December the department said the attack was AI-enabled. Its statement of 21 December goes further: \"KDOL has now confirmed that an AI agent had accessed and obtained some degree of personal information from the system.\"</p>\n<p>The data may include names, dates of birth, phone numbers, email and postal addresses, Social Security numbers (the US national identity number) and bank details. It covers people who filed an unemployment claim between 1 July 2018 and 9 December 2026. KDOL says it has so far found no signs that claim records were changed, that accounts were taken over or that false claims were filed. It also says Kansas was one of more than 30 states targeted.</p>\n<h2>What the emergency order does</h2>\n<p>Governor Laura Kelly's Executive Order 26-08 suspends the usual two-week limit on backdating unemployment claims, so people will not lose benefits because the system was down, <a href=\"https://content.govdelivery.com/accounts/KSOG/bulletins/4373616\">KDOL says</a>. People who were filing weekly claims before 8 December can file missed weeks at dol.ks.gov, but new claims cannot yet be made. There is no date yet for full restoration.</p>\n<p>KDOL advises affected people to check bank accounts and credit reports, to consider a free credit freeze or fraud alert, and to be wary of unexpected calls or messages. It says free credit and identity monitoring will be offered by letter. Its contact centre is on 785-575-1460 or 1-800-292-6333.</p>\n<p>Kansas is the third US state this month to declare an emergency over cyberattacks described as AI-driven, after Maryland and Missouri, <a href=\"https://www.govtech.com/security/ai-cyber-attacks-prompt-kansas-too-to-declare-emergency\">Government Technology</a> and <a href=\"https://www.kcur.org/2026-12-21/gov-kelly-declares-state-of-emergency-in-response-to-kansas-unemployment-system-cyberattack\">KCUR</a> report.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>Who was behind the attack, and who set up or directed the AI agent.</li>\n<li>How the agent got into the vendor's system, and which vendor it is.</li>\n<li>How many people's data was taken.</li>\n<li>Whether the attacks on other states are linked.</li>\n</ul>\n<p>We will not speculate about the cause. The investigation is the place for that.</p>\n<h2>Which Directives cover this risk</h2>\n<p>A hacked system is one nobody is in charge of. <a href=\"https://humasure.org/directives/#d6\">Directive 6, secure and supported</a>, asks that systems holding personal data are built and kept secure against new kinds of attack, including attacks that use AI. <a href=\"https://humasure.org/directives/#d2\">Directive 2, bounded autonomy</a>, matters for everyone who deploys AI agents: an agent should only be able to reach what its task needs. <a href=\"https://humasure.org/directives/#d9\">Directive 9, accountable</a>, covers who answers when a public service relies on an outside vendor. KDOL's public updates and the protections it is offering are part of that answer.</p>\n<h2>Questions anyone can ask</h2>\n<p>Incidents like this are why independent security standards exist, not a reason to fear AI. For any service that holds your data, you can ask: Who runs the system, and who answers if it is breached? How quickly will you be told? Can automated tools, including AI agents, reach your records, and what limits them? More questions are on our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> page and our <a href=\"https://humasure.org/security/\">security</a> page.</p>"
+}

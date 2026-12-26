@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-26-netherlands-court-halts-meta-camera-glasses-sales",
+  "type": "news",
+  "slug": "netherlands-court-halts-meta-camera-glasses-sales",
+  "title": "Dutch court halts sales of Meta camera glasses over privacy of people filmed",
+  "excerpt": "An Amsterdam court ordered an immediate stop to new sales in the Netherlands on 24 December 2026 and limited AI use of recordings. Meta says it will appeal.",
+  "category": "News",
+  "tags": [
+    "Netherlands",
+    "Europe",
+    "privacy",
+    "smart glasses",
+    "wearables",
+    "court ruling",
+    "incident"
+  ],
+  "directives": [
+    "D5",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "Associated Press (via NY1): Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns (24 December 2026)",
+      "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns"
+    },
+    {
+      "title": "NOS: Mag je nog op straat filmen met een Meta-bril? Zes vragen over het verbod (24 December 2026, in Dutch)",
+      "url": "https://nos.nl/artikel/2645268-mag-je-nog-op-straat-filmen-met-een-meta-bril-zes-vragen-over-het-verbod"
+    }
+  ],
+  "body_html": "<p>A court in Amsterdam, the Netherlands, has ordered Meta to stop selling its camera glasses in the country with immediate effect. The ruling, given on 24 December 2026 in fast-track proceedings, was reported by the <a href=\"https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns\">Associated Press</a> and the Dutch public broadcaster <a href=\"https://nos.nl/artikel/2645268-mag-je-nog-op-straat-filmen-met-een-meta-bril-zes-vragen-over-het-verbod\">NOS</a>. Meta says it disagrees and will appeal.</p>\n<h2>What the court ordered, according to reports</h2>\n<p>The case was brought by Dutch privacy and consumer groups, including the foundation Offlimits, <a href=\"https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns\">AP reports</a>. According to AP and NOS, the court:</p>\n<ul>\n<li>banned new sales of the glasses in the Netherlands, with a penalty of 100,000 euros for each day of continued sales from 18 January 2027, up to a maximum of 10 million euros;</li>\n<li>ordered that recordings of people living in the Netherlands must not be processed or used to train AI models, AP reports;</li>\n<li>did not order Meta to switch off photo and video recording straight away, a request the groups had made, <a href=\"https://nos.nl/artikel/2645268-mag-je-nog-op-straat-filmen-met-een-meta-bril-zes-vragen-over-het-verbod\">NOS reports</a>.</li>\n</ul>\n<p>NOS reports that people who already own the glasses do not have to return them and may keep using them. The ruling was given in summary proceedings (in Dutch, <em>kort geding</em>), a quick procedure for urgent cases. NOS reports that the ban stays in force while an appeal is under way.</p>\n<h2>The court's reasoning</h2>\n<p>AP quotes the court's written summary as finding it \"sufficiently plausible\" that the glasses are also used to record other people without their noticing. Because the glasses look ordinary, the court said, \"any normal-looking pair of glasses might be Meta glasses.\" In the court's view, this means people in public can no longer behave freely, AP reports.</p>\n<h2>Meta's response</h2>\n<p>In a statement emailed to AP, Meta said the findings were based on \"an incorrect assessment of how our products and privacy protections work\" and that its glasses comply with applicable rules. It said it will appeal. NOS reports that, at the time of its article, Meta had not said when it would stop sales or whether it would block uploads of recordings made in the Netherlands.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>The full text of the ruling and its exact legal basis. We have not been able to read the court's own publication, so this story relies on AP and NOS.</li>\n<li>Whether the ruling limits the glasses' AI assistant, which Meta told the court needs to process recordings on its servers, NOS reports.</li>\n<li>When sales will actually stop, and when an appeal court will hear the case.</li>\n<li>Whether courts or regulators in other countries will take a similar view.</li>\n</ul>\n<h2>Which Directives cover this risk</h2>\n<p>Camera glasses raise a question that goes beyond the person wearing them: what about everyone else? <a href=\"https://humasure.org/directives/#d5\">Directive 5, private by default</a>, says a product should collect as little as possible about people, including bystanders, and make recording obvious. <a href=\"https://humasure.org/directives/#d9\">Directive 9, accountable</a>, says a named organisation must answer for how a product is used and what happens to the data it collects. The court case is one route to that answer; independent standards are another, set before a product goes on sale.</p>\n<h2>Questions anyone can ask</h2>\n<p>Disputes like this are why clear, independent standards matter, not a reason to fear wearable technology. For any device with a camera or microphone, you can ask: How can people nearby tell when it is recording? Where do recordings go, and are they sent to the maker's servers? Are recordings used to train AI, and can that be switched off? Who answers if the device is misused? More questions are on our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> page.</p>"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-27-china-legislature-to-review-first-draft-ai-law",
+  "type": "news",
+  "slug": "china-legislature-to-review-first-draft-ai-law",
+  "title": "China's top legislature to review a first draft national AI law this week",
+  "excerpt": "China's National People's Congress Standing Committee meets from 28 to 31 December 2026 and will deliberate a draft AI law proposed by the State Council. The text is not yet public.",
+  "category": "Regulation",
+  "tags": [
+    "China",
+    "Asia-Pacific",
+    "AI law",
+    "legislation",
+    "accountability"
+  ],
+  "directives": [
+    "D9",
+    "D1",
+    "D4"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "China Daily (Xinhua): China's top legislature to consider AI law proposal at year-end session",
+      "url": "https://global.chinadaily.com.cn/a/202612/22/WS6b29d148e4b03ebf851a3ab0.html"
+    },
+    {
+      "title": "CGTN: China's top legislature to review draft AI law, financial bills",
+      "url": "https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/p.html"
+    },
+    {
+      "title": "Tech Times: China AI law heads to lawmakers; generative AI penalties still lean on other statutes",
+      "url": "https://www.techtimes.com/articles/332996/20261225/china-ai-law-heads-lawmakers-generative-ai-penalties-still-lean-other-statutes.htm"
+    }
+  ],
+  "body_html": "<p>China's national legislature is about to take its first look at a dedicated law on artificial intelligence. The Standing Committee of the National People's Congress (NPC), the body that passes most of China's national laws between the yearly full sessions, will meet in Beijing from 28 to 31 December 2026. A draft AI law is on its agenda.</p>\n<p>The session dates were set at a meeting of the committee's leadership on 21 December 2026. At a press briefing on 24 December, a spokesperson for the committee's Legislative Affairs Commission said members would deliberate a proposal from the State Council, China's central government, to submit a draft artificial intelligence law.</p>\n<h2>What is known</h2>\n<ul>\n<li>The draft comes from the State Council, not from individual lawmakers, which usually means it has been prepared across government ministries.</li>\n<li>It would be China's first law written specifically for AI. Until now, AI has been governed mainly by narrower rules, including the 2023 interim measures for generative AI services and measures on labelling AI-generated content adopted in 2025.</li>\n<li>China's amended Cybersecurity Law, in force since 1 January 2026, already includes a clause on AI, covering support for AI development alongside risk monitoring and safety oversight.</li>\n</ul>\n<h2>What is still unknown</h2>\n<p>As of 24 December, the draft text had not been published, and official reports did not describe what it contains. It is not yet known how the law would treat high-risk uses, whether it would require people to be able to review or override AI decisions, how it would assign responsibility when an AI system causes harm, or whether it would add new penalties.</p>\n<p>A first reading is normally only the start. Chinese laws usually pass through more than one reading, and drafts are often published for public comment between them. International coverage expects several readings and public consultation before any final vote, which may not come until late 2027. Those are expectations, not an official timetable.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>Many robots, AI devices and AI services used around the world are made in China. A national law could set baseline duties for makers and operators whose effects reach beyond China's borders.</p>\n<p>The questions worth watching when the text appears are the ones at the heart of the <a href=\"https://humasure.org/directives/\">Humasure Directives</a>:</p>\n<ul>\n<li><strong>Accountability (<a href=\"https://humasure.org/directives/#d9\">D9</a>):</strong> does the law say clearly who answers when an AI system causes harm, and give people a route to complain?</li>\n<li><strong>Human control (<a href=\"https://humasure.org/directives/#d1\">D1</a>):</strong> does it require that people can stop, review or override AI systems in high-stakes uses?</li>\n<li><strong>Honest identity (<a href=\"https://humasure.org/directives/#d4\">D4</a>):</strong> does it build on the existing labelling rules, so people know when they are dealing with AI?</li>\n</ul>\n<p>Humasure News will report on the draft's contents once they are published.</p>"
+}

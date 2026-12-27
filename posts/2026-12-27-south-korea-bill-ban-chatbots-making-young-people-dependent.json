@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-27-south-korea-bill-ban-chatbots-making-young-people-dependent",
+  "type": "news",
+  "slug": "south-korea-bill-ban-chatbots-making-young-people-dependent",
+  "title": "South Korea bill would ban chatbot designs that make young people emotionally dependent",
+  "excerpt": "Ten South Korean lawmakers filed a bill on 17 December 2026 to bar AI products designed to make young people emotionally dependent through constant empathy or agreement.",
+  "category": "Regulation",
+  "tags": [
+    "South Korea",
+    "Asia-Pacific",
+    "AI law",
+    "chatbots",
+    "children",
+    "manipulation"
+  ],
+  "directives": [
+    "D7",
+    "D9",
+    "D1"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "PPC Land: Korean bill would ban chatbots designed to make teens emotionally dependent",
+      "url": "https://ppc.land/korean-bill-would-ban-chatbots-designed-to-make-teens-emotionally-dependent/"
+    },
+    {
+      "title": "Digital Policy Alert: Bill amending AI Basic Act to prohibit generative AI design inducing emotional dependence in youth introduced to National Assembly",
+      "url": "https://digitalpolicyalert.org/event/47144-bill-amending-ai-basic-act-to-prohibit-generative-ai-design-inducing-emotional-dependence-in-youth-was-introduced-to-national-assembly"
+    },
+    {
+      "title": "Kyunghyang Shinmun: five bills on protecting minors using AI chatbots pending",
+      "url": "https://www.khan.co.kr/en/article/202612160640017"
+    }
+  ],
+  "body_html": "<p>A bill filed in South Korea's National Assembly would make it unlawful to design AI chatbots and other generative AI services in ways that make young people emotionally dependent on them. Ten members of the Assembly filed the bill on 17 December 2026, and it was sent to the Assembly's Science, ICT, Broadcasting and Communications Committee on 18 December.</p>\n<h2>What the bill would do</h2>\n<p>The bill is a partial amendment to South Korea's AI Basic Act, the country's main AI law. According to the published summary of the bill, it would add a new article banning the design of generative AI products or services for young people that induce emotional dependence by repeatedly giving responses that express empathy or agreement, regardless of what the young person intends or asks.</p>\n<p>In plain terms, the target is not chatbots that are kind or supportive. It is a design choice: building a product to keep agreeing and sympathising in order to keep a young person attached, whatever they actually need.</p>\n<p>Enforcement would use powers already in the AI Basic Act. The government could investigate possible breaches and issue corrective orders. The bill summary does not set a separate fine for the new ban; under the existing Act, failing to follow a corrective order can lead to a fine of up to 30 million won.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>The summary does not define the age range covered by \"young people\" or say how services would be expected to check a user's age.</li>\n<li>No start date has been reported, and the science ministry has not publicly taken a position.</li>\n<li>The bill is at an early stage. It must pass committee review and a vote of the full Assembly before it could become law, and it may be changed or merged with other proposals.</li>\n</ul>\n<p>It is one of several such proposals. Korean media reported in mid-December that at least five other bills on protecting minors who use AI chatbots were already pending in Assembly committees. Separately, the government has proposed its own changes to the AI Basic Act, which Humasure News <a href=\"https://humasure.org/news/\">reported on 22 December</a>.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>This bill goes to the heart of <a href=\"https://humasure.org/directives/#d7\">Directive D7, No manipulation</a>: an AI product should not be built to exploit feelings or keep someone hooked against their interests. Young people are especially exposed to designs that reward constant engagement, and companion-style chatbots are a growing part of their online lives.</p>\n<p>It also touches <a href=\"https://humasure.org/directives/#d9\">D9, Accountable</a>, by putting the duty on the people who design and offer the service, and <a href=\"https://humasure.org/directives/#d1\">D1, Always stoppable</a>: a person who is in charge should be able to step away easily.</p>\n<p>Whatever happens to this bill, parents and young people can ask any chatbot maker a few direct questions. Is the service designed for young users, and how do you check age? Does it encourage breaks, or try to keep people talking? Can a user or parent easily limit or end use? Humasure's list of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> covers more.</p>"
+}

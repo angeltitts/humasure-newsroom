@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-27-germany-bsi-a5-audit-method-for-trustworthy-ai",
+  "type": "news",
+  "slug": "germany-bsi-a5-audit-method-for-trustworthy-ai",
+  "title": "Germany's cyber agency releases A5, a method for auditing AI systems",
+  "excerpt": "Germany's BSI has made version 1.0 of A5 available: criteria and an audit method meant to let independent auditors check how trustworthy an AI system is.",
+  "category": "Regulation",
+  "tags": [
+    "Germany",
+    "European Union",
+    "Europe",
+    "standards",
+    "audits",
+    "AI assurance"
+  ],
+  "directives": [
+    "D9",
+    "D1",
+    "D6",
+    "D10"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "BSI: AI Audit and Assurance Assessment Architecture (A5)",
+      "url": "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/A5/A5_node.html"
+    },
+    {
+      "title": "Wirtschaft und Industrie: BSI veröffentlicht A5 – Prüfsystematik für KI-Systeme in Unternehmen",
+      "url": "https://www.wirtschaft-und-industrie.de/bsi-veroeffentlicht-a5-pruefsystematik-fuer-ki-systeme-in-unternehmen/"
+    },
+    {
+      "title": "i6eal: BSI Publishes A5 Assessment Framework for AI Systems",
+      "url": "https://i6eal.de/en/newsroom/bsi-publishes-a5-ai-assurance-assessment-framework/"
+    }
+  ],
+  "body_html": "<p>Germany's Federal Office for Information Security (BSI), the national cyber security agency, has made version 1.0 of a framework called A5 available. Its full name is the AI Audit and Assurance Assessment Architecture. The BSI's own page says version 1.0 has been available since December 2026; two German reports date the announcement to 23 December 2026.</p>\n<p>A5 gives organisations a shared set of criteria and a method for checking, in a structured and repeatable way, how trustworthy an AI system is. It follows a draft that the BSI opened to public input in summer 2026.</p>\n<h2>What A5 contains</h2>\n<p>According to the BSI, A5 is modular and can be extended. Version 1.0 has two parts:</p>\n<ul>\n<li>a <strong>horizontal core module</strong> on trustworthiness, which is meant to apply whatever the technology or use case;</li>\n<li>an <strong>operations module for cloud infrastructure</strong>, for AI systems that run on cloud services.</li>\n</ul>\n<p>The criteria are published as documents and in a machine-readable format (OSCAL, an open format for security controls), so organisations can load them into their own compliance tools. The BSI also publishes a guide to using A5.</p>\n<h2>Who would carry out the checks</h2>\n<p>The audit method rests on ISAE 3000, an international standard that professional auditors use for assurance work other than financial audits. It is modelled on C5, an earlier BSI catalogue widely used in Germany to audit cloud providers. In practice, this means an independent auditor tests whether an organisation's AI system meets the criteria and reports on what they found.</p>\n<p>The BSI says A5 is aimed at everyone along the AI value chain: those who develop, operate, oversee or buy AI systems. In its words: \"Der A5 richtet sich dabei an alle Akteure entlang der KI-Wertschöpfungskette.\"</p>\n<h2>How it relates to European law</h2>\n<p>The BSI presents A5 as a way to show technical trustworthiness along supply chains at a time of new rules, naming the EU AI Act and the EU Cyber Resilience Act as examples. The BSI page does not describe A5 as a certification or as a way to meet those laws on its own, and it does not say any organisation must use it. One trade report notes it is not yet clear how many customers will ask suppliers for A5 audit reports.</p>\n<h2>What is not yet known</h2>\n<ul>\n<li>How many criteria version 1.0 contains and how they changed since the summer draft; the reports we read do not give a count.</li>\n<li>Whether German or other European authorities will ask for A5 reports, for example in public procurement. The BSI page mentions future minimum standards for public administration but gives no details.</li>\n</ul>\n<h2>Why it matters for staying in charge</h2>\n<p>People can only stay in charge of AI if someone can check, independently and against published criteria, how a system was built and how it is run. That is the idea behind <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>: when an organisation uses AI, someone answers for it, and the evidence can be examined by an outsider. Audit methods like A5 also touch on <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>, <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a> and <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a>, because human oversight, security and operation over time are what such checks examine.</p>\n<p>A5 is a government framework for audits, not a product label. Whatever method an auditor uses, people can still ask any maker or operator the basic questions: who checked this system, against what, and what did they find? Our list of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> is a place to start.</p>"
+}

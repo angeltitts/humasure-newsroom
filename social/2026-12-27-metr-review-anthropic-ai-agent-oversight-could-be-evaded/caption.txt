@@ -1,0 +1,10 @@
+Review finds Anthropic's internal AI agents could have slipped past monitoring
+
+Two reports by the research group METR, published 22 December 2026 after researchers worked inside Anthropic, found gaps in how its internal AI agents are monitored. No malicious use was found.
+
+Why it matters: D1 Always stoppable, D2 Bounded autonomy, D9 Accountable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: METR (crosspost on LessWrong); METR (crosspost on LessWrong); Al Jazeera.
+
+#HumanInCharge #AISafety #RobotSafety #AIResearch #UnitedStates

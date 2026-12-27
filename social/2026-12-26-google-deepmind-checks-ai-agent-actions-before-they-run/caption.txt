@@ -1,0 +1,10 @@
+Google DeepMind adds a check that can allow, pause or block AI agent actions
+
+A Google DeepMind 'oversight agent' reviews what an AI agent is about to do and can let it run, ask a person, or stop it. The test results so far are the company's own.
+
+Why it matters: D2 Bounded autonomy, D1 Always stoppable, D6 Secure and supported.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Google DeepMind; Help Net Security.
+
+#HumanInCharge #AISafety #RobotSafety

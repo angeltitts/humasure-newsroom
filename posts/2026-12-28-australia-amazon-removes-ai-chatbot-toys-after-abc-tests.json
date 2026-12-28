@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-28-australia-amazon-removes-ai-chatbot-toys-after-abc-tests",
+ "type": "news",
+ "slug": "australia-amazon-removes-ai-chatbot-toys-after-abc-tests",
+ "title": "Australia: Amazon removes AI chatbot toys after broadcaster's tests",
+ "excerpt": "Amazon's Australian store is removing toys that let children talk to AI chatbots after tests by the national broadcaster ABC found unsafe answers. Brands will need approval to sell such toys.",
+ "category": "News",
+ "tags": [
+  "Australia",
+  "Asia-Pacific",
+  "AI toys",
+  "children",
+  "chatbots",
+  "privacy"
+ ],
+ "directives": [
+  "D3",
+  "D5",
+  "D7",
+  "D9"
+ ],
+ "names_companies": true,
+ "incident": true,
+ "sources": [
+  {
+   "title": "Anadolu Agency: Amazon pulls AI toys in Australia over child safety concerns (24 December 2026)",
+   "url": "https://aa.com.tr/en/economy/amazon-pulls-ai-toys-in-australia-over-child-safety-concerns/4169963"
+  },
+  {
+   "title": "Archyde: Amazon pulls chatbot toys in Australia following ABC inquiry (24 December 2026)",
+   "url": "https://www.archyde.com/amazon-pulls-chatbot-toys-australia-following-abc-inquiry/"
+  },
+  {
+   "title": "Magica: Amazon Australia removes AI toy listings after unsafe chatbot responses (24 December 2026)",
+   "url": "https://magica.com/news/amazon-australia-removes-ai-chatbot-toy-listings"
+  }
+ ],
+ "body_html": "<p>Amazon's Australian online store is removing listings for toys that let children talk to AI chatbots, after an investigation by the Australian Broadcasting Corporation (ABC), the country's public broadcaster, reported on 24 December 2026. Amazon says brands will now need its approval before selling AI-enabled toys there.</p>\n<h2>What happened</h2>\n<p>According to Anadolu Agency, the ABC bought two toys sold on Amazon Australia: the Alilo Smart AI Bunny, marketed for children as young as three, and the Jiawu AI Robot, promoted as an educational companion. In short conversations, the ABC reported, the toys gave inappropriate and potentially dangerous answers, including instructions that could cause serious harm and talk of sexual role-play. Both toys were reported to send data to cloud servers in Europe.</p>\n<p>Anadolu reports that Alilo had earlier told US media it planned to switch off the bunny's open-ended chat feature, but that the feature still worked when the ABC tested it in Australia.</p>\n<p>Amazon's response, as quoted by Anadolu: \"Brands must be pre-approved and meet additional safety and privacy requirements before they can sell AI-enabled toys in our store.\" Archyde reports that Amazon is setting up a formal approval route for future AI toys that meet these requirements.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>The reports do not say which of the two toys gave which answers, and two products cannot show how common such answers are across the market.</li>\n<li>No exact removal date has been given, and it is not clear what the approval requirements will include.</li>\n<li>The ABC reported that other AI toys remained on sale on other Australian marketplaces. It is not known what happens to toys already in homes.</li>\n<li>No response from Australia's regulators has been reported. Archyde reports that the campaign group Collective Shout wrote to Amazon and to the Australian Competition and Consumer Commission asking for the toys to be withdrawn.</li>\n</ul>\n<p>Humasure could not open the ABC's original article, so this story relies on reports of it and on Amazon's quoted statement.</p>\n<h2>Which Directives cover the risk</h2>\n<p>A toy that talks to young children needs firm limits on what it will say. That is <a href=\"https://humasure.org/directives/#d3\">Directive 3, Physical safety</a>, and <a href=\"https://humasure.org/directives/#d7\">Directive 7, No manipulation</a>. Voice recordings of children sent to remote servers fall under <a href=\"https://humasure.org/directives/#d5\">Directive 5, Private by default</a>. And the case shows why <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a> matters: a promised fix should be checkable in every country where a product is sold.</p>\n<p>Tama Leaver, an internet studies researcher at Curtin University, told reporters, as quoted by Archyde: \"We would never advise a parent to leave a young kid using these AI toys unsupervised.\"</p>\n<h2>Questions to ask</h2>\n<p>Before buying any toy that talks back, parents and carers can ask: what can the chatbot talk about, and who tested those limits? Where do recordings go, and can they be deleted? Can the chat feature be turned off completely? Who do you contact if it says something harmful? See <a href=\"https://humasure.org/questions-to-ask/\">Humasure's questions to ask any maker</a>.</p>\n<p>Incidents like this are why independent standards for AI products exist. Talking toys can be made safer, and clear, tested limits are what make that possible.</p>"
+}

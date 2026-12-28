@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-28-australia-agencies-take-online-services-offline-over-holidays",
+ "type": "news",
+ "slug": "australia-agencies-take-online-services-offline-over-holidays",
+ "title": "Australia: government agencies take some online services offline over the holidays",
+ "excerpt": "Australian federal agencies are pausing some online services until 4 January 2027 to reduce exposure to cyberattacks, after the national cyber agency advised disconnecting systems that need not be online.",
+ "category": "News",
+ "tags": [
+  "Australia",
+  "Asia-Pacific",
+  "security",
+  "cyberattacks",
+  "public services"
+ ],
+ "directives": [
+  "D6",
+  "D1",
+  "D10"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "BleepingComputer: Australian agencies pause online services over holidays to thwart hackers (23 December 2026)",
+   "url": "https://bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers"
+  },
+  {
+   "title": "Malay Mail (AFP): Australian government services go dark on holiday cyberattack fears (24 December 2026)",
+   "url": "https://www.malaymail.com/news/world/2026/12/24/australian-government-services-go-dark-on-holiday-cyberattack-fears/248286"
+  },
+  {
+   "title": "InDaily: Small firms fear hacks as government shuts services (24 December 2026)",
+   "url": "https://www.indailysa.com.au/news/just-in/2026/12/24/small-firms-fear-hacks-as-government-shuts-services"
+  }
+ ],
+ "body_html": "<p>Several Australian federal government agencies have taken some of their online services offline over the Christmas and New Year holidays as a cyber security precaution. Most are due to return on 4 January 2027.</p>\n<h2>What is paused</h2>\n<p>According to BleepingComputer, the Australian Securities and Investments Commission (ASIC), the country's corporate and financial regulator, suspended its online registers, portals and transaction services from 5 p.m. on 23 December 2026 until 9 a.m. on 4 January 2027. Its consumer information site and market surveillance continue. ASIC says it will waive late fees and will not take action over lodgement deadlines missed during the pause.</p>\n<p>The Department of Employment and Workplace Relations took selected systems offline from 11 a.m. on 24 December until 9 a.m. on 4 January, affecting employment, apprenticeship, training and skills recognition services, BleepingComputer reports.</p>\n<p>The news agency AFP reported that ASIC described the step as \"precautionary measures to reduce its attack surface, exposure to cyber threats\". InDaily, an Adelaide news site, reported that more than 100 Commonwealth services across 10 departments and agencies were affected, and that the health department was also unplugging some systems. The exact list varies between reports.</p>\n<h2>Why now</h2>\n<p>BleepingComputer reports that the Australian Signals Directorate (ASD), the national cyber security agency, issued an advisory the week before Christmas. It urged operators of critical infrastructure to consider disconnecting internet-facing systems that are not essential, to block unknown network traffic by default, and to work on the assumption that attackers may already be inside. It said ASD received 1,089 cyber incident reports between 1 July and 21 December 2026, up 70% on the same period in 2025.</p>\n<p>AFP reported that the ASD warned that smaller holiday staffing could leave organisations \"more exposed\", and that the government has linked a recent rise in attacks on Australian organisations to AI-enabled hacking tools.</p>\n<h2>What is still unknown</h2>\n<p>BleepingComputer reports that no cyber incidents at Australian government agencies had been reported at the time. The agencies have not said whether any specific threat prompted the pause, and the full list of affected services was not published in one place in the reports Humasure read. Humasure could not open the ASD advisory directly.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Switching a system off is the plainest form of control. Here, agencies chose to take services offline for a set period, with a planned return and fee waivers, rather than leave them exposed when fewer staff are watching. That is the idea behind <a href=\"https://humasure.org/directives/#d1\">Directive 1, Always stoppable</a>: being able to stop something safely, on purpose, and bring it back.</p>\n<p>It also reflects <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>, and <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a>: a connected system needs someone watching and maintaining it every day of the year, including holidays.</p>\n<p>The same thinking works at home. A smart device or robot that does not need the internet to do its job is harder to attack when it is not connected. InDaily reports that the government's travel advice service also suggests avoiding public Wi-Fi, shared computers and public USB charging ports, and using only official websites. For more, see <a href=\"https://humasure.org/security/\">Humasure on security</a>.</p>"
+}

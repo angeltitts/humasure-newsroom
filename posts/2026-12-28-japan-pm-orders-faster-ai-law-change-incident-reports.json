@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-28-japan-pm-orders-faster-ai-law-change-incident-reports",
+ "type": "news",
+ "slug": "japan-pm-orders-faster-ai-law-change-incident-reports",
+ "title": "Japan's prime minister orders faster work on AI law change with incident reports",
+ "excerpt": "On 25 December 2026 Japan's prime minister asked for a bill, due in the next ordinary session of parliament, requiring some AI providers to take safety measures and report serious harm.",
+ "category": "Regulation",
+ "tags": [
+  "Japan",
+  "Asia-Pacific",
+  "AI law",
+  "incident reporting",
+  "AI providers"
+ ],
+ "directives": [
+  "D9",
+  "D6",
+  "D10"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "Cabinet Office of Japan: AI Strategy Headquarters, 6th meeting (25 December 2026)",
+   "url": "https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/6kai.html"
+  },
+  {
+   "title": "Cabinet Office of Japan: Prime Minister's instruction on ensuring AI safety and reliability (PDF, Japanese)",
+   "url": "https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/souri_shiji.pdf"
+  },
+  {
+   "title": "Cabinet Office of Japan: Working Group on institutional design, draft summary report (PDF, Japanese)",
+   "url": "https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/shiryo2_2.pdf"
+  },
+  {
+   "title": "CASRAI: Japan's prime minister orders faster work on bill to make AI providers report serious incidents",
+   "url": "https://casrai.org/news/japan-ai-law-bill-incident-reports-2026"
+  },
+  {
+   "title": "MediaNama: Japan seeks AI Act changes requiring safety measures and serious-incident reports",
+   "url": "https://world.medianama.com/japan-seeks-ai-act-changes-requiring-safety-measures-and-serious-incident-reports"
+  }
+ ],
+ "body_html": "<p>Japan's prime minister has told the government to speed up work on a change to the country's AI law that would make some AI providers take safety measures and report serious incidents to the state. The written instruction is dated Friday 25 December 2026 and was issued at the sixth meeting of the AI Strategy Headquarters. The meeting was held in writing rather than in person.</p>\n<p>The instruction asks the minister responsible to speed up the design of these rules and to prepare a bill amending the AI law, so that it can go to the next ordinary session of the Diet, Japan's parliament. No bill text has been published yet.</p>\n<h2>Why the government says it is acting</h2>\n<p>The instruction says rapid progress in AI brings serious risks, and names misuse in cyberattacks and unexpected behaviour as examples. It also says the aim is to build a market for trustworthy AI while continuing to support developers. Japan's current AI law, passed in May 2025, mainly promotes AI and contains no penalties.</p>\n<h2>What the draft rules would ask</h2>\n<p>The meeting also considered a draft summary report from a government working group on how the law should change. The draft is dated 27 November 2026; Humasure reported on an earlier outline of the same ideas on 28 November. According to the Cabinet Office document:</p>\n<ul>\n<li><strong>Who is covered:</strong> providers of services that use high-performance AI and that have a certain level of actual use in Japan. The amount of computing power used for training is suggested as a reference point, but no threshold has been fixed. Services with no users in Japan would be left out.</li>\n<li><strong>Safety duty:</strong> covered providers would have to take measures to prevent serious harm to people's lives, bodies, property and rights. Examples given include technical limits on what the AI will produce, organisational measures and checks by third parties.</li>\n<li><strong>Incident reports:</strong> providers would have to report serious harm to the state. A report could be triggered by the provider's own investigation or by findings from others, including authorities abroad. The deadline for reporting is still to be studied.</li>\n<li><strong>Businesses building on others' AI:</strong> companies that put another provider's AI into their own products would have best-effort duties rather than the full set.</li>\n<li><strong>Providers abroad:</strong> foreign companies could be covered, and the draft suggests considering a requirement to have a representative in Japan.</li>\n</ul>\n<h2>How the rules would be enforced</h2>\n<p>The draft sets out steps rather than immediate fines. The government could ask providers for reports, with on-site inspections only as a last resort. It could then issue a recommendation, and an order if a recommendation is ignored without good reason; an emergency order without a prior recommendation is to be considered. Penalties would apply for breaking the reporting duty or an order, not for research, development or use of AI as such.</p>\n<p>The draft would also write into law a role for Japan's AI Safety Institute: carrying out technical investigations when the government asks.</p>\n<h2>What is still unknown</h2>\n<p>Thresholds for who is covered, the reporting deadline and the size of penalties have not been set. One report says a public consultation on the working group's draft opened on 18 December and closes on 17 January 2027, with comments accepted in Japanese only; Humasure could not confirm this on the Cabinet Office meeting page.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Incident reporting means problems with powerful AI reach a public authority, not only the company involved. That supports <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>: someone answers for what the system does. Measures against misuse in cyberattacks connect to <a href=\"https://humasure.org/directives/#d6\">Directive 6, Secure and supported</a>, and reports that keep coming after launch connect to <a href=\"https://humasure.org/directives/#d10\">Directive 10, Safe for its whole life</a>.</p>"
+}

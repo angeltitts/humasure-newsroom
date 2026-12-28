@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-28-eu-watchdog-hiring-ai-shortlist-is-automated-decision",
+ "type": "news",
+ "slug": "eu-watchdog-hiring-ai-shortlist-is-automated-decision",
+ "title": "EU watchdog: an AI that ranks job applicants decides, even if recruiters can ignore it",
+ "excerpt": "Reviewing a European Commission hiring tool in its AI sandbox, the EU's data protection supervisor found that shortlisting by AI counts as an automated decision about applicants.",
+ "category": "Regulation",
+ "tags": [
+  "European Union",
+  "Europe",
+  "AI at work",
+  "hiring",
+  "human review",
+  "data protection"
+ ],
+ "directives": [
+  "D8",
+  "D9",
+  "D5"
+ ],
+ "names_companies": false,
+ "incident": true,
+ "sources": [
+  {
+   "title": "PPC Land: Recruiters can ignore this EU hiring AI. It still decides, watchdog says",
+   "url": "https://ppc.land/recruiters-can-ignore-this-eu-hiring-ai-it-still-decides-watchdog-says/"
+  },
+  {
+   "title": "CASRAI: EU watchdog: hiring AI makes automated decisions",
+   "url": "https://casrai.org/news/edps-ai-sandbox-exit-report-recruitment-tool-2026"
+  },
+  {
+   "title": "European Commission: Can I be subject to automated individual decision-making, including profiling?",
+   "url": "https://commission.europa.eu/law/law-topic/data-protection/reform/rights-citizens/my-rights/can-i-be-subject-automated-individual-decision-making-including-profiling_en"
+  }
+ ],
+ "body_html": "<p>The European Data Protection Supervisor (EDPS), the authority that checks how EU institutions handle personal data, has concluded that an AI tool used to rank job applications makes automated decisions about applicants, even though human recruiters are free to ignore its scores. The finding is in an exit report from the EDPS's pilot AI regulatory sandbox, a supervised setting where a system is tested with a regulator before real use. Reports date the report to 21 December 2026 and its publication to 22 December.</p>\n<h2>What was tested</h2>\n<p>The system is a Job Matching Application built by two departments of the European Commission, the EU's executive body. It scores applications against a vacancy, partly with a large language model from an outside supplier that the report does not name. According to the reports, the pilot ended on 30 November 2026 and the tool was not used in live recruitment.</p>\n<h2>What the watchdog found</h2>\n<p>Under EU data protection rules, people have a right not to be subject to a decision based solely on automated processing when it significantly affects them, unless an exception applies and safeguards are in place. Those safeguards include the right to human intervention, to give one's view and to contest the decision.</p>\n<p>The EDPS reasoned that when there are many applications, recruiters will in practice read the highest-ranked ones first, and some lower-ranked applications are likely never to be read. Being left off the shortlist in that way effectively takes away a chance at the job. So the step of choosing whom to interview counts as an automated decision, whatever the formal role of the recruiter. Reports say the Commission accepted this.</p>\n<p>The EDPS also said that a person reviewing such a decision must carry out a genuine review of the substance, not just confirm that the score was calculated correctly. A large number of applications was not, on its own, enough to justify relying on the tool.</p>\n<h2>What it recommends</h2>\n<ul>\n<li>Set an objective threshold in advance, linked to the number of applications, below which the tool may not be used.</li>\n<li>Make clear who carries out human review, and whether that person can change the outcome.</li>\n<li>Tell applicants in the privacy notice that low-scoring applications may not be read.</li>\n<li>Test all parts of the scoring for bias, not only the language model part, and test again if the supplier updates or withdraws its model.</li>\n</ul>\n<h2>What is still unknown</h2>\n<p>Humasure could not open the EDPS report itself and relies on two detailed reports of it. Those reports differ on whether a later use of the tool to search for candidates would fall under the same limits. The bias-test results for the tool were not published in full, according to one account. The EDPS and the Commission are due to keep working on the tool until 31 May 2027.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>A person who can override an AI is not the same as a person who actually decides. This finding looks at what happens in practice, which is the heart of <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>, and <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. If an employer uses AI to sort applications, you can ask who reviews the result and whether they can change it; Humasure's <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> and its page on <a href=\"https://humasure.org/ai-at-work/\">AI at work</a> have more.</p>"
+}

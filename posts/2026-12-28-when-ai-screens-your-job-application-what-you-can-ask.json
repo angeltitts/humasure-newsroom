@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-28-when-ai-screens-your-job-application-what-you-can-ask",
+ "type": "guide",
+ "slug": "when-ai-screens-your-job-application-what-you-can-ask",
+ "title": "When AI helps screen your job application: what you can ask",
+ "excerpt": "Many employers use automated tools to sort applications. Here is what data protection rules in the EU and UK, and a New York City law, let applicants ask for.",
+ "category": "Explainers",
+ "tags": [
+  "global",
+  "European Union",
+  "United Kingdom",
+  "United States",
+  "AI at work",
+  "hiring",
+  "human review"
+ ],
+ "directives": [
+  "D8",
+  "D9",
+  "D4",
+  "D5"
+ ],
+ "names_companies": false,
+ "incident": false,
+ "sources": [
+  {
+   "title": "European Commission: Can I be subject to automated individual decision-making, including profiling?",
+   "url": "https://commission.europa.eu/law/law-topic/data-protection/reform/rights-citizens/my-rights/can-i-be-subject-automated-individual-decision-making-including-profiling_en"
+  },
+  {
+   "title": "Data Protection Commission (Ireland): Your rights in relation to automated decision making, including profiling",
+   "url": "https://dataprotection.ie/en/individuals/know-your-rights/your-rights-relation-automated-decision-making-including-profiling"
+  },
+  {
+   "title": "ICO (UK): Your rights relating to decisions being made about you without human involvement",
+   "url": "https://ico.org.uk/for-the-public/your-rights-relating-to-decisions-being-made-about-you-without-human-involvement"
+  },
+  {
+   "title": "ICO (UK): ICO intervention into AI recruitment tools leads to better data protection for job seekers",
+   "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/11/ico-intervention-into-ai-recruitment-tools-leads-to-better-data-protection-for-job-seekers"
+  },
+  {
+   "title": "NYC Department of Consumer and Worker Protection: Automated Employment Decision Tools",
+   "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+  }
+ ],
+ "body_html": "<p>When you apply for a job, software may read your application before a person does. Some tools rank candidates, some filter out applications that miss set criteria, and some suggest who to interview. Rules on this differ from country to country, but several give applicants clear things they can ask for. This guide explains the main ones. It is general information, not legal advice.</p>\n<h2>The rule on decisions made only by a computer</h2>\n<p>In the European Union, data protection law gives people a right not to be subject to a decision based solely on automated processing, including profiling, when it has legal effects or similarly significant effects on them. The European Commission and Ireland's Data Protection Commission explain that such decisions are allowed only in limited cases: with your explicit consent, when necessary for a contract, or when a law permits it. Even then, safeguards must be in place, including the right to have a person step in, to give your point of view and to contest the decision.</p>\n<p>The United Kingdom has similar rules. The Information Commissioner's Office (ICO), the UK data regulator, lists recruitment done without human involvement as an example of what the right covers. The ICO notes that its guidance is being reviewed after a 2025 change in UK law, so details may change.</p>\n<h2>What you can ask an employer</h2>\n<ul>\n<li><strong>Was a computer involved?</strong> Ask whether automated tools were used to sort or score your application, and at which stage.</li>\n<li><strong>Did a person decide?</strong> Ask whether a person looked at your application, and whether that person could change the result. A person who only confirms the computer's output may not count as a real review.</li>\n<li><strong>Why this result?</strong> Under UK rules, you can ask for an explanation of a solely automated decision about you.</li>\n<li><strong>Can a person look again?</strong> Ask for human review of the decision and send any information you think was missed.</li>\n<li><strong>What data was used?</strong> You can ask what personal data the employer holds about you and how long it will be kept.</li>\n</ul>\n<p>The ICO says you can make a request in speech or in writing, and recommends following up in writing. Organisations normally have one month to reply, which can be extended by up to two more months if they tell you within the first month. There is usually no fee.</p>\n<h2>What regulators have found</h2>\n<p>In November 2024 the ICO reported on audits of AI recruitment tools. It found that some tools let recruiters filter out people by protected characteristics, some guessed a candidate's gender or ethnicity from their name, and some collected far more data than needed and kept it indefinitely. The providers accepted, fully or in part, all of nearly 300 recommendations, including regular checks for discrimination and clear information on how long data is kept.</p>\n<h2>Bias audits and notices in New York City</h2>\n<p>Outside Europe, rules are often local. In New York City, a law enforced since 5 July 2023 bars employers and employment agencies from using an automated employment decision tool unless it has had a bias audit within the past year, a summary of the audit is public, and candidates have been given notice. The city's consumer and worker protection department accepts complaints about missing audits or notices.</p>\n<h2>If you are not satisfied</h2>\n<p>Raise the issue with the employer first, in writing. In the EU and UK you can then complain to your national data protection authority. Elsewhere, look for your country's data protection, equality or labour authority.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Hiring decisions shape people's lives, so a real person should be able to explain and correct them. That is the idea behind <a href=\"https://humasure.org/directives/#d8\">Directive 8, Fair treatment</a>, and <a href=\"https://humasure.org/directives/#d9\">Directive 9, Accountable</a>. Being told when a computer is involved relates to <a href=\"https://humasure.org/directives/#d4\">Directive 4, Honest identity</a>. More on AI in the workplace is on Humasure's <a href=\"https://humasure.org/ai-at-work/\">AI at work</a> page.</p>"
+}

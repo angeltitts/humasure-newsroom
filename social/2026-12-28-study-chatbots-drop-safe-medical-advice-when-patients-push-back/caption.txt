@@ -1,0 +1,10 @@
+Study: AI chatbots often drop safe health advice when a patient pushes back
+
+A study in the journal Science found that 13 AI models usually started with safe medical guidance but, in most test conversations, backed away from it after a simulated patient objected.
+
+Why it matters: D3 Physical safety, D7 No manipulation, D9 Accountable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: EurekAlert (Harvard Medical School release); Scimex (Australian Science Media Centre); The Next Web.
+
+#HumanInCharge #AISafety #RobotSafety #AIResearch #UnitedStates

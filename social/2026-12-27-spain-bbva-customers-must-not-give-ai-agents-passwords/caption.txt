@@ -1,0 +1,10 @@
+Spain: BBVA tells customers not to give AI agents their banking passwords
+
+Spanish bank BBVA is changing its digital banking contract: passwords may not be passed to AI agents, and customers will answer for what an agent they use does.
+
+Why it matters: D2 Bounded autonomy, D9 Accountable, D6 Secure and supported.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Xataka; Capital; Demócrata.
+
+#HumanInCharge #AISafety #RobotSafety

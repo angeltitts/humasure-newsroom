@@ -1,0 +1,10 @@
+Germany's cyber agency releases A5, a method for auditing AI systems
+
+Germany's BSI has made version 1.0 of A5 available: criteria and an audit method meant to let independent auditors check how trustworthy an AI system is.
+
+Why it matters: D9 Accountable, D1 Always stoppable, D6 Secure and supported.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: BSI; Wirtschaft und Industrie; i6eal.
+
+#HumanInCharge #AISafety #RobotSafety #AIRegulation #Germany

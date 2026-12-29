@@ -1,0 +1,10 @@
+Microsoft: attackers' AI agents ran cheap campaigns but misread orders and made up data
+
+Microsoft examined exposed attacker servers running AI agent toolkits. Campaigns cost little, but agents misread instructions, invented results and sometimes overrode the people running them.
+
+Why it matters: D1 Always stoppable, D2 Bounded autonomy, D6 Secure and supported.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Microsoft Security Blog; PPC Land; ITmedia Enterprise.
+
+#HumanInCharge #AISafety #RobotSafety

@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-29-madrid-ai-law-public-register-human-oversight",
+  "type": "news",
+  "slug": "madrid-ai-law-public-register-human-oversight",
+  "title": "Madrid's new AI law: a public register and powers to switch off AI systems",
+  "excerpt": "Spain's Madrid region has passed a law on AI in its public services. Each system goes on a public register, needs prior approval, and must be open to human oversight that can suspend it.",
+  "category": "Regulation",
+  "tags": [
+    "Spain",
+    "European Union",
+    "Europe",
+    "public services",
+    "human oversight",
+    "AI law"
+  ],
+  "directives": [
+    "D1",
+    "D9",
+    "D5",
+    "D4"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Boletín Oficial de la Comunidad de Madrid (BOCM) No. 306, 22 December 2026: Ley 11/2026, de 18 de diciembre, de la Administración Digital e Inteligencia Artificial",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-1.PDF"
+    },
+    {
+      "title": "La Ecuación Digital: Madrid regula la IA pública y la dependencia tecnológica",
+      "url": "https://www.laecuaciondigital.com/empresas/regulacion/madrid-ley-ia-administracion-digital-dependencia-tecnologica/"
+    },
+    {
+      "title": "INAP, La Administración al Día: Ley de Administración Digital e Inteligencia Artificial de la Comunidad de Madrid",
+      "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1272269"
+    }
+  ],
+  "body_html": "<p>The Community of Madrid, one of Spain's 17 self-governing regions, has adopted a law setting out how its own government may use artificial intelligence. Law 11/2026 on Digital Administration and Artificial Intelligence was signed on 18 December 2026 and published in the region's official gazette, the BOCM, on 22 December. It enters into force twenty days after publication, which is 11 January 2027.</p>\n<p>The law applies to the regional administration and its public bodies, not to private companies. It sits alongside the EU AI Act, which already applies across the European Union, and adds local rules on how public services choose, approve and supervise AI.</p>\n<h2>What the law requires</h2>\n<ul>\n<li><strong>A public register.</strong> A Register of Artificial Intelligence Systems of the Community of Madrid, described in the law as public, will list each system's purpose, the body responsible for it, its supplier and start date, its risk level, how humans oversee it, the types of data it uses and the measures taken to avoid bias (Article 22).</li>\n<li><strong>Approval before use.</strong> Before a new AI system goes into service, the department behind it must justify why it is needed and lawful. A new regional office for promoting AI must issue a binding report within fifteen days, and the system cannot be switched on without a favourable report (Article 24). Systems classed as high-risk under the EU AI Act also need a fundamental rights impact assessment. Systems for the justice field are excluded from this approval step.</li>\n<li><strong>Human oversight with real powers.</strong> Oversight must, at a minimum, let people understand a system's limits, spot unusual or biased results, step into the decision when needed, and suspend, change or switch off the system when there are relevant incidents (Article 22).</li>\n<li><strong>Human review of significant decisions.</strong> Significant automated decisions must include ways for a person to step in and review them (Article 20). The public body, not the AI, stays responsible for the decision.</li>\n<li><strong>A way out.</strong> Where technically possible and proportionate, systems must be designed so they can be replaced, suspended or withdrawn without interrupting the public service (Article 25).</li>\n<li><strong>No training on public data.</strong> Suppliers may not use data and documents they handle while serving the region to train or improve their own or other AI models (Article 16).</li>\n<li><strong>A named lead in each department.</strong> Every regional ministry and public body using AI must designate a person responsible for AI (Article 7).</li>\n</ul>\n<p>People must also get clear and accessible information about the digital tools used in their dealings with the administration (Article 14), and answers from informal channels such as chatbots are, in the law's words, \"en ningún caso\" (in no case) binding (Article 31).</p>\n<h2>Timelines and what is still open</h2>\n<p>AI systems already in use have twelve months from entry into force to comply. If that is not enough, a department can approve an adaptation plan, but no deadline may go beyond 24 months from entry into force.</p>\n<p>Some details are left to later regulations, including the criteria for impact levels and the exact form of human oversight for each case. The register is not yet online, and it is not yet known how many systems it will list or how easy it will be for the public to search.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>The law turns several principles into specific duties. Requiring that oversight staff can suspend or switch off a system, and that services keep running if it is withdrawn, is what being always stoppable means in practice (<a href=\"https://humasure.org/directives/#d1\">D1</a>). A public register with a named responsible body supports accountability (<a href=\"https://humasure.org/directives/#d9\">D9</a>). The ban on suppliers training models with public-service data follows private by default (<a href=\"https://humasure.org/directives/#d5\">D5</a>), and clear information about AI use supports honest identity (<a href=\"https://humasure.org/directives/#d4\">D4</a>).</p>\n<p>For anyone dealing with a public service that uses AI, wherever they live, the same <a href=\"https://humasure.org/questions-to-ask/\">questions</a> apply: who is responsible, can a person review the decision, and can the system be stopped?</p>"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-30-germany-consumer-centre-warns-meta-over-muse-agent-terms",
+  "type": "news",
+  "slug": "germany-consumer-centre-warns-meta-over-muse-agent-terms",
+  "title": "Germany: consumer centre warns Meta over terms for its Muse AI agent",
+  "excerpt": "Lower Saxony's consumer advice centre says Muse's terms shift too much responsibility onto users and the service lacks a legal notice. No court has ruled.",
+  "category": "News",
+  "tags": [
+    "Germany",
+    "European Union",
+    "Europe",
+    "AI agents",
+    "consumer protection",
+    "terms of use",
+    "privacy"
+  ],
+  "directives": [
+    "D9",
+    "D2",
+    "D5"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "Verbraucherzentrale Niedersachsen: Verbraucherzentrale Niedersachsen mahnt Meta wegen KI-Agent Muse ab (press release, 28 December 2026, in German)",
+      "url": "https://www.verbraucherzentrale-niedersachsen.de/node/128272"
+    },
+    {
+      "title": "Verbraucherzentrale Niedersachsen: Meta Muse: Was kann der KI-Agent und welche Risiken gibt es? (as of 22 December 2026, in German)",
+      "url": "https://www.verbraucherzentrale-niedersachsen.de/node/128218"
+    },
+    {
+      "title": "Stuttgarter Zeitung (dpa): Verbraucherzentrale mahnt Meta wegen KI-Assistent Muse ab (28 December 2026, in German)",
+      "url": "https://www.stuttgarter-zeitung.de/panorama/kritik-an-nutzungsbedingungen-verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab-79902191.html"
+    }
+  ],
+  "body_html": "<p>A German consumer organisation has formally warned Meta over the terms of use of Muse, its AI agent. The Verbraucherzentrale Niedersachsen, the publicly funded consumer advice centre for the state of Lower Saxony, announced the warning on 28 December 2026. It says several clauses are not allowed and that the Muse website lacks the company contact and legal details German law requires.</p>\n<p>In German law, a warning of this kind (an <em>Abmahnung</em>) is a formal demand to stop a practice. It is not a court ruling, and no court has yet decided whether the clauses are lawful.</p>\n<h2>What Muse does</h2>\n<p>According to the <a href=\"https://www.verbraucherzentrale-niedersachsen.de/node/128218\">consumer centre's explainer</a>, Muse is an AI agent that can carry out tasks on its own over longer periods: visiting websites, filling in forms, preparing purchases and bookings, sorting emails and reserving tables. It runs through its own website and WhatsApp, and keeps working when the app is closed. The centre says it became available in the EU on 7 December 2026. The German press agency dpa, as published by <a href=\"https://www.stuttgarter-zeitung.de/panorama/kritik-an-nutzungsbedingungen-verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab-79902191.html\">Stuttgarter Zeitung</a>, reports it is open in Germany to users aged 18 and over.</p>\n<p>The centre says Muse is not switched on by default and that, according to Meta, purchases need the user's explicit approval each time.</p>\n<h2>What the consumer centre objects to</h2>\n<p>The <a href=\"https://www.verbraucherzentrale-niedersachsen.de/node/128272\">press release</a> lists these problems with the terms:</p>\n<ul>\n<li><strong>Responsibility for other people's data.</strong> Users must make sure every legally required consent from third parties is in place, for example when the agent reads contacts, emails or chats that contain other people's details, or sends marketing messages to them. The centre calls this shift of data protection responsibility legally untenable.</li>\n<li><strong>Use of personal content.</strong> Users grant Meta rights to change their content or use it to improve the AI, but it is unclear which rights apply for which purpose and how to withdraw them.</li>\n<li><strong>Monitoring and control.</strong> Meta reserves the right to monitor, record, review, interrupt, block or change the agent's activities at its discretion, without saying what this means in practice.</li>\n<li><strong>Fees.</strong> Meta reserves the right to introduce charges at any time, including during a free trial and possibly backdated.</li>\n<li><strong>Age estimation.</strong> Meta may estimate users' age, but how, why and with what consequences is unclear.</li>\n<li><strong>No legal notice.</strong> The Muse website has no <em>Impressum</em>, the page German law requires so people know who runs a service and how to assert their rights.</li>\n</ul>\n<p>In the centre's words, translated from German: \"That makes it all the more unacceptable when basic transparency duties are ignored and legal risk is shifted one-sidedly onto users.\"</p>\n<h2>What is not yet known</h2>\n<p>The sources do not say what deadline Meta has been given, which legal provisions the centre relies on, or whether it will go to court if Meta does not respond. No response from Meta was reported in the sources we read. We will report one if it is published.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>An AI agent acts for you. That makes its terms of use more than small print: they decide who answers when something goes wrong. Under the Humasure Directives, responsibility should sit with the people who build and run a system (<a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>), an agent should act only within limits its user sets (<a href=\"https://humasure.org/directives/#d2\">D2 Bounded autonomy</a>), and personal data, including other people's, should be protected by default (<a href=\"https://humasure.org/directives/#d5\">D5 Private by default</a>).</p>\n<h2>Questions you can ask</h2>\n<p>The consumer centre advises checking which services are connected before you start, what the agent may access and share, and reviewing connections regularly. It also notes that switching off AI training later does not undo earlier use of your data. For any AI agent, you can ask:</p>\n<ul>\n<li>Who is responsible if the agent makes a mistake or misuses someone else's data?</li>\n<li>Can I limit what it may do, and stop it at once?</li>\n<li>Who runs the service, and how do I contact them?</li>\n</ul>\n<p>More questions are on our page of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a>.</p>"
+}

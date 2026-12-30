@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-30-uk-fca-survey-ai-agents-investing-stay-in-control",
+  "type": "news",
+  "slug": "uk-fca-survey-ai-agents-investing-stay-in-control",
+  "title": "UK regulator: 1 in 8 would let an AI agent invest for them; it urges limits",
+  "excerpt": "A survey for the UK's Financial Conduct Authority found 12% would let a personal AI agent invest without approving each trade. The regulator says set limits and never share bank logins.",
+  "category": "News",
+  "tags": [
+    "United Kingdom",
+    "Europe",
+    "AI agents",
+    "financial services",
+    "consumer protection"
+  ],
+  "directives": [
+    "D1",
+    "D2",
+    "D5",
+    "D9"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Financial Conduct Authority: FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf (29 December 2026)",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+    },
+    {
+      "title": "Financial Conduct Authority: Using personal AI agents",
+      "url": "https://www.fca.org.uk/consumers/using-personal-ai-agents"
+    },
+    {
+      "title": "Business Matters: Never give AI agents your bank login, FCA tells consumers",
+      "url": "https://bmmagazine.co.uk/news/ai-agents-bank-login-fca-warning/"
+    },
+    {
+      "title": "Yahoo Finance (Retail Banker International): UK watchdog warns consumers against sharing bank details with AI agents",
+      "url": "https://finance.yahoo.com/news/uk-watchdog-warns-consumers-against-103313802.html"
+    }
+  ],
+  "body_html": "<p>The United Kingdom's financial regulator, the Financial Conduct Authority (FCA), has asked people to stay in control of personal AI agents that act on their money. On 29 December 2026 it published survey results showing that about one in eight UK adults would be comfortable letting an AI agent invest for them without approving every trade.</p>\n<p>A personal AI agent is software that can carry out tasks for you, such as comparing products, making a purchase or moving money, rather than only answering questions. The FCA supervises banks, investment firms and other financial services in the UK.</p>\n<h2>What the survey found</h2>\n<p>The research was carried out for the FCA in December 2026 among 667 UK adults, using a hypothetical scenario of 100 pounds to invest. According to the FCA:</p>\n<ul>\n<li>12% would let an agent invest without approving each trade: 8% within limits they set, and 4% with no set limits or approval at all.</li>\n<li>19% would let an agent recommend and carry out an action such as switching a financial product, as long as they approved it first.</li>\n<li>Half would not be comfortable letting an agent move money between their own accounts, and 48% would not let it pay a bill or a friend.</li>\n<li>30% of 18 to 24-year-olds said they had used a personal AI agent, against 16% of all adults.</li>\n<li>32% would not expect any protection if an agent's investment lost money, and 18% did not know what protection might apply.</li>\n</ul>\n<p>The FCA put its message in one line: \"Don't become a passenger with your money.\"</p>\n<h2>What the regulator advises</h2>\n<p>The press release and the FCA's consumer page on personal AI agents set out practical steps. The main ones:</p>\n<ul>\n<li><strong>Start small.</strong> Use an agent for research before letting it act, and keep spending limits to amounts you are comfortable with.</li>\n<li><strong>Never share banking passwords or login details</strong> with an agent. The FCA points to regulated open banking services, which let approved apps see account information without you handing over a password.</li>\n<li><strong>Use the app's own permission settings</strong>, not chat instructions, to set spending, transaction and time limits, and require the agent to ask before purchases, payments or switching products.</li>\n<li><strong>Check before you approve:</strong> what is being bought, from whom, the amount and fees, and cancellation rights.</li>\n<li><strong>Check with your bank first.</strong> Some providers do not allow agent access, and breaking account terms could affect whether you can get help.</li>\n<li><strong>Know your protections.</strong> The FCA warns you may not have the usual rights to complain or claim compensation when an agent acts for you.</li>\n<li><strong>Know how to stop it.</strong> If an agent does something unexpected, stop it, remove its access, check what it did and contact your bank straight away if a payment looks wrong.</li>\n</ul>\n<p>The FCA also notes that agents can be targeted by hidden instructions placed in web pages, emails or messages, and that their recommendations can be wrong, out of date or influenced by commercial arrangements.</p>\n<h2>What is not yet known</h2>\n<p>The FCA's announcement is guidance for consumers, not a new rule. It does not say whether or when the regulator will set formal requirements for firms that offer AI agents. The survey is small and asks about a hypothetical situation, so it shows attitudes rather than how many people already let agents invest.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>The FCA's advice lines up closely with what independent standards ask of any AI agent. You should be able to stop it and withdraw its access at once (<a href=\"https://humasure.org/directives/#d1\">D1</a>). It should act only within limits you set, and ask before anything significant (<a href=\"https://humasure.org/directives/#d2\">D2</a>). It should not need your passwords or more data than the task requires (<a href=\"https://humasure.org/directives/#d5\">D5</a>). And it should be clear who is responsible when something goes wrong (<a href=\"https://humasure.org/directives/#d9\">D9</a>).</p>\n<p>Before you let any agent near your money, our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> can help, including how its limits are set and how you switch it off.</p>"
+}

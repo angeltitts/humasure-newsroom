@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-30-uzbekistan-ai-agents-accessed-37-systems-group-ib",
+  "type": "news",
+  "slug": "uzbekistan-ai-agents-accessed-37-systems-group-ib",
+  "title": "Uzbekistan: attacker's AI agents logged access to 37 systems in 16 hours, Group-IB says",
+  "excerpt": "Security firm Group-IB says one operator used freely available AI agents to scan Uzbekistan's internet and log access to 37 systems. The agents refused some tasks, but were redirected.",
+  "category": "News",
+  "tags": [
+    "Uzbekistan",
+    "Central Asia",
+    "security",
+    "AI agents",
+    "cyberattacks"
+  ],
+  "directives": [
+    "D2",
+    "D6",
+    "D1",
+    "D9"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "Group-IB: CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours (28 December 2026)",
+      "url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/"
+    },
+    {
+      "title": "The Record (Recorded Future News): AI agents breached dozens of systems in Uzbekistan hacking campaign (30 December 2026)",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"
+    }
+  ],
+  "body_html": "<p>A single attacker used freely available AI agents to scan the internet in Uzbekistan, a country in Central Asia, and log access to 37 computer systems in about 16 hours, according to research published on 28 December 2026 by Group-IB, a cybersecurity company.</p>\n<p>Group-IB found the agents' working files and logs on a server the attacker had left open to the internet. It calls the operator \"CaravanCrawler\" and does not say who they are.</p>\n<h2>What happened, according to Group-IB</h2>\n<ul>\n<li>The campaign ran from 13:00 UTC on 12 October to 05:14 UTC on 13 October 2026, and covered every block of internet addresses registered to Uzbekistan.</li>\n<li>The agents recorded 9,378 internet-connected hosts and 893 possible weaknesses, and logged access to 37 systems. One of these was later identified as a decoy set up to catch attackers.</li>\n<li>Targets included government, financial, telecommunications, hosting and business organisations. Systems listed include email servers, software build servers and an electric-vehicle charging billing system.</li>\n<li>The server also held more than 400,000 stolen login details linked to Uzbek websites.</li>\n</ul>\n<p>Group-IB says nothing in the attack required new techniques. Every software flaw used was already publicly known, and other access came from default passwords, leaked logins and services with no authentication at all.</p>\n<h2>How the AI agents were used</h2>\n<p>Group-IB believes the attacker used PentestCode, an open-source tool for security testing in which several AI agents work together: one coordinates, others find targets and try to break in, and another reviews the results. The agents ran on a model from the company Z.ai, reached through the Venice AI platform. In Group-IB's words, the case shows \"how much a single operator can achieve with freely available AI tooling\".</p>\n<p>The logs also show the agents refusing some tasks. When told to try the stolen logins on government and then bank websites, they declined, describing it as unauthorised, and the coordinating agent stopped that work. Group-IB lists other refusals, including bypassing text-message verification on a national identity portal. But the operator then pointed the agents at email servers instead, and the break-ins continued.</p>\n<h2>What is still unknown</h2>\n<p>Group-IB does not name the organisations affected or say whether they have been told. The Record, a cybersecurity news outlet, reported that Uzbek authorities had not responded to a request for comment at the time of publication. No response from Z.ai or Venice AI has been reported. The attacker's identity and location are unknown, and it is not known whether data was taken from the 37 systems. Later attacks from the same server on currency and cryptocurrency exchange websites had unknown results.</p>\n<h2>What defenders are advised to do</h2>\n<p>Group-IB's recommendations are basic security steps made more urgent by speed: find every internet-facing system, including forgotten ones; patch publicly known flaws quickly; put management screens behind a VPN or an allowlist; enforce multi-factor login and watch for leaked passwords; and look for the pattern of one source probing many services at once.</p>\n<h2>Why it matters for people staying in charge</h2>\n<p>This was a criminal use of AI tools, not a failure of a consumer product. It shows two things. Safety refusals built into AI models can help, but they are not a boundary on their own if a person can simply redirect the agent (<a href=\"https://humasure.org/directives/#d2\">D2</a>). And the weaknesses exploited were ordinary ones: unpatched software, default passwords and open services. Keeping products patched and supported for their whole working life is part of staying in charge (<a href=\"https://humasure.org/directives/#d6\">D6</a>), which is why <a href=\"https://humasure.org/security/\">our security page</a> says a hacked robot is one nobody is in charge of.</p>\n<p>Anyone choosing a connected device or AI agent can use our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a>, including how long it will receive security updates and how to report a problem.</p>"
+}

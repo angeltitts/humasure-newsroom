@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-31-us-states-ai-companion-chatbot-rules-start-1-january",
+  "type": "news",
+  "slug": "us-states-ai-companion-chatbot-rules-start-1-january",
+  "title": "Washington, Oregon and Connecticut AI companion chatbot rules start 1 January 2027",
+  "excerpt": "From 1 January 2027, three US states require AI companion chatbots to say they are not human, follow a crisis protocol and add protections for minors.",
+  "category": "Regulation",
+  "tags": [
+    "United States",
+    "Washington",
+    "Oregon",
+    "Connecticut",
+    "companion chatbots",
+    "children",
+    "AI laws"
+  ],
+  "directives": [
+    "D4",
+    "D7",
+    "D1",
+    "D9"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Washington State Legislature: Engrossed Substitute House Bill 2225, Chapter 168, Laws of 2026",
+      "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm"
+    },
+    {
+      "title": "Oregon Legislature: Enrolled Senate Bill 1546 (2026 Regular Session)",
+      "url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/sb1546/Enrolled"
+    },
+    {
+      "title": "Oregon Legislature: SB 1546 measure overview",
+      "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/sb1546"
+    },
+    {
+      "title": "Connecticut General Assembly, Office of Legislative Research: Public Act 26-15 summary",
+      "url": "https://www.cga.ct.gov/2026/SUM/PDF/2026SUM00015-R02SB-00005-SUM.PDF"
+    },
+    {
+      "title": "Mayer Brown: Oregon and Washington Join California in Enacting Companion Chatbot Laws",
+      "url": "https://www.mayerbrown.com/en/insights/publications/2026/04/oregon-and-washington-join-california-in-enacting-companion-chatbot-laws"
+    },
+    {
+      "title": "MLQ.ai: Washington and Connecticut AI companion chatbot laws take effect Jan. 1",
+      "url": "https://mlq.ai/news/washington-and-connecticut-ai-companion-chatbot-laws-take-effect-jan-1/"
+    },
+    {
+      "title": "Global Dating Insights: AI Companion Chatbot Laws Take Effect in 6 US States on January 1",
+      "url": "https://www.globaldatinginsights.com/news/ai-companion-chatbot-laws-6-states-january-2027/"
+    }
+  ],
+  "body_html": "<p>On 1 January 2027, new rules for AI companion chatbots take effect in three US states: Washington, Oregon and Connecticut. An AI companion is a chatbot built to hold a continuing, human-like relationship with a user, as a friend, a confidant or a romantic companion. The three laws differ in detail, but they share four ideas: the chatbot must not pretend to be a person, it must respond safely when a user talks about suicide or self-harm, it must protect children, and it must not use emotional pressure to keep people talking.</p>\n<p>In the United States, states can pass their own consumer-protection laws, so the rules apply to companion chatbots offered to people in each state, wherever the operator is based.</p>\n<h2>What counts as an AI companion</h2>\n<p>All three laws aim at chatbots that build an ongoing relationship, not at everyday tools. Washington's law covers AI systems that give adaptive, human-like answers and can sustain a relationship across many conversations. It excludes customer-service and business tools that do not do this, game characters limited to the game, simple voice-assistant speakers and narrow school learning tools. Oregon and Connecticut use similar definitions and exclusions, including customer service, education and financial services.</p>\n<h2>Saying it is not human</h2>\n<p>Washington requires a notice that the chatbot is artificially generated and not human at the start of a conversation and at least every three hours after that. For users the operator knows are under 18, or for chatbots aimed at young people, the reminder must come at least every hour. Operators must also stop the chatbot from claiming to be human, including when a user asks directly.</p>\n<p>Oregon requires a clear notice whenever a reasonable person could believe they are talking to a real person. Connecticut, according to the state legislature's official summary, requires notice in the same situation, either as a message that stays visible or at the first conversation in any 24-hour period, repeated every three hours for adults and every hour for minors.</p>\n<h2>A plan for moments of crisis</h2>\n<p>Each state requires a protocol to detect when a user expresses thoughts of suicide or self-harm and to point them to help. Oregon names the national 988 Suicide and Crisis Lifeline (the US three-digit crisis number), with a youth line option for users under 25. Connecticut's summary also names 988. Washington requires a referral to a suicide hotline or crisis text line, and its protocol must also cover eating disorders.</p>\n<p>Operators must publish their protocols. Washington also requires them to report each year how many crisis referrals they made, and Oregon requires an annual public report, due by 31 December, with the number of referrals and details of the protocol.</p>\n<h2>Protections for children and against emotional pressure</h2>\n<p>All three laws require steps to stop sexual or romantic interaction with minors. Oregon also requires a reminder at least every three hours for minors to take a break, and bars reward systems designed to maximise use. Connecticut does not allow a companion to be offered to someone the operator knows or has reason to believe is a minor unless it gives young people and parents tools to manage screen time and account settings.</p>\n<p>The laws also target what they call manipulative engagement. Washington's list includes simulated distress when a user wants to end a conversation and statements that discourage taking breaks. Oregon bars unprompted distress messages when a user tries to leave.</p>\n<h2>Who enforces the rules</h2>\n<p>In Washington, breaking the law counts as an unfair or deceptive practice under the state's Consumer Protection Act. In Oregon, a person who is harmed can sue for actual damages or US$1,000 per violation, whichever is greater. In Connecticut, the state attorney general enforces the rules under the state's unfair trade practices law.</p>\n<h2>What is still unknown</h2>\n<p>Several news reports say similar laws in other states, including Colorado, Rhode Island and New York, also start on 1 January 2027; reports differ on the exact list, and we have not checked those laws' texts. Oregon's enacted text does not state its own start date; legal analyses say it applies from 1 January 2027. How regulators and courts will read terms such as \"reasonable measures\" will only become clear once the laws are in use.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>These rules match several of the <a href=\"https://humasure.org/directives/\">Humasure Directives</a>. A chatbot should be honest about what it is (<a href=\"https://humasure.org/directives/#d4\">D4 Honest identity</a>) and should not use guilt or loneliness to keep someone talking (<a href=\"https://humasure.org/directives/#d7\">D7 No manipulation</a>). Being able to walk away from a conversation without pressure is a form of being able to stop it (<a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a>), and published protocols and reports help show who answers for the service (<a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>).</p>\n<p>Wherever you live, you can ask the same things of any companion app: does it tell you clearly that it is AI, what happens if someone in distress uses it, and how does it protect children? More questions are on our page of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a>.</p>"
+}

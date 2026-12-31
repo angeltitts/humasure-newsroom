@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-31-pakistan-cybersecurity-task-force-banking-apps-paused",
+  "type": "news",
+  "slug": "pakistan-cybersecurity-task-force-banking-apps-paused",
+  "title": "Pakistan forms cybersecurity task force as some banking apps pause as a precaution",
+  "excerpt": "Pakistan's Prime Minister set up a cybersecurity task force on 29 December 2026, citing AI-enabled attacks on banks. Some apps paused; no attack has been confirmed.",
+  "category": "News",
+  "tags": [
+    "Pakistan",
+    "South Asia",
+    "security",
+    "financial services",
+    "AI-enabled attacks"
+  ],
+  "directives": [
+    "D6",
+    "D9",
+    "D1",
+    "D10"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "Business Recorder: Strategic plan finalised to counter growing cyber threats: IT ministry",
+      "url": "https://www.brecorder.com/news/40455987"
+    },
+    {
+      "title": "Nukta: Pakistan sets up task force to counter growing AI-driven cyber threats",
+      "url": "https://nukta.com/pakistan-forms-cyber-task-force"
+    },
+    {
+      "title": "The Nation: Reports of cyberattacks raise concerns over digital banking services in Pakistan",
+      "url": "https://www.nation.com.pk/30-Dec-2026/reports-cyberattacks-raise-concerns-digital-banking-services-pakistan"
+    },
+    {
+      "title": "Daily Pakistan: PM constitutes Cybersecurity Task Force amid AI-enabled attacks on financial institutions",
+      "url": "https://en.dailypakistan.com.pk/30-Dec-2026/pm-constitutes-cybersecurity-task-force-amid-ai-enabled-attacks-on-financial-institutions"
+    }
+  ],
+  "body_html": "<p>Pakistan's Prime Minister has set up a national Cybersecurity Task Force, the Ministry of Information Technology and Telecommunication announced on 29 December 2026. The ministry linked the move to what it called rising AI-enabled cyberattacks on financial institutions worldwide, including in Pakistan. On the same day, customers of several banks and digital payment services reported problems, and at least one bank paused its mobile and internet banking as a precaution. Pakistani authorities have not confirmed that a successful cyberattack took place.</p>\n<h2>What happened</h2>\n<p>According to the ministry's statement, reported by Business Recorder and Nukta, the task force is chaired by the Federal Minister for IT and Telecommunication. Its members include the Governor of the State Bank of Pakistan (the central bank), the heads of the Pakistan Telecommunication Authority and the Pakistan Virtual Assets Regulatory Authority, the Director General of the National Computer Emergency Response Team (National CERT), senior Cabinet Division and IT ministry officials, and a representative of the Ministry of Defence.</p>\n<p>Its tasks, as the ministry described them, include mandatory sharing of threat information between institutions, coordinated response to incidents, protection of critical infrastructure such as banking and telecoms, and support for locally developed and AI-based security tools. The ministry said AI-enabled attacks \"are now faster, automated, more adaptive, and increasingly difficult to detect\" (as quoted by Business Recorder). Business Recorder reported that the task force met on 30 December and finalised a strategic plan; the plan has not been published.</p>\n<p>On 29 December, Business Recorder reported, MCB Bank temporarily paused access to its mobile and internet banking as a precaution, while other providers said their systems were working or that delays were linked to an app upgrade. The State Bank of Pakistan said there was a global surge in cyberattacks, that some institutions might temporarily restrict or suspend digital services, and that customers' funds and deposits were safe. The finance ministry's minister of state also said deposits were safe, and that financial institutions were running daily checks.</p>\n<h2>What is still unknown</h2>\n<p>Authorities have not said whether any bank or payment service was actually breached, or whether AI played a part in any attack in Pakistan. The Nation reported that authorities \"have yet to confirm whether a successful cyberattack took place\", and Nukta noted that the ministry did not directly link the disruptions to the new task force. No report says customer data was affected. The task force's deadlines and the contents of its plan are not public.</p>\n<h2>Which Directives cover the risk</h2>\n<p>Services that people depend on must be built and maintained to resist attack, and supported with security updates over time (<a href=\"https://humasure.org/directives/#d6\">D6 Secure and supported</a>, <a href=\"https://humasure.org/directives/#d10\">D10 Safe for its whole life</a>). Pausing a service as a precaution is a form of keeping control: being able to stop something safely when a threat appears is better than leaving it running (<a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a>). Clear public statements, such as the central bank's assurance about deposits, are part of someone answering for what happens (<a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>).</p>\n<p>As more banks and apps use AI and connect to AI tools, attackers are using AI too. That is a reason for independent security standards and well-practised response plans, not a reason to avoid digital services.</p>\n<h2>Questions you can ask</h2>\n<p>For any bank, payment app or connected service: how will you tell me if you pause the service or find a breach? How can I check that a message really comes from you during an outage? Who answers if my money or data is affected? You can find more on our pages of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> and on <a href=\"https://humasure.org/security/\">security</a>.</p>"
+}

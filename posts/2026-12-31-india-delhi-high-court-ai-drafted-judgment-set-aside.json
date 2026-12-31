@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-31-india-delhi-high-court-ai-drafted-judgment-set-aside",
+  "type": "news",
+  "slug": "india-delhi-high-court-ai-drafted-judgment-set-aside",
+  "title": "India: Delhi High Court sets aside judgment drafted with AI, says judges must check",
+  "excerpt": "Delhi's High Court overturned a commercial court decree after finding AI had been used without real scrutiny, and said a judge must stay in the loop.",
+  "category": "News",
+  "tags": [
+    "India",
+    "Asia-Pacific",
+    "courts",
+    "human oversight",
+    "generative AI",
+    "incident"
+  ],
+  "directives": [
+    "D9",
+    "D2",
+    "D4"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "Delhi High Court: judgment in SNV Aviation Pvt Ltd v ABS Tour and Travels, RFA(COMM) 284/2026 (16 December 2026), via Bar and Bench",
+      "url": "https://images.assettype.com/barandbench/2026-12-29/ecr2mjdh/SNV_Vs_ABS.pdf"
+    },
+    {
+      "title": "Bar and Bench: Delhi High Court sets aside ₹1.08 crore decree against Akasa Air after trial court used AI",
+      "url": "https://www.barandbench.com/news/litigation/delhi-high-court-sets-aside-108-crore-decree-against-akasa-air-after-trial-court-used-ai"
+    },
+    {
+      "title": "Bar and Bench: Delhi High Court to examine Akasa Air's claim of AI use in district court judgment",
+      "url": "https://www.barandbench.com/news/delhi-high-court-to-examine-akasa-airs-claim-of-ai-use-in-district-court-judgment"
+    }
+  ],
+  "body_html": "<p>The High Court of Delhi, in India, has set aside a lower court's judgment after finding that artificial intelligence (AI) had been used to write it without proper checking. The appeal judgment is dated 16 December 2026 and was published on 29 December 2026, according to the <a href=\"https://images.assettype.com/barandbench/2026-12-29/ecr2mjdh/SNV_Vs_ABS.pdf\">judgment</a> and the legal news site <a href=\"https://www.barandbench.com/news/litigation/delhi-high-court-sets-aside-108-crore-decree-against-akasa-air-after-trial-court-used-ai\">Bar and Bench</a>.</p>\n<p>The ruling, by Justice Prathiba M. Singh and Justice Dinesh Bhatt, sets out a principle the court summed up in four words: \"Judge-in-the-Loop (JITL) is Mandatory\".</p>\n<h2>What happened</h2>\n<p>The case is a commercial dispute between SNV Aviation, which runs the airline Akasa Air, and a travel agency, ABS Tour and Travels. The agency had booked 640 seats on Delhi to Goa flights for December 2023 and January 2024 and sued for lost profit. On 24 February 2026 a commercial court in Saket, Delhi, ordered the airline to pay Rs 1,08,80,000 (about 1.09 crore rupees) plus costs, according to the judgment.</p>\n<p>The airline appealed, arguing that the decision showed signs of AI use. In May 2026 the High Court paused the decree while it looked into the claim, Bar and Bench <a href=\"https://www.barandbench.com/news/delhi-high-court-to-examine-akasa-airs-claim-of-ai-use-in-district-court-judgment\">reported</a> at the time.</p>\n<p>In its final judgment, the High Court found that the same Supreme Court decision had been cited in different places in the trial judgment and described in contradictory ways. It noted that the wording \"does not appear to be natural language\". The travel agency's lawyer accepted that some legal propositions attributed to earlier judgments did not exist in them. The High Court concluded that AI had been adopted without the judge applying their own mind.</p>\n<p>It also found a second error: the trial court had awarded the full value of the tickets, rather than the lost profit the agency had claimed.</p>\n<h2>What the court ordered</h2>\n<p>The trial judgment is cancelled. The case goes back to a different commercial court, which will decide it afresh on final arguments without new evidence. The parties are due to appear on 12 January 2027. A deposit of Rs 20,00,000 stays with the court until then. The High Court did not decide which side broke the contract.</p>\n<p>The court sent its ruling to the heads of all Delhi district courts so that it can be circulated to judicial officers. It said AI may be used for research or drafting, but that a judge must check the content in detail before signing. It referred to draft rules on AI use in courts that India's Supreme Court published for consultation on 3 June 2026, which are not yet final.</p>\n<h2>What is still unknown</h2>\n<p>The judgment does not say which AI tool was used or exactly how it was used. The trial judge is not named in the ruling or in the reports we read. The outcome of the fresh hearing is not yet known.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>This is a clear example of a principle that applies far beyond courts: AI can help, but a named person must remain responsible for the result and must actually check it. That is the idea behind Directive <a href=\"https://humasure.org/directives/#d9\">D9, Accountable</a>, and Directive <a href=\"https://humasure.org/directives/#d2\">D2, Bounded autonomy</a>, which keeps AI within the role people give it. It also touches <a href=\"https://humasure.org/directives/#d4\">D4, Honest identity</a>: people affected by a decision should be able to know when AI played a part.</p>\n<p>The ruling does not suggest that AI should be kept out of courts. It sets out how it can be used while people stay in charge.</p>\n<h2>Questions anyone can ask</h2>\n<p>Whether the decision-maker is a court, an employer or a service provider, you can ask: was AI used, for what, and who checked the result before it was final? Our list of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> covers how to ask who answers for an AI system's output.</p>"
+}

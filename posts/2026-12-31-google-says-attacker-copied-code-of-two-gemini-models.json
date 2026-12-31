@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-31-google-says-attacker-copied-code-of-two-gemini-models",
+  "type": "news",
+  "slug": "google-says-attacker-copied-code-of-two-gemini-models",
+  "title": "Google says an attacker copied code of two Gemini AI models over Christmas",
+  "excerpt": "Google says an intruder used a flaw involving an employee credential to copy code for two Gemini models from a test environment on 24 and 25 December.",
+  "category": "News",
+  "tags": [
+    "United States",
+    "global",
+    "security",
+    "AI models",
+    "cyberattacks",
+    "incident"
+  ],
+  "directives": [
+    "D6",
+    "D9",
+    "D10"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "BleepingComputer: Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    },
+    {
+      "title": "SecurityWeek: Google working to identify hacker who stole Gemini AI code",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+    },
+    {
+      "title": "South China Morning Post (Reuters): Google says hacker stole code from 2 Gemini AI models in data breach",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach"
+    },
+    {
+      "title": "9to5Google: Google had a Christmas break-in, code for two Gemini models was copied",
+      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+    }
+  ],
+  "body_html": "<p>Google, based in the United States, says an attacker copied code for two of its Gemini AI models from a cloud testing environment on 24 and 25 December 2026. The company disclosed the incident on 29 December 2026 in a short <a href=\"https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\">blog post</a>, and its parent company Alphabet filed a notice with the US Securities and Exchange Commission, according to <a href=\"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/\">BleepingComputer</a> and <a href=\"https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/\">SecurityWeek</a>. We could not open Google's post directly, so the details below come from these reports, which quote it.</p>\n<h2>What happened</h2>\n<p>According to the reports, the attacker \"exploited a vulnerability involving an employee credential\" to get into a standalone cloud environment used to test Gemini models. Code for two models, which the reports name as Gemini 4 Hydrogen and Gemini 4 Carbon, was copied.</p>\n<p>Google says it blocked the attacker's access and is working with law enforcement to investigate and identify who was responsible. It says it found no signs of tampering with the models, no sign of insider involvement and no access to customer, user or training data. It also says it has no indication that the attacker reached its other models, including unreleased ones. \"Our products and operations continue to operate normally,\" the company said, as quoted by SecurityWeek and BleepingComputer.</p>\n<p>Reuters, in a report carried by the <a href=\"https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach\">South China Morning Post</a>, said Google did not respond to further questions.</p>\n<h2>What is still unknown</h2>\n<ul>\n<li>Who the attacker is and why they did it.</li>\n<li>What the vulnerability was and how the credential was misused. Google has not explained this.</li>\n<li>How much code was taken, and whether it included model \"weights\", the learned values that make a trained model work. The reports say Google has not said.</li>\n<li>Whether any AI tools were used in the attack.</li>\n</ul>\n<p>Google pointed to its general protections, such as automated detection and fast account enforcement, but has not described changes made because of this incident, according to the reports.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>An AI model is usually released with safety controls around it: rules on how it can be used, monitoring and the ability to switch things off. A copy that leaves its maker's control leaves those controls behind too. Humasure's view is that security is part of staying in charge: a system nobody controls is one nobody can stop.</p>\n<p>That is why Directive <a href=\"https://humasure.org/directives/#d6\">D6, Secure and supported</a>, asks makers to protect their systems, including against attacks on their own development and test environments, and to keep them supported. Directive <a href=\"https://humasure.org/directives/#d9\">D9, Accountable</a>, asks that someone answers when things go wrong; Google's public disclosure and its filing with regulators are part of that. Directive <a href=\"https://humasure.org/directives/#d10\">D10, Safe for its whole life</a>, covers protection from development through to retirement, not only once a product is on sale.</p>\n<p>Incidents like this one are a reason for independent standards and clear reporting, not a reason to fear the technology.</p>\n<h2>Questions to ask</h2>\n<p>For any AI product or robot you use, you can ask its maker how it protects its systems, how it would tell you about a security incident, and how long it will provide security updates. See our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> and our page on <a href=\"https://humasure.org/security/\">security and staying in charge</a>.</p>"
+}

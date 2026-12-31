@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-31-eu-machinery-regulation-what-changes-robots-ai",
+  "type": "explainer",
+  "slug": "eu-machinery-regulation-what-changes-robots-ai",
+  "title": "EU Machinery Regulation from 20 January 2027: what changes for robots and AI",
+  "excerpt": "The EU's new machinery law applies in three weeks. It adds independent checks for self-learning safety functions, protection against tampering and digital manuals.",
+  "category": "Explainers",
+  "tags": [
+    "European Union",
+    "Europe",
+    "Machinery Regulation",
+    "robots",
+    "product safety",
+    "security"
+  ],
+  "directives": [
+    "D3",
+    "D6",
+    "D10",
+    "D9",
+    "D2"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "EUR-Lex: Summary of Regulation (EU) 2023/1230 on machinery products",
+      "url": "https://eur-lex.europa.eu/EN/legal-content/summary/machinery-safety-requirements.html"
+    },
+    {
+      "title": "European Parliament Legislative Observatory: Regulation on machinery products, summary of the final act",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1749182"
+    },
+    {
+      "title": "EU-OSHA: Regulation (EU) 2023/1230 – Machinery",
+      "url": "https://osha.europa.eu/en/legislation/directive/regulation-20231230eu-machinery"
+    },
+    {
+      "title": "BAuA (German Federal Institute for Occupational Safety and Health): The new European Machinery Regulation",
+      "url": "https://www.baua.de/EN/Topics/Work-design/Machine-and-operational-safety/Machinery/Machinery-Directive-Revision"
+    },
+    {
+      "title": "IFA/DGUV: Guide to application – protection against corruption (Annex III 1.1.9 and 1.2.1)",
+      "url": "https://dguv.de/medien/ifa/en/fac/industrial-security/protection_against_corruption_119_121.pdf"
+    }
+  ],
+  "body_html": "<p>On 20 January 2027 the European Union's Machinery Regulation, Regulation (EU) 2023/1230, starts to apply. It replaces the Machinery Directive of 2006, which has set the safety rules for machines sold in the EU since 2006, according to the <a href=\"https://eur-lex.europa.eu/EN/legal-content/summary/machinery-safety-requirements.html\">EU's official summary</a>. Industrial robots, automated warehouse equipment and many other machines fall under it.</p>\n<p>Because it is a regulation rather than a directive, it applies directly in every EU country, without each one having to write it into national law, the EU's workplace safety agency <a href=\"https://osha.europa.eu/en/legislation/directive/regulation-20231230eu-machinery\">EU-OSHA</a> explains. EU-OSHA says one aim is to cover newer technology better, including \"autonomous mobile machinery (robots)\", connected equipment and AI that carries out safety functions.</p>\n<h2>Independent checks for self-learning safety functions</h2>\n<p>For most machines, the maker can check its own product against the rules and then apply the CE mark. But some high-risk categories must be checked by an independent \"notified body\", an organisation approved by an EU country to assess products.</p>\n<p>According to the <a href=\"https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1749182\">European Parliament's summary</a>, two of the six categories that always need this outside check are new and concern AI. They are safety components, and systems built into machines, that have \"fully or partially self-evolving behaviour using machine learning approaches ensuring safety functions\". In plain terms: if a machine's safety depends on software that keeps learning and changing, someone independent must assess it before it is sold.</p>\n<h2>Protection against tampering</h2>\n<p>The regulation adds requirements on what it calls \"corruption\", meaning accidental or deliberate interference with a machine, including through cyber attacks. Guidance published by Germany's statutory accident insurance institute for occupational safety (<a href=\"https://dguv.de/medien/ifa/en/fac/industrial-security/protection_against_corruption_119_121.pdf\">IFA/DGUV</a>) explains the main points:</p>\n<ul>\n<li>Connecting another device, including a remote one, must not lead to a hazardous situation.</li>\n<li>Software and data that affect safety must be protected against corruption.</li>\n<li>Remote access features should be delivered in a secure state, for example switched off.</li>\n<li>The machine must identify the software it needs to operate safely and collect evidence of interventions in that software, legitimate or not.</li>\n<li>Control systems must withstand malicious attempts that could create a hazard.</li>\n</ul>\n<p>The guidance notes the requirements are \"particularly high\" for machines that can connect to public networks. It is a non-binding interpretation, not the law itself.</p>\n<h2>Digital instructions, with paper on request</h2>\n<p>Instructions and the EU declaration of conformity may now be supplied digitally. Customers can still ask for paper instructions free of charge, and for machines meant for non-professional use, essential safety information must be given on paper, according to the EUR-Lex summary.</p>\n<h2>Timing and limits</h2>\n<p>There is no extra transition period for new products: machines continue to be placed on the market under the old directive until 19 January 2027, Germany's federal occupational safety institute <a href=\"https://www.baua.de/EN/Topics/Work-design/Machine-and-operational-safety/Machinery/Machinery-Directive-Revision\">BAuA</a> says. Some parts of the regulation, such as those on notified bodies, already applied earlier.</p>\n<p>The regulation does not cover everything. Aircraft, ships and railways are outside it, except for machinery mounted on them. The European Commission must report on how it is working by 14 July 2028, and every four years after that.</p>\n<h2>Why it matters for staying in charge</h2>\n<p>Many of these changes match ideas in the Humasure Directives. Independent checks of learning safety functions reflect <a href=\"https://humasure.org/directives/#d3\">D3, Physical safety</a>, and <a href=\"https://humasure.org/directives/#d2\">D2, Bounded autonomy</a>: a machine that changes its own behaviour still has to stay within safe limits. Protection against tampering and records of software changes support <a href=\"https://humasure.org/directives/#d6\">D6, Secure and supported</a>, and <a href=\"https://humasure.org/directives/#d9\">D9, Accountable</a>. Requirements on the software a machine needs to run safely reflect <a href=\"https://humasure.org/directives/#d10\">D10, Safe for its whole life</a>.</p>\n<p>A CE mark is the maker's declaration that a product meets EU rules. It is not an independent safety certificate in every case. If you buy or work with a robot in the EU, you can ask whether its safety functions use machine learning, whether a notified body assessed it, and how software updates are secured. Our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask any maker</a> can help.</p>"
+}

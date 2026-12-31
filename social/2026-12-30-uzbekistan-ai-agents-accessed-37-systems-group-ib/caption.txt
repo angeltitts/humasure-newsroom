@@ -1,0 +1,10 @@
+Uzbekistan: attacker's AI agents logged access to 37 systems in 16 hours, Group-IB says
+
+Security firm Group-IB says one operator used freely available AI agents to scan Uzbekistan's internet and log access to 37 systems. The agents refused some tasks, but were redirected.
+
+Why it matters: D2 Bounded autonomy, D6 Secure and supported, D1 Always stoppable.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Group-IB; The Record (Recorded Future News).
+
+#HumanInCharge #AISafety #RobotSafety

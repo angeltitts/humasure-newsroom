@@ -1,0 +1,10 @@
+UK regulator: 1 in 8 would let an AI agent invest for them; it urges limits
+
+A survey for the UK's Financial Conduct Authority found 12% would let a personal AI agent invest without approving each trade. The regulator says set limits and never share bank logins.
+
+Why it matters: D1 Always stoppable, D2 Bounded autonomy, D5 Private by default.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Financial Conduct Authority; Financial Conduct Authority; Business Matters.
+
+#HumanInCharge #AISafety #RobotSafety #UnitedKingdom

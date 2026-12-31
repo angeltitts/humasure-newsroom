@@ -1,0 +1,10 @@
+Google says an attacker copied code of two Gemini AI models over Christmas
+
+Google says an intruder used a flaw involving an employee credential to copy code for two Gemini models from a test environment on 24 and 25 December.
+
+Why it matters: D6 Secure and supported, D9 Accountable, D10 Safe for its whole life.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: BleepingComputer; SecurityWeek; South China Morning Post (Reuters).
+
+#HumanInCharge #AISafety #RobotSafety #UnitedStates

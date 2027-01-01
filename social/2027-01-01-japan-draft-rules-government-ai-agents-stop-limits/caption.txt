@@ -1,0 +1,10 @@
+Japan drafts rules for government AI agents: limits, human approval and a stop
+
+Japan's Digital Agency proposes that AI agents used by ministries cannot take irreversible steps on their own judgment, cannot widen their own permissions and can be stopped quickly.
+
+Why it matters: D1 Always stoppable, D2 Bounded autonomy, D6 Secure and supported.
+
+Full story and sources at humasure.org/news (link in bio).
+Sources: Digital Agency (Japan); Digital Agency (Japan); MediaNama.
+
+#HumanInCharge #AISafety #RobotSafety #AIRegulation #Japan

@@ -1,0 +1,48 @@
+{
+  "id": "2027-01-01-us-illinois-new-york-frontier-ai-safety-laws-start",
+  "type": "news",
+  "slug": "us-illinois-new-york-frontier-ai-safety-laws-start",
+  "title": "Illinois and New York frontier AI safety laws take effect on 1 January 2027",
+  "excerpt": "Two US state laws for developers of the most powerful AI models start today, with filing duties, 72-hour incident reports and fines of up to $3 million per repeat violation.",
+  "category": "Regulation",
+  "tags": [
+    "United States",
+    "Illinois",
+    "New York",
+    "frontier AI",
+    "AI safety law",
+    "incident reporting",
+    "whistleblowers"
+  ],
+  "directives": [
+    "D9",
+    "D1",
+    "D6",
+    "D10"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "LegiScan: Illinois SB0315, enrolled text (Artificial Intelligence Safety Measures Act)",
+      "url": "https://legiscan.com/IL/text/SB0315/id/3442967"
+    },
+    {
+      "title": "Norton Rose Fulbright: Illinois enacts Artificial Intelligence Safety Measures Act",
+      "url": "https://www.nortonrosefulbright.com/en/insights/publications/2026/07/illinois-enacts-artificial-intelligence-safety-measures-act"
+    },
+    {
+      "title": "Davis Wright Tremaine: Illinois Enacts Frontier AI Safety Law",
+      "url": "https://www.dwt.com/blogs/artificial-intelligence-law-advisor/2026/07/illinois-frontier-ai-safety-law"
+    },
+    {
+      "title": "Legal 500: New York RAISE Act, 2027 requirements and compliance guide",
+      "url": "https://www.legal500.com/intelligence/united-states/corporate-commercial-law/new-york-raise-act-2027-requirements-and-compliance-guide"
+    },
+    {
+      "title": "Digital Policy Alert: New York RAISE Act enters into force",
+      "url": "https://digitalpolicyalert.org/event/38905-responsible-ai-safety-and-education-raise-act-enters-into-force"
+    }
+  ],
+  "body_html": "<p>Two US states began applying safety laws for the developers of the most powerful AI models on 1 January 2027. Illinois's Artificial Intelligence Safety Measures Act (Senate Bill 315, signed on 6 July 2026) and New York's Responsible AI Safety and Education Act, known as the RAISE Act (as amended in March 2026), both take effect today.</p><p>Neither law covers ordinary apps or devices. They apply to \"frontier models\": very large AI models trained with more than 10^26 computing operations (a 1 followed by 26 zeros), a threshold only a handful of developers reach today. The strictest duties fall on \"large frontier developers\", those with more than $500 million in annual revenue.</p><h2>What starts in Illinois today</h2><p>From 1 January 2027, the enrolled Illinois text says no large frontier developer may develop, deploy or operate a frontier model in the state \"without having a current disclosure statement filed\" with the state and paying a fee. The statement lists the company's Illinois offices, owners and named contacts, and must be renewed every year. The filing goes to the Illinois Emergency Management Agency and Office of Homeland Security, which enforces the law with the state Attorney General.</p><p>Protections for staff also begin now, according to law firm summaries of the Act. Employees responsible for assessing or managing serious risks may report dangers to the public, or breaches of the law, to the state, the Attorney General or federal authorities, and developers may not retaliate against them.</p><p>Other duties follow. From 1 January 2028, large developers must write, follow and publish a \"frontier AI framework\" describing how they assess and manage catastrophic risks, including incident response and the security of model weights (the files that make up a trained model). From the same date, or 90 days after a developer first qualifies, they need an annual audit by an independent third party, with a summary published.</p><p>The Act also requires reports of \"critical safety incidents\" within 72 hours, and within 24 hours to an authority such as the police if there is an imminent risk of death or serious injury. The law defines these incidents narrowly, for example theft of model weights that leads to injury, or loss of control of a model that causes harm. The text does not give a separate start date for this duty, and one law firm reads it as part of the 2028 obligations, so the exact timing is not yet clear.</p><p>Fines can reach $1 million for a first violation and $3 million for each later one, plus $1,000 a day for filing failures. There is no right for private individuals to sue under the Act.</p><h2>What starts in New York</h2><p>New York's law uses the same computing and revenue thresholds. According to a legal guide published in November 2026, developers must register with an office inside the state's Department of Financial Services, report critical safety incidents within 72 hours, and publish a safety framework and transparency reports. The state Attorney General enforces the law, with the same maximum fines of $1 million and $3 million. Unlike Illinois, New York does not require independent audits and has no whistleblower section, according to the firm summaries we read.</p><p>We could not open New York's official bill page for this report, so these points rest on legal summaries, and which New York duties apply from today rather than later has not been confirmed.</p><h2>Why it matters for staying in charge</h2><p>These laws do not test products, but they set out who answers when the most capable AI models cause serious harm (<a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>). Incident reporting and published frameworks give regulators early warning of failures, including a model slipping out of its developer's control, which connects to <a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a>. The focus on protecting model weights matches <a href=\"https://humasure.org/directives/#d6\">D6 Secure and supported</a>, and annual reviews and audits reflect the idea that safety must hold for a system's whole life (<a href=\"https://humasure.org/directives/#d10\">D10 Safe for its whole life</a>).</p><p>Reports to a regulator are not the same as independent checks before release, and most of the public detail will depend on what developers publish. Readers can use our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> of any AI maker, such as who reviews its safety claims and how to report a problem.</p>"
+}

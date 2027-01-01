@@ -1,0 +1,39 @@
+{
+  "id": "2027-01-01-tp-link-fixes-flaws-in-four-tapo-robot-vacuums",
+  "type": "news",
+  "slug": "tp-link-fixes-flaws-in-four-tapo-robot-vacuums",
+  "title": "TP-Link fixes three security flaws in four Tapo robot vacuum models",
+  "excerpt": "A firmware update closes flaws that could let someone on the same home network crash the vacuums or, with a login, run commands on them. No attacks have been reported.",
+  "category": "News",
+  "tags": [
+    "global",
+    "security",
+    "home robots",
+    "robot vacuums",
+    "smart home",
+    "software updates",
+    "incident"
+  ],
+  "directives": [
+    "D6",
+    "D10",
+    "D1"
+  ],
+  "names_companies": true,
+  "incident": true,
+  "sources": [
+    {
+      "title": "TP-Link: Security Advisory on multiple vulnerabilities in Tapo robot vacuums (CVE-2026-155258, CVE-2026-155259, CVE-2026-155260)",
+      "url": "https://www.tp-link.com/us/support/faq/5449/"
+    },
+    {
+      "title": "HomeKit News: TP-Link issues security advisory for four Matter-compatible robot vacs",
+      "url": "https://homekitnews.com/2026/12/28/tp-link-issues-security-advisory-for-four-matter-compatible-robot-vacs"
+    },
+    {
+      "title": "Vacuum Wars: TP-Link urges Tapo robot vacuum owners to update firmware",
+      "url": "https://vacuumwars.com/tp-link-issues-security-warning"
+    }
+  ],
+  "body_html": "<p>TP-Link, the networking and smart home company, has published a security advisory for four of its Tapo robot vacuums and released firmware that fixes three flaws. The advisory was last updated on 23 December 2026. The models are sold in several countries.</p><h2>What happened</h2><p>According to <a href=\"https://www.tp-link.com/us/support/faq/5449/\">TP-Link's advisory</a>, the affected models are the Tapo RV20 Max, RV20 Max Plus, RV30 Max and RV30 Max Plus (hardware version 1). The fixes are in firmware version 1.3.1 (RV20 models) and 1.3.4 (RV30 models), both Build 261021, or later.</p><p>The company lists three flaws, each rated \"High\" on the industry's CVSS scoring scale:</p><ul><li><strong>CVE-2026-155258</strong> (score 8.5): someone who already has high-level access to the vacuum could send a setting that runs commands with full control of the device. TP-Link says this could allow unauthorised control of the device, exposure of sensitive information or changes to how it works.</li><li><strong>CVE-2026-155259</strong> (score 7.1): a badly formed request, sent without any login, could crash a service on the vacuum.</li><li><strong>CVE-2026-155260</strong> (score 7.1): an oversized firmware upload, also without a login, could exhaust the device's resources and crash the service.</li></ul><p>In all three cases the scoring shows the attacker would need to be on the same local network as the vacuum, such as the home Wi-Fi, rather than anywhere on the internet. The advisory does not report any attacks using these flaws, and two specialist sites that covered the advisory note the same.</p><h2>What is still unknown</h2><p>The advisory does not say who found the flaws or how they were reported. It does not say how many devices are affected or whether other Tapo models were checked. It is also not clear how many owners have automatic updates switched on. TP-Link warns that devices that are not updated \"may remain vulnerable\".</p><h2>What owners can do</h2><p>Owners can check the firmware version in the Tapo app, in the vacuum's settings under firmware update, and install the latest version. Do not switch the vacuum off during an update. <a href=\"https://homekitnews.com/2026/12/28/tp-link-issues-security-advisory-for-four-matter-compatible-robot-vacs\">HomeKit News</a> points out that the flaws are in the vacuum's own firmware, so owners who control it through another smart home platform should still check the Tapo app.</p><h2>Which Directive covers the risk</h2><p>A robot that moves around a home should be secure and keep receiving fixes (<a href=\"https://humasure.org/directives/#d6\">D6 Secure and supported</a>), for as long as people use it (<a href=\"https://humasure.org/directives/#d10\">D10 Safe for its whole life</a>). A device that can be crashed or taken over by someone else is harder for its owner to control, which is why security is part of <a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a>. A prompt advisory with fixed versions and clear scores is the kind of response these Directives ask for.</p><h2>Questions to ask any maker</h2><p>Before buying any connected robot, it is worth asking: for how many years will it receive security updates? Does it update automatically? How do you report a flaw, and will the company publish advisories? Can it still work safely if its app or the internet is unavailable? More are on our pages of <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> and on <a href=\"https://humasure.org/security/\">security</a>. A hacked robot is one nobody is in charge of, which is why clear, independent security expectations matter for every maker.</p>"
+}

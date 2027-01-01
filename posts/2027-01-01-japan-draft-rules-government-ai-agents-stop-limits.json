@@ -1,0 +1,41 @@
+{
+  "id": "2027-01-01-japan-draft-rules-government-ai-agents-stop-limits",
+  "type": "news",
+  "slug": "japan-draft-rules-government-ai-agents-stop-limits",
+  "title": "Japan drafts rules for government AI agents: limits, human approval and a stop",
+  "excerpt": "Japan's Digital Agency proposes that AI agents used by ministries cannot take irreversible steps on their own judgment, cannot widen their own permissions and can be stopped quickly.",
+  "category": "Regulation",
+  "tags": [
+    "Japan",
+    "Asia-Pacific",
+    "AI agents",
+    "public sector",
+    "human oversight",
+    "kill switch",
+    "security",
+    "procurement"
+  ],
+  "directives": [
+    "D1",
+    "D2",
+    "D6",
+    "D9"
+  ],
+  "names_companies": false,
+  "incident": false,
+  "sources": [
+    {
+      "title": "Digital Agency (Japan): The 7th Advanced AI Utilization Advisory Board, 25 December 2026",
+      "url": "https://www.digital.go.jp/en/councils/ai-advisory-board/583047cd-baad-4e0d-811c-06f6c8f8f71b"
+    },
+    {
+      "title": "Digital Agency (Japan): Draft revision policy for the government generative AI procurement and use guideline (Attachment 3, Japanese)",
+      "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/583047cd-baad-4e0d-811c-06f6c8f8f71b/76c8a8c3/20261225_meeting_ai-advisory_outline_03.pdf"
+    },
+    {
+      "title": "MediaNama: Japan proposes permission limits and stop controls for government AI agents",
+      "url": "https://world.medianama.com/japan-proposes-permission-limits-and-stop-controls-for-government-ai-agents/"
+    }
+  ],
+  "body_html": "<p>Japan's Digital Agency, the government body that runs the country's digital administration, has proposed detailed controls for AI agents used inside government. The draft was presented to its Advanced AI Utilization Advisory Board, a panel of outside experts, on 25 December 2026.</p><p>An AI agent is software that can plan and carry out tasks by itself, such as searching records, filling in forms or calling other systems, rather than only answering questions. The draft would extend the government's existing guideline on buying and using generative AI so that it covers these agents, for ministries and the companies that supply them.</p><h2>What the draft proposes</h2><p>The document, published in Japanese, sets out controls in several areas. In summary:</p><ul><li><strong>Clear limits.</strong> Each agent's goal, tools, information and permitted actions are defined in advance, and the system itself blocks actions outside them.</li><li><strong>Human approval for serious steps.</strong> For irreversible or high-impact operations, a person approves, or other controls apply, so that execution cannot happen on the agent's judgment alone. An English translation quotes the draft as calling for system restrictions \"so that execution cannot occur solely on the AI agent's judgment\".</li><li><strong>Permissions.</strong> Agents get their own identity and a named owner, only the access they need, and no ability to widen their own permissions. Sub-agents stay within their parent's limits, and credentials expire or are revoked when no longer needed.</li><li><strong>Outside content and memory.</strong> Text an agent reads from websites or documents must not be treated as instructions from the user, a defence against so-called prompt injection. What an agent stores in memory is limited and logged.</li><li><strong>Logs and monitoring.</strong> Instructions, plans, tool calls, outputs and human approvals are recorded with timestamps and protected from tampering, and unusual behaviour, such as unexpected tool use or endless repetition, is detected.</li><li><strong>Stop and recover.</strong> There must be a way to interrupt and promptly stop an agent, cut off its tools, network access and credentials, and check in advance whether its actions can be rolled back. Limits on runs, time and cost are enforced by the system.</li><li><strong>Supply chain.</strong> Ministries keep an inventory of the models and software components an agent uses, and check external tools and add-ons before use.</li></ul><p>The draft also adds agent-specific questions to the government's risk assessment, such as how autonomous the agent is and whether it could take irreversible, high-impact actions without a safeguard. Each ministry's chief AI officer makes the final call on risk level. Contracts with suppliers would set out incident notices and support for investigations.</p><h2>What is not yet known</h2><p>This is a draft policy, not a final rule. The Digital Agency's meeting page says a summary of the discussion will be posted later, and we found no public comment period or start date in the published material. The final wording may change.</p><p>The guideline applies to Japanese government bodies and their suppliers, not to consumer products. It builds on other Japanese work this month, including a guidebook for AI-assisted software development in government and a plan to speed up changes to Japan's AI law.</p><h2>Why it matters for staying in charge</h2><p>The draft turns broad principles into specific controls that match several <a href=\"https://humasure.org/directives/\">Humasure Directives</a>: a reliable way to stop an agent (<a href=\"https://humasure.org/directives/#d1\">D1 Always stoppable</a>), firm limits on what it may do without a person (<a href=\"https://humasure.org/directives/#d2\">D2 Bounded autonomy</a>), protection of credentials and against hostile instructions (<a href=\"https://humasure.org/directives/#d6\">D6 Secure and supported</a>), and logs and named owners so someone answers for each agent (<a href=\"https://humasure.org/directives/#d9\">D9 Accountable</a>).</p><p>The same questions apply to any AI agent, at work or at home: what can it do without asking, how do you stop it, and what record does it keep? See our <a href=\"https://humasure.org/questions-to-ask/\">questions to ask</a> and our page on <a href=\"https://humasure.org/ai-at-work/\">AI at work</a>.</p>"
+}
